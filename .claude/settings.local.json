@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(npm install *)",
+      "Bash(node scripts/gen-icons.mjs)",
+      "Bash(npm run *)",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(curl -s -o /dev/null -w \"index:%{http_code} \" http://localhost:4173/)",
+      "Bash(curl -s -o /dev/null -w \"manifest:%{http_code} \" http://localhost:4173/manifest.webmanifest)",
+      "Bash(curl -s -o /dev/null -w \"sw:%{http_code} \" http://localhost:4173/sw.js)",
+      "Bash(curl -s -o /dev/null -w \"icon192:%{http_code}\\\\n\" http://localhost:4173/icons/icon-192.png)",
+      "Bash(npx --yes playwright install chromium)",
+      "Bash(SHOTDIR=\".\" node smoke.mjs)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(npx --yes vercel whoami)",
+      "Bash(npx --yes vercel@latest teams ls)",
+      "Bash(npx --yes vercel@latest --prod --yes)",
+      "Bash(npx --yes vercel@latest link --yes --project bushu-214)",
+      "Bash(curl -s -o /dev/null -w \"index:%{http_code} \" https://bushu-214.vercel.app/)",
+      "Bash(curl -s -o /dev/null -w \"manifest:%{http_code} \" https://bushu-214.vercel.app/manifest.webmanifest)",
+      "Bash(curl -s -o /dev/null -w \"sw:%{http_code}\\\\n\" https://bushu-214.vercel.app/sw.js)"
+    ]
+  }
+}
