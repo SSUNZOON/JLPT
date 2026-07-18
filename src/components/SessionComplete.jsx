@@ -1,4 +1,12 @@
-export default function SessionComplete({ log, onHome }) {
+export default function SessionComplete({
+  log, onHome, masteredTitle = '새로 마스터한 부수 ✨', renderMastered = r => (
+    <>
+      <span className="ex-kanji">{r.char}</span>
+      <span>{r.jpName}</span>
+      <span className="ex-meaning">{r.krName}</span>
+    </>
+  )
+}) {
   const total = log.know + log.dontKnow
   const knowPct = total > 0 ? Math.round((log.know / total) * 100) : 0
 
@@ -28,14 +36,10 @@ export default function SessionComplete({ log, onHome }) {
 
       {log.mastered.length > 0 && (
         <section className="mastered-list">
-          <h2 className="section-title">새로 마스터한 부수 ✨</h2>
+          <h2 className="section-title">{masteredTitle}</h2>
           <ul>
             {log.mastered.map(r => (
-              <li key={r.num}>
-                <span className="ex-kanji">{r.char}</span>
-                <span>{r.jpName}</span>
-                <span className="ex-meaning">{r.krName}</span>
-              </li>
+              <li key={r.num}>{renderMastered(r)}</li>
             ))}
           </ul>
         </section>

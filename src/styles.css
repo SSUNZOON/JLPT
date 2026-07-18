@@ -27,9 +27,41 @@ html, body {
   min-height: 100dvh;
 }
 
+.root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.mode-tabs {
+  display: flex;
+  padding-top: env(safe-area-inset-top);
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.mode-tab {
+  flex: 1;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #77808f;
+  cursor: pointer;
+}
+.mode-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
 .screen {
   padding: 16px;
-  padding-top: calc(16px + env(safe-area-inset-top));
   padding-bottom: calc(24px + env(safe-area-inset-bottom));
   padding-left: calc(16px + env(safe-area-inset-left));
   padding-right: calc(16px + env(safe-area-inset-right));

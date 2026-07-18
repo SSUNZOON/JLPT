@@ -10,7 +10,7 @@ const STAGE_LABELS = {
 }
 
 export default function Home({
-  radicals, filtered, state, filters, setFilters, strokeBuckets, onStart, onStartUnknown
+  radicals, filtered, state, filters, setFilters, strokeBuckets, onStart, onStartUnknown, onStartFullTest
 }) {
   const counts = sessionCounts(filtered, state.cards)
   const streak = streakDays(state.log)
@@ -64,6 +64,13 @@ export default function Home({
           disabled={counts.unknown === 0}
         >
           모르는 부수만 복습
+        </button>
+        <button
+          className="btn btn-secondary"
+          onClick={onStartFullTest}
+          disabled={filtered.length === 0}
+        >
+          전체 부수 테스트 ({filtered.length}장)
         </button>
       </section>
 

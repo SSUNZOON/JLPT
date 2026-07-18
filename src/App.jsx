@@ -1,11 +1,9 @@
-import { useState, useCallback } from 'react'
 import data from './data/radicals.json'
 import Home from './components/Home.jsx'
 import Study from './components/Study.jsx'
 import SessionComplete from './components/SessionComplete.jsx'
-import {
-  loadState, saveState, rateCard, buildSession, isUnknown, todayKey, cardStage
-} from './srs.js'
+import { useLearner } from './useLearner.js'
+import { useState } from 'react'
 
 const RADICALS = data.radicals
 
@@ -18,11 +16,7 @@ const STROKE_BUCKETS = [
   { id: '7+', label: '7획+', test: s => s >= 7 }
 ]
 
-export default function App() {
-  const [state, setState] = useState(loadState)
-  const [view, setView] = useState('home') // home | study | done
-  const [queue, setQueue] = useState([])
-  const [sessionLog, setSessionLog] = useState(null)
+export default function RadicalApp() {
   const [filters, setFilters] = useState({ freq: false, strokes: null, category: null })
 
   const filtered = RADICALS.filter(r => {
@@ -35,59 +29,8 @@ export default function App() {
     return true
   })
 
-  const persist = useCallback(next => {
-    setState(next)
-    saveState(next)
-  }, [])
-
-  const startSession = () => {
-    const q = buildSession(filtered, state.cards)
-    if (q.length === 0) return
-    setQueue(q)
-    setSessionLog({ know: 0, dontKnow: 0, seen: new Set(), mastered: [] })
-    setView('study')
-  }
-
-  const startUnknownSession = () => {
-    const q = RADICALS.filter(r => isUnknown(state.cards[r.num]))
-    if (q.length === 0) return
-    setQueue(q)
-    setSessionLog({ know: 0, dontKnow: 0, seen: new Set(), mastered: [] })
-    setView('study')
-  }
-
-  const handleRate = (radical, grade) => {
-    const prev = state.cards[radical.num]
-    const prevStage = cardStage(prev)
-    const next = rateCard(prev, grade)
-    const key = todayKey()
-    const newState = {
-      cards: { ...state.cards, [radical.num]: next },
-      log: { ...state.log, [key]: (state.log[key] || 0) + 1 }
-    }
-    persist(newState)
-
-    setSessionLog(sl => {
-      const seen = new Set(sl.seen).add(radical.num)
-      const mastered =
-        grade && prevStage !== 'mastered' && cardStage(next) === 'mastered'
-          ? [...sl.mastered, radical]
-          : sl.mastered
-      return {
-        know: sl.know + (grade ? 1 : 0),
-        dontKnow: sl.dontKnow + (grade ? 0 : 1),
-        seen, mastered
-      }
-    })
-
-    setQueue(q => {
-      const rest = q.slice(1)
-      // "모른다"는 세션 맨 뒤에 다시 배치
-      const nextQ = grade ? rest : [...rest, radical]
-      if (nextQ.length === 0) setView('done')
-      return nextQ
-    })
-  }
+  const learner = useLearner(RADICALS, filtered, 'radical-srs-v2')
+  const { state, view, setView, queue, sessionLog, startSession, startFullTest, startUnknownSession, handleRate } = learner
 
   if (view === 'study' && queue.length > 0) {
     return (
@@ -115,6 +58,7 @@ export default function App() {
       strokeBuckets={STROKE_BUCKETS}
       onStart={startSession}
       onStartUnknown={startUnknownSession}
+      onStartFullTest={startFullTest}
     />
   )
 }

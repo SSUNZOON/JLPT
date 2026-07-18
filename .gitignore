@@ -4,3 +4,5 @@ dev-dist
 
 .vercel
 .env*
+
+.claude/settings.local.json

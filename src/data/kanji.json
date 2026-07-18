@@ -1,0 +1,9248 @@
+{
+  "출처": "문부과학성 소학교 학습지도요령 별표 「학년별 한자 배당표」(2017 고시, 2020 전면 시행)",
+  "총자수": 1026,
+  "학년별자수": {
+    "1": 80,
+    "2": 160,
+    "3": 200,
+    "4": 202,
+    "5": 193,
+    "6": 191
+  },
+  "한자목록": [
+    {
+      "num": 1,
+      "grade": 1,
+      "gradeNum": 1,
+      "char": "一",
+      "onyomi": "イチ,イツ",
+      "kunyomi": "ひと。つ",
+      "meaning": "한 일"
+    },
+    {
+      "num": 2,
+      "grade": 1,
+      "gradeNum": 2,
+      "char": "七",
+      "onyomi": "シチ",
+      "kunyomi": "なな,なな。つ,なの。か",
+      "meaning": "일곱 칠"
+    },
+    {
+      "num": 3,
+      "grade": 1,
+      "gradeNum": 3,
+      "char": "三",
+      "onyomi": "サン",
+      "kunyomi": "み,みっ。つ",
+      "meaning": "석 삼"
+    },
+    {
+      "num": 4,
+      "grade": 1,
+      "gradeNum": 4,
+      "char": "上",
+      "onyomi": "ジョウ,ショウ",
+      "kunyomi": "うえ,うわ,あ。げる,あ。がる,のぼ。る",
+      "meaning": "위 상"
+    },
+    {
+      "num": 5,
+      "grade": 1,
+      "gradeNum": 5,
+      "char": "下",
+      "onyomi": "カ,ゲ",
+      "kunyomi": "した,しも,もと,さ。げる,さ。がる,くだ。る,くだ。す,お。りる,お。ろす",
+      "meaning": "아래 하"
+    },
+    {
+      "num": 6,
+      "grade": 1,
+      "gradeNum": 6,
+      "char": "中",
+      "onyomi": "チュウ,ジュウ",
+      "kunyomi": "なか",
+      "meaning": "가운데 중"
+    },
+    {
+      "num": 7,
+      "grade": 1,
+      "gradeNum": 7,
+      "char": "九",
+      "onyomi": "キュウ,ク",
+      "kunyomi": "ここの,ここの。つ",
+      "meaning": "아홉 구"
+    },
+    {
+      "num": 8,
+      "grade": 1,
+      "gradeNum": 8,
+      "char": "二",
+      "onyomi": "ニ,ジ",
+      "kunyomi": "ふた,ふた。つ",
+      "meaning": "두 이"
+    },
+    {
+      "num": 9,
+      "grade": 1,
+      "gradeNum": 9,
+      "char": "五",
+      "onyomi": "ゴ",
+      "kunyomi": "いつ,いつ。つ",
+      "meaning": "다섯 오"
+    },
+    {
+      "num": 10,
+      "grade": 1,
+      "gradeNum": 10,
+      "char": "人",
+      "onyomi": "ジン,ニン",
+      "kunyomi": "ひと",
+      "meaning": "사람 인"
+    },
+    {
+      "num": 11,
+      "grade": 1,
+      "gradeNum": 11,
+      "char": "休",
+      "onyomi": "キュウ",
+      "kunyomi": "やす。む,やす。まる,やす。める",
+      "meaning": "쉴 휴"
+    },
+    {
+      "num": 12,
+      "grade": 1,
+      "gradeNum": 12,
+      "char": "先",
+      "onyomi": "セン",
+      "kunyomi": "さき",
+      "meaning": "먼저 선"
+    },
+    {
+      "num": 13,
+      "grade": 1,
+      "gradeNum": 13,
+      "char": "入",
+      "onyomi": "ニュウ",
+      "kunyomi": "い。る,い。れる,はい。る",
+      "meaning": "들 입"
+    },
+    {
+      "num": 14,
+      "grade": 1,
+      "gradeNum": 14,
+      "char": "八",
+      "onyomi": "ハチ",
+      "kunyomi": "や,や。つ,やっ。つ,よう",
+      "meaning": "여덟 팔"
+    },
+    {
+      "num": 15,
+      "grade": 1,
+      "gradeNum": 15,
+      "char": "六",
+      "onyomi": "ロク",
+      "kunyomi": "む,む。つ,むっ。つ,むい",
+      "meaning": "여섯 육"
+    },
+    {
+      "num": 16,
+      "grade": 1,
+      "gradeNum": 16,
+      "char": "円",
+      "onyomi": "エン",
+      "kunyomi": "まる,まる。い",
+      "meaning": "둥글 원"
+    },
+    {
+      "num": 17,
+      "grade": 1,
+      "gradeNum": 17,
+      "char": "出",
+      "onyomi": "シュツ,スイ",
+      "kunyomi": "で。る,だ。す",
+      "meaning": "날 출"
+    },
+    {
+      "num": 18,
+      "grade": 1,
+      "gradeNum": 18,
+      "char": "力",
+      "onyomi": "リョク,リキ",
+      "kunyomi": "ちから",
+      "meaning": "힘 력"
+    },
+    {
+      "num": 19,
+      "grade": 1,
+      "gradeNum": 19,
+      "char": "十",
+      "onyomi": "ジュウ,ジッ",
+      "kunyomi": "とお,と",
+      "meaning": "열 십"
+    },
+    {
+      "num": 20,
+      "grade": 1,
+      "gradeNum": 20,
+      "char": "千",
+      "onyomi": "セン",
+      "kunyomi": "ち",
+      "meaning": "일천 천"
+    },
+    {
+      "num": 21,
+      "grade": 1,
+      "gradeNum": 21,
+      "char": "口",
+      "onyomi": "コウ,ク",
+      "kunyomi": "くち",
+      "meaning": "입 구"
+    },
+    {
+      "num": 22,
+      "grade": 1,
+      "gradeNum": 22,
+      "char": "右",
+      "onyomi": "ウ,ユウ",
+      "kunyomi": "みぎ",
+      "meaning": "오른 우"
+    },
+    {
+      "num": 23,
+      "grade": 1,
+      "gradeNum": 23,
+      "char": "名",
+      "onyomi": "メイ,ミョウ",
+      "kunyomi": "な",
+      "meaning": "이름 명"
+    },
+    {
+      "num": 24,
+      "grade": 1,
+      "gradeNum": 24,
+      "char": "四",
+      "onyomi": "シ",
+      "kunyomi": "よ,よ。つ,よっ。つ,よん",
+      "meaning": "넉 사"
+    },
+    {
+      "num": 25,
+      "grade": 1,
+      "gradeNum": 25,
+      "char": "土",
+      "onyomi": "ド,ト",
+      "kunyomi": "つち",
+      "meaning": "흙 토"
+    },
+    {
+      "num": 26,
+      "grade": 1,
+      "gradeNum": 26,
+      "char": "夕",
+      "onyomi": "セキ",
+      "kunyomi": "ゆう",
+      "meaning": "저녁 석"
+    },
+    {
+      "num": 27,
+      "grade": 1,
+      "gradeNum": 27,
+      "char": "大",
+      "onyomi": "ダイ,タイ",
+      "kunyomi": "おお。きい,おお,おお。いに",
+      "meaning": "큰 대"
+    },
+    {
+      "num": 28,
+      "grade": 1,
+      "gradeNum": 28,
+      "char": "天",
+      "onyomi": "テン",
+      "kunyomi": "あめ,あま",
+      "meaning": "하늘 천"
+    },
+    {
+      "num": 29,
+      "grade": 1,
+      "gradeNum": 29,
+      "char": "女",
+      "onyomi": "ジョ,ニョ",
+      "kunyomi": "おんな,め",
+      "meaning": "계집 녀"
+    },
+    {
+      "num": 30,
+      "grade": 1,
+      "gradeNum": 30,
+      "char": "子",
+      "onyomi": "シ,ス",
+      "kunyomi": "こ",
+      "meaning": "아들 자"
+    },
+    {
+      "num": 31,
+      "grade": 1,
+      "gradeNum": 31,
+      "char": "字",
+      "onyomi": "ジ",
+      "kunyomi": "あざ",
+      "meaning": "글자 자"
+    },
+    {
+      "num": 32,
+      "grade": 1,
+      "gradeNum": 32,
+      "char": "学",
+      "onyomi": "ガク",
+      "kunyomi": "まな。ぶ",
+      "meaning": "배울 학"
+    },
+    {
+      "num": 33,
+      "grade": 1,
+      "gradeNum": 33,
+      "char": "小",
+      "onyomi": "ショウ",
+      "kunyomi": "ちい。さい,こ,お",
+      "meaning": "작을 소"
+    },
+    {
+      "num": 34,
+      "grade": 1,
+      "gradeNum": 34,
+      "char": "山",
+      "onyomi": "サン",
+      "kunyomi": "やま",
+      "meaning": "뫼 산"
+    },
+    {
+      "num": 35,
+      "grade": 1,
+      "gradeNum": 35,
+      "char": "川",
+      "onyomi": "セン",
+      "kunyomi": "かわ",
+      "meaning": "내 천"
+    },
+    {
+      "num": 36,
+      "grade": 1,
+      "gradeNum": 36,
+      "char": "左",
+      "onyomi": "サ",
+      "kunyomi": "ひだり",
+      "meaning": "왼 좌"
+    },
+    {
+      "num": 37,
+      "grade": 1,
+      "gradeNum": 37,
+      "char": "年",
+      "onyomi": "ネン",
+      "kunyomi": "とし",
+      "meaning": "해 년"
+    },
+    {
+      "num": 38,
+      "grade": 1,
+      "gradeNum": 38,
+      "char": "手",
+      "onyomi": "シュ",
+      "kunyomi": "て",
+      "meaning": "손 수"
+    },
+    {
+      "num": 39,
+      "grade": 1,
+      "gradeNum": 39,
+      "char": "文",
+      "onyomi": "ブン,モン",
+      "kunyomi": "ふみ",
+      "meaning": "글월 문"
+    },
+    {
+      "num": 40,
+      "grade": 1,
+      "gradeNum": 40,
+      "char": "日",
+      "onyomi": "ニチ,ジツ",
+      "kunyomi": "ひ,か",
+      "meaning": "날 일"
+    },
+    {
+      "num": 41,
+      "grade": 1,
+      "gradeNum": 41,
+      "char": "早",
+      "onyomi": "ソウ",
+      "kunyomi": "はや。い,はや。まる,はや。める",
+      "meaning": "이를 조"
+    },
+    {
+      "num": 42,
+      "grade": 1,
+      "gradeNum": 42,
+      "char": "月",
+      "onyomi": "ゲツ,ガツ",
+      "kunyomi": "つき",
+      "meaning": "달 월"
+    },
+    {
+      "num": 43,
+      "grade": 1,
+      "gradeNum": 43,
+      "char": "木",
+      "onyomi": "ボク,モク",
+      "kunyomi": "き,こ",
+      "meaning": "나무 목"
+    },
+    {
+      "num": 44,
+      "grade": 1,
+      "gradeNum": 44,
+      "char": "本",
+      "onyomi": "ホン",
+      "kunyomi": "もと",
+      "meaning": "근본 본"
+    },
+    {
+      "num": 45,
+      "grade": 1,
+      "gradeNum": 45,
+      "char": "村",
+      "onyomi": "ソン",
+      "kunyomi": "むら",
+      "meaning": "마을 촌"
+    },
+    {
+      "num": 46,
+      "grade": 1,
+      "gradeNum": 46,
+      "char": "林",
+      "onyomi": "リン",
+      "kunyomi": "はやし",
+      "meaning": "수풀 림"
+    },
+    {
+      "num": 47,
+      "grade": 1,
+      "gradeNum": 47,
+      "char": "校",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "학교 교"
+    },
+    {
+      "num": 48,
+      "grade": 1,
+      "gradeNum": 48,
+      "char": "森",
+      "onyomi": "シン",
+      "kunyomi": "もり",
+      "meaning": "수풀 삼"
+    },
+    {
+      "num": 49,
+      "grade": 1,
+      "gradeNum": 49,
+      "char": "正",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "ただ。しい,ただ。す,まさ",
+      "meaning": "바를 정"
+    },
+    {
+      "num": 50,
+      "grade": 1,
+      "gradeNum": 50,
+      "char": "気",
+      "onyomi": "キ,ケ",
+      "kunyomi": "いき",
+      "meaning": "기운 기"
+    },
+    {
+      "num": 51,
+      "grade": 1,
+      "gradeNum": 51,
+      "char": "水",
+      "onyomi": "スイ",
+      "kunyomi": "みず",
+      "meaning": "물 수"
+    },
+    {
+      "num": 52,
+      "grade": 1,
+      "gradeNum": 52,
+      "char": "火",
+      "onyomi": "カ",
+      "kunyomi": "ひ",
+      "meaning": "불 화"
+    },
+    {
+      "num": 53,
+      "grade": 1,
+      "gradeNum": 53,
+      "char": "犬",
+      "onyomi": "ケン",
+      "kunyomi": "いぬ",
+      "meaning": "개 견"
+    },
+    {
+      "num": 54,
+      "grade": 1,
+      "gradeNum": 54,
+      "char": "玉",
+      "onyomi": "ギョク",
+      "kunyomi": "たま",
+      "meaning": "구슬 옥"
+    },
+    {
+      "num": 55,
+      "grade": 1,
+      "gradeNum": 55,
+      "char": "王",
+      "onyomi": "オウ",
+      "kunyomi": "",
+      "meaning": "임금 왕"
+    },
+    {
+      "num": 56,
+      "grade": 1,
+      "gradeNum": 56,
+      "char": "生",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "い。きる,い。かす,う。まれる,う。む,は。える,は。やす,き,なま",
+      "meaning": "날 생"
+    },
+    {
+      "num": 57,
+      "grade": 1,
+      "gradeNum": 57,
+      "char": "田",
+      "onyomi": "デン",
+      "kunyomi": "た",
+      "meaning": "밭 전"
+    },
+    {
+      "num": 58,
+      "grade": 1,
+      "gradeNum": 58,
+      "char": "男",
+      "onyomi": "ダン,ナン",
+      "kunyomi": "おとこ",
+      "meaning": "사내 남"
+    },
+    {
+      "num": 59,
+      "grade": 1,
+      "gradeNum": 59,
+      "char": "町",
+      "onyomi": "チョウ",
+      "kunyomi": "まち",
+      "meaning": "밭두둑 정"
+    },
+    {
+      "num": 60,
+      "grade": 1,
+      "gradeNum": 60,
+      "char": "白",
+      "onyomi": "ハク,ビャク",
+      "kunyomi": "しろ,しろ。い,しら",
+      "meaning": "흰 백"
+    },
+    {
+      "num": 61,
+      "grade": 1,
+      "gradeNum": 61,
+      "char": "百",
+      "onyomi": "ヒャク",
+      "kunyomi": "もも",
+      "meaning": "일백 백"
+    },
+    {
+      "num": 62,
+      "grade": 1,
+      "gradeNum": 62,
+      "char": "目",
+      "onyomi": "モク,ボク",
+      "kunyomi": "め",
+      "meaning": "눈 목"
+    },
+    {
+      "num": 63,
+      "grade": 1,
+      "gradeNum": 63,
+      "char": "石",
+      "onyomi": "セキ,シャク",
+      "kunyomi": "いし",
+      "meaning": "돌 석"
+    },
+    {
+      "num": 64,
+      "grade": 1,
+      "gradeNum": 64,
+      "char": "空",
+      "onyomi": "クウ",
+      "kunyomi": "そら,あ。く,あ。ける,から",
+      "meaning": "빌 공"
+    },
+    {
+      "num": 65,
+      "grade": 1,
+      "gradeNum": 65,
+      "char": "立",
+      "onyomi": "リツ",
+      "kunyomi": "た。つ,た。てる",
+      "meaning": "설 립"
+    },
+    {
+      "num": 66,
+      "grade": 1,
+      "gradeNum": 66,
+      "char": "竹",
+      "onyomi": "チク",
+      "kunyomi": "たけ",
+      "meaning": "대 죽"
+    },
+    {
+      "num": 67,
+      "grade": 1,
+      "gradeNum": 67,
+      "char": "糸",
+      "onyomi": "シ",
+      "kunyomi": "いと",
+      "meaning": "실 사"
+    },
+    {
+      "num": 68,
+      "grade": 1,
+      "gradeNum": 68,
+      "char": "耳",
+      "onyomi": "ジ",
+      "kunyomi": "みみ",
+      "meaning": "귀 이"
+    },
+    {
+      "num": 69,
+      "grade": 1,
+      "gradeNum": 69,
+      "char": "花",
+      "onyomi": "カ",
+      "kunyomi": "はな",
+      "meaning": "꽃 화"
+    },
+    {
+      "num": 70,
+      "grade": 1,
+      "gradeNum": 70,
+      "char": "草",
+      "onyomi": "ソウ",
+      "kunyomi": "くさ",
+      "meaning": "풀 초"
+    },
+    {
+      "num": 71,
+      "grade": 1,
+      "gradeNum": 71,
+      "char": "虫",
+      "onyomi": "チュウ",
+      "kunyomi": "むし",
+      "meaning": "벌레 충"
+    },
+    {
+      "num": 72,
+      "grade": 1,
+      "gradeNum": 72,
+      "char": "見",
+      "onyomi": "ケン",
+      "kunyomi": "み。る,み。える,み。せる",
+      "meaning": "볼 견"
+    },
+    {
+      "num": 73,
+      "grade": 1,
+      "gradeNum": 73,
+      "char": "貝",
+      "onyomi": "バイ",
+      "kunyomi": "かい",
+      "meaning": "조개 패"
+    },
+    {
+      "num": 74,
+      "grade": 1,
+      "gradeNum": 74,
+      "char": "赤",
+      "onyomi": "セキ,シャク",
+      "kunyomi": "あか,あか。い",
+      "meaning": "붉을 적"
+    },
+    {
+      "num": 75,
+      "grade": 1,
+      "gradeNum": 75,
+      "char": "足",
+      "onyomi": "ソク",
+      "kunyomi": "あし,た。りる,た。る,た。す",
+      "meaning": "발 족"
+    },
+    {
+      "num": 76,
+      "grade": 1,
+      "gradeNum": 76,
+      "char": "車",
+      "onyomi": "シャ",
+      "kunyomi": "くるま",
+      "meaning": "수레 거"
+    },
+    {
+      "num": 77,
+      "grade": 1,
+      "gradeNum": 77,
+      "char": "金",
+      "onyomi": "キン,コン",
+      "kunyomi": "かね,かな",
+      "meaning": "쇠 금"
+    },
+    {
+      "num": 78,
+      "grade": 1,
+      "gradeNum": 78,
+      "char": "雨",
+      "onyomi": "ウ",
+      "kunyomi": "あめ,あま",
+      "meaning": "비 우"
+    },
+    {
+      "num": 79,
+      "grade": 1,
+      "gradeNum": 79,
+      "char": "青",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "あお,あお。い",
+      "meaning": "푸를 청"
+    },
+    {
+      "num": 80,
+      "grade": 1,
+      "gradeNum": 80,
+      "char": "音",
+      "onyomi": "オン,イン",
+      "kunyomi": "おと,ね",
+      "meaning": "소리 음"
+    },
+    {
+      "num": 81,
+      "grade": 2,
+      "gradeNum": 1,
+      "char": "万",
+      "onyomi": "マン,バン",
+      "kunyomi": "",
+      "meaning": "일만 만"
+    },
+    {
+      "num": 82,
+      "grade": 2,
+      "gradeNum": 2,
+      "char": "丸",
+      "onyomi": "ガン",
+      "kunyomi": "まる,まる。い,まる。める",
+      "meaning": "둥글 환"
+    },
+    {
+      "num": 83,
+      "grade": 2,
+      "gradeNum": 3,
+      "char": "交",
+      "onyomi": "コウ",
+      "kunyomi": "まじ。わる,まじ。える,ま。じる,ま。ざる,ま。ぜる,か。う,か。わす",
+      "meaning": "사귈 교"
+    },
+    {
+      "num": 84,
+      "grade": 2,
+      "gradeNum": 4,
+      "char": "京",
+      "onyomi": "キョウ,ケイ",
+      "kunyomi": "",
+      "meaning": "서울 경"
+    },
+    {
+      "num": 85,
+      "grade": 2,
+      "gradeNum": 5,
+      "char": "今",
+      "onyomi": "コン,キン",
+      "kunyomi": "いま",
+      "meaning": "이제 금"
+    },
+    {
+      "num": 86,
+      "grade": 2,
+      "gradeNum": 6,
+      "char": "会",
+      "onyomi": "カイ,エ",
+      "kunyomi": "あ。う",
+      "meaning": "모일 회"
+    },
+    {
+      "num": 87,
+      "grade": 2,
+      "gradeNum": 7,
+      "char": "体",
+      "onyomi": "タイ,テイ",
+      "kunyomi": "からだ",
+      "meaning": "몸 체"
+    },
+    {
+      "num": 88,
+      "grade": 2,
+      "gradeNum": 8,
+      "char": "何",
+      "onyomi": "カ",
+      "kunyomi": "なに,なん",
+      "meaning": "어찌 하"
+    },
+    {
+      "num": 89,
+      "grade": 2,
+      "gradeNum": 9,
+      "char": "作",
+      "onyomi": "サク,サ",
+      "kunyomi": "つく。る",
+      "meaning": "지을 작"
+    },
+    {
+      "num": 90,
+      "grade": 2,
+      "gradeNum": 10,
+      "char": "元",
+      "onyomi": "ゲン,ガン",
+      "kunyomi": "もと",
+      "meaning": "으뜸 원"
+    },
+    {
+      "num": 91,
+      "grade": 2,
+      "gradeNum": 11,
+      "char": "兄",
+      "onyomi": "ケイ,キョウ",
+      "kunyomi": "あに",
+      "meaning": "형 형"
+    },
+    {
+      "num": 92,
+      "grade": 2,
+      "gradeNum": 12,
+      "char": "光",
+      "onyomi": "コウ",
+      "kunyomi": "ひか。る,ひかり",
+      "meaning": "빛 광"
+    },
+    {
+      "num": 93,
+      "grade": 2,
+      "gradeNum": 13,
+      "char": "公",
+      "onyomi": "コウ",
+      "kunyomi": "おおやけ",
+      "meaning": "공평할 공"
+    },
+    {
+      "num": 94,
+      "grade": 2,
+      "gradeNum": 14,
+      "char": "内",
+      "onyomi": "ナイ,ダイ",
+      "kunyomi": "うち",
+      "meaning": "안 내"
+    },
+    {
+      "num": 95,
+      "grade": 2,
+      "gradeNum": 15,
+      "char": "冬",
+      "onyomi": "トウ",
+      "kunyomi": "ふゆ",
+      "meaning": "겨울 동"
+    },
+    {
+      "num": 96,
+      "grade": 2,
+      "gradeNum": 16,
+      "char": "刀",
+      "onyomi": "トウ",
+      "kunyomi": "かたな",
+      "meaning": "칼 도"
+    },
+    {
+      "num": 97,
+      "grade": 2,
+      "gradeNum": 17,
+      "char": "分",
+      "onyomi": "ブン,フン,ブ",
+      "kunyomi": "わ。ける,わ。かれる,わ。かる,わ。かつ",
+      "meaning": "나눌 분"
+    },
+    {
+      "num": 98,
+      "grade": 2,
+      "gradeNum": 18,
+      "char": "切",
+      "onyomi": "セツ,サイ",
+      "kunyomi": "き。る,き。れる",
+      "meaning": "끊을 절"
+    },
+    {
+      "num": 99,
+      "grade": 2,
+      "gradeNum": 19,
+      "char": "前",
+      "onyomi": "ゼン",
+      "kunyomi": "まえ",
+      "meaning": "앞 전"
+    },
+    {
+      "num": 100,
+      "grade": 2,
+      "gradeNum": 20,
+      "char": "北",
+      "onyomi": "ホク",
+      "kunyomi": "きた",
+      "meaning": "북녘 북"
+    },
+    {
+      "num": 101,
+      "grade": 2,
+      "gradeNum": 21,
+      "char": "午",
+      "onyomi": "ゴ",
+      "kunyomi": "",
+      "meaning": "낮 오"
+    },
+    {
+      "num": 102,
+      "grade": 2,
+      "gradeNum": 22,
+      "char": "半",
+      "onyomi": "ハン",
+      "kunyomi": "なか。ば",
+      "meaning": "반 반"
+    },
+    {
+      "num": 103,
+      "grade": 2,
+      "gradeNum": 23,
+      "char": "南",
+      "onyomi": "ナン,ナ",
+      "kunyomi": "みなみ",
+      "meaning": "남녘 남"
+    },
+    {
+      "num": 104,
+      "grade": 2,
+      "gradeNum": 24,
+      "char": "原",
+      "onyomi": "ゲン",
+      "kunyomi": "はら",
+      "meaning": "언덕 원"
+    },
+    {
+      "num": 105,
+      "grade": 2,
+      "gradeNum": 25,
+      "char": "友",
+      "onyomi": "ユウ",
+      "kunyomi": "とも",
+      "meaning": "벗 우"
+    },
+    {
+      "num": 106,
+      "grade": 2,
+      "gradeNum": 26,
+      "char": "古",
+      "onyomi": "コ",
+      "kunyomi": "ふる。い,ふる。す",
+      "meaning": "예 고"
+    },
+    {
+      "num": 107,
+      "grade": 2,
+      "gradeNum": 27,
+      "char": "台",
+      "onyomi": "ダイ,タイ",
+      "kunyomi": "",
+      "meaning": "대 대"
+    },
+    {
+      "num": 108,
+      "grade": 2,
+      "gradeNum": 28,
+      "char": "合",
+      "onyomi": "ゴウ,ガッ,カッ",
+      "kunyomi": "あ。う,あ。わす,あ。わせる",
+      "meaning": "합할 합"
+    },
+    {
+      "num": 109,
+      "grade": 2,
+      "gradeNum": 29,
+      "char": "同",
+      "onyomi": "ドウ",
+      "kunyomi": "おな。じ",
+      "meaning": "한가지 동"
+    },
+    {
+      "num": 110,
+      "grade": 2,
+      "gradeNum": 30,
+      "char": "回",
+      "onyomi": "カイ,エ",
+      "kunyomi": "まわ。る,まわ。す",
+      "meaning": "돌아올 회"
+    },
+    {
+      "num": 111,
+      "grade": 2,
+      "gradeNum": 31,
+      "char": "図",
+      "onyomi": "ズ,ト",
+      "kunyomi": "はか。る",
+      "meaning": "그림 도"
+    },
+    {
+      "num": 112,
+      "grade": 2,
+      "gradeNum": 32,
+      "char": "国",
+      "onyomi": "コク",
+      "kunyomi": "くに",
+      "meaning": "나라 국"
+    },
+    {
+      "num": 113,
+      "grade": 2,
+      "gradeNum": 33,
+      "char": "園",
+      "onyomi": "エン",
+      "kunyomi": "その",
+      "meaning": "동산 원"
+    },
+    {
+      "num": 114,
+      "grade": 2,
+      "gradeNum": 34,
+      "char": "地",
+      "onyomi": "チ,ジ",
+      "kunyomi": "",
+      "meaning": "땅 지"
+    },
+    {
+      "num": 115,
+      "grade": 2,
+      "gradeNum": 35,
+      "char": "場",
+      "onyomi": "ジョウ",
+      "kunyomi": "ば",
+      "meaning": "마당 장"
+    },
+    {
+      "num": 116,
+      "grade": 2,
+      "gradeNum": 36,
+      "char": "声",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "こえ,こわ",
+      "meaning": "소리 성"
+    },
+    {
+      "num": 117,
+      "grade": 2,
+      "gradeNum": 37,
+      "char": "売",
+      "onyomi": "バイ",
+      "kunyomi": "う。る,う。れる",
+      "meaning": "팔 매"
+    },
+    {
+      "num": 118,
+      "grade": 2,
+      "gradeNum": 38,
+      "char": "夏",
+      "onyomi": "カ,ゲ",
+      "kunyomi": "なつ",
+      "meaning": "여름 하"
+    },
+    {
+      "num": 119,
+      "grade": 2,
+      "gradeNum": 39,
+      "char": "外",
+      "onyomi": "ガイ,ゲ",
+      "kunyomi": "そと,ほか,はず。す,はず。れる",
+      "meaning": "바깥 외"
+    },
+    {
+      "num": 120,
+      "grade": 2,
+      "gradeNum": 40,
+      "char": "多",
+      "onyomi": "タ",
+      "kunyomi": "おお。い",
+      "meaning": "많을 다"
+    },
+    {
+      "num": 121,
+      "grade": 2,
+      "gradeNum": 41,
+      "char": "夜",
+      "onyomi": "ヤ",
+      "kunyomi": "よ,よる",
+      "meaning": "밤 야"
+    },
+    {
+      "num": 122,
+      "grade": 2,
+      "gradeNum": 42,
+      "char": "太",
+      "onyomi": "タイ,タ",
+      "kunyomi": "ふと。い,ふと。る",
+      "meaning": "클 태"
+    },
+    {
+      "num": 123,
+      "grade": 2,
+      "gradeNum": 43,
+      "char": "妹",
+      "onyomi": "マイ",
+      "kunyomi": "いもうと",
+      "meaning": "누이 매"
+    },
+    {
+      "num": 124,
+      "grade": 2,
+      "gradeNum": 44,
+      "char": "姉",
+      "onyomi": "シ",
+      "kunyomi": "あね",
+      "meaning": "손윗누이 자"
+    },
+    {
+      "num": 125,
+      "grade": 2,
+      "gradeNum": 45,
+      "char": "室",
+      "onyomi": "シツ",
+      "kunyomi": "むろ",
+      "meaning": "집 실"
+    },
+    {
+      "num": 126,
+      "grade": 2,
+      "gradeNum": 46,
+      "char": "家",
+      "onyomi": "カ,ケ",
+      "kunyomi": "いえ,や",
+      "meaning": "집 가"
+    },
+    {
+      "num": 127,
+      "grade": 2,
+      "gradeNum": 47,
+      "char": "寺",
+      "onyomi": "ジ",
+      "kunyomi": "てら",
+      "meaning": "절 사"
+    },
+    {
+      "num": 128,
+      "grade": 2,
+      "gradeNum": 48,
+      "char": "少",
+      "onyomi": "ショウ",
+      "kunyomi": "すく。ない,すこ。し",
+      "meaning": "적을 소"
+    },
+    {
+      "num": 129,
+      "grade": 2,
+      "gradeNum": 49,
+      "char": "岩",
+      "onyomi": "ガン",
+      "kunyomi": "いわ",
+      "meaning": "바위 암"
+    },
+    {
+      "num": 130,
+      "grade": 2,
+      "gradeNum": 50,
+      "char": "工",
+      "onyomi": "コウ,ク",
+      "kunyomi": "",
+      "meaning": "장인 공"
+    },
+    {
+      "num": 131,
+      "grade": 2,
+      "gradeNum": 51,
+      "char": "市",
+      "onyomi": "シ",
+      "kunyomi": "いち",
+      "meaning": "저자 시"
+    },
+    {
+      "num": 132,
+      "grade": 2,
+      "gradeNum": 52,
+      "char": "帰",
+      "onyomi": "キ",
+      "kunyomi": "かえ。る,かえ。す",
+      "meaning": "돌아갈 귀"
+    },
+    {
+      "num": 133,
+      "grade": 2,
+      "gradeNum": 53,
+      "char": "広",
+      "onyomi": "コウ",
+      "kunyomi": "ひろ。い,ひろ。まる,ひろ。める,ひろ。がる,ひろ。げる",
+      "meaning": "넓을 광"
+    },
+    {
+      "num": 134,
+      "grade": 2,
+      "gradeNum": 54,
+      "char": "店",
+      "onyomi": "テン",
+      "kunyomi": "みせ",
+      "meaning": "가게 점"
+    },
+    {
+      "num": 135,
+      "grade": 2,
+      "gradeNum": 55,
+      "char": "弓",
+      "onyomi": "キュウ",
+      "kunyomi": "ゆみ",
+      "meaning": "활 궁"
+    },
+    {
+      "num": 136,
+      "grade": 2,
+      "gradeNum": 56,
+      "char": "引",
+      "onyomi": "イン",
+      "kunyomi": "ひ。く,ひ。ける",
+      "meaning": "끌 인"
+    },
+    {
+      "num": 137,
+      "grade": 2,
+      "gradeNum": 57,
+      "char": "弟",
+      "onyomi": "テイ,ダイ,デ",
+      "kunyomi": "おとうと",
+      "meaning": "아우 제"
+    },
+    {
+      "num": 138,
+      "grade": 2,
+      "gradeNum": 58,
+      "char": "弱",
+      "onyomi": "ジャク",
+      "kunyomi": "よわ。い,よわ。る,よわ。まる,よわ。める",
+      "meaning": "약할 약"
+    },
+    {
+      "num": 139,
+      "grade": 2,
+      "gradeNum": 59,
+      "char": "強",
+      "onyomi": "キョウ,ゴウ",
+      "kunyomi": "つよ。い,つよ。まる,つよ。める,し。いる",
+      "meaning": "강할 강"
+    },
+    {
+      "num": 140,
+      "grade": 2,
+      "gradeNum": 60,
+      "char": "当",
+      "onyomi": "トウ",
+      "kunyomi": "あ。たる,あ。てる",
+      "meaning": "마땅 당"
+    },
+    {
+      "num": 141,
+      "grade": 2,
+      "gradeNum": 61,
+      "char": "形",
+      "onyomi": "ケイ,ギョウ",
+      "kunyomi": "かた,かたち",
+      "meaning": "모양 형"
+    },
+    {
+      "num": 142,
+      "grade": 2,
+      "gradeNum": 62,
+      "char": "後",
+      "onyomi": "ゴ,コウ",
+      "kunyomi": "のち,うし。ろ,あと,おく。れる",
+      "meaning": "뒤 후"
+    },
+    {
+      "num": 143,
+      "grade": 2,
+      "gradeNum": 63,
+      "char": "心",
+      "onyomi": "シン",
+      "kunyomi": "こころ",
+      "meaning": "마음 심"
+    },
+    {
+      "num": 144,
+      "grade": 2,
+      "gradeNum": 64,
+      "char": "思",
+      "onyomi": "シ",
+      "kunyomi": "おも。う",
+      "meaning": "생각 사"
+    },
+    {
+      "num": 145,
+      "grade": 2,
+      "gradeNum": 65,
+      "char": "戸",
+      "onyomi": "コ",
+      "kunyomi": "と",
+      "meaning": "지게 호"
+    },
+    {
+      "num": 146,
+      "grade": 2,
+      "gradeNum": 66,
+      "char": "才",
+      "onyomi": "サイ",
+      "kunyomi": "",
+      "meaning": "재주 재"
+    },
+    {
+      "num": 147,
+      "grade": 2,
+      "gradeNum": 67,
+      "char": "教",
+      "onyomi": "キョウ",
+      "kunyomi": "おし。える,おそ。わる",
+      "meaning": "가르칠 교"
+    },
+    {
+      "num": 148,
+      "grade": 2,
+      "gradeNum": 68,
+      "char": "数",
+      "onyomi": "スウ,ス",
+      "kunyomi": "かず,かぞ。える",
+      "meaning": "셈 수"
+    },
+    {
+      "num": 149,
+      "grade": 2,
+      "gradeNum": 69,
+      "char": "新",
+      "onyomi": "シン",
+      "kunyomi": "あたら。しい,あら。た,にい",
+      "meaning": "새 신"
+    },
+    {
+      "num": 150,
+      "grade": 2,
+      "gradeNum": 70,
+      "char": "方",
+      "onyomi": "ホウ",
+      "kunyomi": "かた",
+      "meaning": "모 방"
+    },
+    {
+      "num": 151,
+      "grade": 2,
+      "gradeNum": 71,
+      "char": "明",
+      "onyomi": "メイ,ミョウ",
+      "kunyomi": "あか。り,あか。るい,あ。ける,あ。く,あか。す",
+      "meaning": "밝을 명"
+    },
+    {
+      "num": 152,
+      "grade": 2,
+      "gradeNum": 72,
+      "char": "星",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "ほし",
+      "meaning": "별 성"
+    },
+    {
+      "num": 153,
+      "grade": 2,
+      "gradeNum": 73,
+      "char": "春",
+      "onyomi": "シュン",
+      "kunyomi": "はる",
+      "meaning": "봄 춘"
+    },
+    {
+      "num": 154,
+      "grade": 2,
+      "gradeNum": 74,
+      "char": "昼",
+      "onyomi": "チュウ",
+      "kunyomi": "ひる",
+      "meaning": "낮 주"
+    },
+    {
+      "num": 155,
+      "grade": 2,
+      "gradeNum": 75,
+      "char": "時",
+      "onyomi": "ジ",
+      "kunyomi": "とき",
+      "meaning": "때 시"
+    },
+    {
+      "num": 156,
+      "grade": 2,
+      "gradeNum": 76,
+      "char": "晴",
+      "onyomi": "セイ",
+      "kunyomi": "は。れる,は。らす",
+      "meaning": "갤 청"
+    },
+    {
+      "num": 157,
+      "grade": 2,
+      "gradeNum": 77,
+      "char": "曜",
+      "onyomi": "ヨウ",
+      "kunyomi": "",
+      "meaning": "빛날 요"
+    },
+    {
+      "num": 158,
+      "grade": 2,
+      "gradeNum": 78,
+      "char": "書",
+      "onyomi": "ショ",
+      "kunyomi": "か。く",
+      "meaning": "글 서"
+    },
+    {
+      "num": 159,
+      "grade": 2,
+      "gradeNum": 79,
+      "char": "朝",
+      "onyomi": "チョウ",
+      "kunyomi": "あさ",
+      "meaning": "아침 조"
+    },
+    {
+      "num": 160,
+      "grade": 2,
+      "gradeNum": 80,
+      "char": "来",
+      "onyomi": "ライ",
+      "kunyomi": "く。る,きた。る,きた。す",
+      "meaning": "올 래"
+    },
+    {
+      "num": 161,
+      "grade": 2,
+      "gradeNum": 81,
+      "char": "東",
+      "onyomi": "トウ",
+      "kunyomi": "ひがし",
+      "meaning": "동녘 동"
+    },
+    {
+      "num": 162,
+      "grade": 2,
+      "gradeNum": 82,
+      "char": "楽",
+      "onyomi": "ガク,ラク",
+      "kunyomi": "たの。しい,たの。しむ",
+      "meaning": "즐길 락"
+    },
+    {
+      "num": 163,
+      "grade": 2,
+      "gradeNum": 83,
+      "char": "歌",
+      "onyomi": "カ",
+      "kunyomi": "うた,うた。う",
+      "meaning": "노래 가"
+    },
+    {
+      "num": 164,
+      "grade": 2,
+      "gradeNum": 84,
+      "char": "止",
+      "onyomi": "シ",
+      "kunyomi": "と。まる,と。める",
+      "meaning": "그칠 지"
+    },
+    {
+      "num": 165,
+      "grade": 2,
+      "gradeNum": 85,
+      "char": "歩",
+      "onyomi": "ホ,ブ,フ",
+      "kunyomi": "ある。く,あゆ。む",
+      "meaning": "걸음 보"
+    },
+    {
+      "num": 166,
+      "grade": 2,
+      "gradeNum": 86,
+      "char": "母",
+      "onyomi": "ボ",
+      "kunyomi": "はは",
+      "meaning": "어미 모"
+    },
+    {
+      "num": 167,
+      "grade": 2,
+      "gradeNum": 87,
+      "char": "毎",
+      "onyomi": "マイ",
+      "kunyomi": "",
+      "meaning": "매양 매"
+    },
+    {
+      "num": 168,
+      "grade": 2,
+      "gradeNum": 88,
+      "char": "毛",
+      "onyomi": "モウ",
+      "kunyomi": "け",
+      "meaning": "터럭 모"
+    },
+    {
+      "num": 169,
+      "grade": 2,
+      "gradeNum": 89,
+      "char": "池",
+      "onyomi": "チ",
+      "kunyomi": "いけ",
+      "meaning": "못 지"
+    },
+    {
+      "num": 170,
+      "grade": 2,
+      "gradeNum": 90,
+      "char": "汽",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "물끓는김 기"
+    },
+    {
+      "num": 171,
+      "grade": 2,
+      "gradeNum": 91,
+      "char": "活",
+      "onyomi": "カツ",
+      "kunyomi": "",
+      "meaning": "살 활"
+    },
+    {
+      "num": 172,
+      "grade": 2,
+      "gradeNum": 92,
+      "char": "海",
+      "onyomi": "カイ",
+      "kunyomi": "うみ",
+      "meaning": "바다 해"
+    },
+    {
+      "num": 173,
+      "grade": 2,
+      "gradeNum": 93,
+      "char": "点",
+      "onyomi": "テン",
+      "kunyomi": "",
+      "meaning": "점 점"
+    },
+    {
+      "num": 174,
+      "grade": 2,
+      "gradeNum": 94,
+      "char": "父",
+      "onyomi": "フ",
+      "kunyomi": "ちち",
+      "meaning": "아비 부"
+    },
+    {
+      "num": 175,
+      "grade": 2,
+      "gradeNum": 95,
+      "char": "牛",
+      "onyomi": "ギュウ",
+      "kunyomi": "うし",
+      "meaning": "소 우"
+    },
+    {
+      "num": 176,
+      "grade": 2,
+      "gradeNum": 96,
+      "char": "理",
+      "onyomi": "リ",
+      "kunyomi": "",
+      "meaning": "다스릴 리"
+    },
+    {
+      "num": 177,
+      "grade": 2,
+      "gradeNum": 97,
+      "char": "用",
+      "onyomi": "ヨウ",
+      "kunyomi": "もち。いる",
+      "meaning": "쓸 용"
+    },
+    {
+      "num": 178,
+      "grade": 2,
+      "gradeNum": 98,
+      "char": "画",
+      "onyomi": "ガ,カク",
+      "kunyomi": "",
+      "meaning": "그림 화"
+    },
+    {
+      "num": 179,
+      "grade": 2,
+      "gradeNum": 99,
+      "char": "番",
+      "onyomi": "バン",
+      "kunyomi": "",
+      "meaning": "차례 번"
+    },
+    {
+      "num": 180,
+      "grade": 2,
+      "gradeNum": 100,
+      "char": "直",
+      "onyomi": "チョク,ジキ",
+      "kunyomi": "なお。す,なお。る,ただ。ちに",
+      "meaning": "곧을 직"
+    },
+    {
+      "num": 181,
+      "grade": 2,
+      "gradeNum": 101,
+      "char": "矢",
+      "onyomi": "シ",
+      "kunyomi": "や",
+      "meaning": "화살 시"
+    },
+    {
+      "num": 182,
+      "grade": 2,
+      "gradeNum": 102,
+      "char": "知",
+      "onyomi": "チ",
+      "kunyomi": "し。る",
+      "meaning": "알 지"
+    },
+    {
+      "num": 183,
+      "grade": 2,
+      "gradeNum": 103,
+      "char": "社",
+      "onyomi": "シャ",
+      "kunyomi": "やしろ",
+      "meaning": "모일 사"
+    },
+    {
+      "num": 184,
+      "grade": 2,
+      "gradeNum": 104,
+      "char": "秋",
+      "onyomi": "シュウ",
+      "kunyomi": "あき",
+      "meaning": "가을 추"
+    },
+    {
+      "num": 185,
+      "grade": 2,
+      "gradeNum": 105,
+      "char": "科",
+      "onyomi": "カ",
+      "kunyomi": "",
+      "meaning": "과목 과"
+    },
+    {
+      "num": 186,
+      "grade": 2,
+      "gradeNum": 106,
+      "char": "答",
+      "onyomi": "トウ",
+      "kunyomi": "こた。える,こた。え",
+      "meaning": "대답 답"
+    },
+    {
+      "num": 187,
+      "grade": 2,
+      "gradeNum": 107,
+      "char": "算",
+      "onyomi": "サン",
+      "kunyomi": "",
+      "meaning": "셈 산"
+    },
+    {
+      "num": 188,
+      "grade": 2,
+      "gradeNum": 108,
+      "char": "米",
+      "onyomi": "ベイ,マイ",
+      "kunyomi": "こめ",
+      "meaning": "쌀 미"
+    },
+    {
+      "num": 189,
+      "grade": 2,
+      "gradeNum": 109,
+      "char": "紙",
+      "onyomi": "シ",
+      "kunyomi": "かみ",
+      "meaning": "종이 지"
+    },
+    {
+      "num": 190,
+      "grade": 2,
+      "gradeNum": 110,
+      "char": "細",
+      "onyomi": "サイ",
+      "kunyomi": "ほそ。い,ほそ。る,こま。か,こま。かい",
+      "meaning": "가늘 세"
+    },
+    {
+      "num": 191,
+      "grade": 2,
+      "gradeNum": 111,
+      "char": "組",
+      "onyomi": "ソ",
+      "kunyomi": "く。む,くみ",
+      "meaning": "짤 조"
+    },
+    {
+      "num": 192,
+      "grade": 2,
+      "gradeNum": 112,
+      "char": "絵",
+      "onyomi": "カイ,エ",
+      "kunyomi": "",
+      "meaning": "그림 회"
+    },
+    {
+      "num": 193,
+      "grade": 2,
+      "gradeNum": 113,
+      "char": "線",
+      "onyomi": "セン",
+      "kunyomi": "",
+      "meaning": "줄 선"
+    },
+    {
+      "num": 194,
+      "grade": 2,
+      "gradeNum": 114,
+      "char": "羽",
+      "onyomi": "ウ",
+      "kunyomi": "は,はね",
+      "meaning": "깃 우"
+    },
+    {
+      "num": 195,
+      "grade": 2,
+      "gradeNum": 115,
+      "char": "考",
+      "onyomi": "コウ",
+      "kunyomi": "かんが。える",
+      "meaning": "생각할 고"
+    },
+    {
+      "num": 196,
+      "grade": 2,
+      "gradeNum": 116,
+      "char": "聞",
+      "onyomi": "ブン,モン",
+      "kunyomi": "き。く,き。こえる",
+      "meaning": "들을 문"
+    },
+    {
+      "num": 197,
+      "grade": 2,
+      "gradeNum": 117,
+      "char": "肉",
+      "onyomi": "ニク",
+      "kunyomi": "",
+      "meaning": "고기 육"
+    },
+    {
+      "num": 198,
+      "grade": 2,
+      "gradeNum": 118,
+      "char": "自",
+      "onyomi": "ジ,シ",
+      "kunyomi": "みずか。ら",
+      "meaning": "스스로 자"
+    },
+    {
+      "num": 199,
+      "grade": 2,
+      "gradeNum": 119,
+      "char": "船",
+      "onyomi": "セン",
+      "kunyomi": "ふね,ふな",
+      "meaning": "배 선"
+    },
+    {
+      "num": 200,
+      "grade": 2,
+      "gradeNum": 120,
+      "char": "色",
+      "onyomi": "ショク,シキ",
+      "kunyomi": "いろ",
+      "meaning": "빛 색"
+    },
+    {
+      "num": 201,
+      "grade": 2,
+      "gradeNum": 121,
+      "char": "茶",
+      "onyomi": "チャ,サ",
+      "kunyomi": "",
+      "meaning": "차 다"
+    },
+    {
+      "num": 202,
+      "grade": 2,
+      "gradeNum": 122,
+      "char": "行",
+      "onyomi": "コウ,ギョウ,アン",
+      "kunyomi": "い。く,ゆ。く,おこな。う",
+      "meaning": "다닐 행"
+    },
+    {
+      "num": 203,
+      "grade": 2,
+      "gradeNum": 123,
+      "char": "西",
+      "onyomi": "セイ,サイ",
+      "kunyomi": "にし",
+      "meaning": "서녘 서"
+    },
+    {
+      "num": 204,
+      "grade": 2,
+      "gradeNum": 124,
+      "char": "親",
+      "onyomi": "シン",
+      "kunyomi": "おや,した。しい,した。しむ",
+      "meaning": "친할 친"
+    },
+    {
+      "num": 205,
+      "grade": 2,
+      "gradeNum": 125,
+      "char": "角",
+      "onyomi": "カク",
+      "kunyomi": "かど,つの",
+      "meaning": "뿔 각"
+    },
+    {
+      "num": 206,
+      "grade": 2,
+      "gradeNum": 126,
+      "char": "言",
+      "onyomi": "ゲン,ゴン",
+      "kunyomi": "い。う,こと",
+      "meaning": "말씀 언"
+    },
+    {
+      "num": 207,
+      "grade": 2,
+      "gradeNum": 127,
+      "char": "計",
+      "onyomi": "ケイ",
+      "kunyomi": "はか。る,はか。らう",
+      "meaning": "셀 계"
+    },
+    {
+      "num": 208,
+      "grade": 2,
+      "gradeNum": 128,
+      "char": "記",
+      "onyomi": "キ",
+      "kunyomi": "しる。す",
+      "meaning": "기록할 기"
+    },
+    {
+      "num": 209,
+      "grade": 2,
+      "gradeNum": 129,
+      "char": "話",
+      "onyomi": "ワ",
+      "kunyomi": "はな。す,はなし",
+      "meaning": "말씀 화"
+    },
+    {
+      "num": 210,
+      "grade": 2,
+      "gradeNum": 130,
+      "char": "語",
+      "onyomi": "ゴ",
+      "kunyomi": "かた。る,かた。らう",
+      "meaning": "말씀 어"
+    },
+    {
+      "num": 211,
+      "grade": 2,
+      "gradeNum": 131,
+      "char": "読",
+      "onyomi": "ドク,トク,トウ",
+      "kunyomi": "よ。む",
+      "meaning": "읽을 독"
+    },
+    {
+      "num": 212,
+      "grade": 2,
+      "gradeNum": 132,
+      "char": "谷",
+      "onyomi": "コク",
+      "kunyomi": "たに",
+      "meaning": "골 곡"
+    },
+    {
+      "num": 213,
+      "grade": 2,
+      "gradeNum": 133,
+      "char": "買",
+      "onyomi": "バイ",
+      "kunyomi": "か。う",
+      "meaning": "살 매"
+    },
+    {
+      "num": 214,
+      "grade": 2,
+      "gradeNum": 134,
+      "char": "走",
+      "onyomi": "ソウ",
+      "kunyomi": "はし。る",
+      "meaning": "달릴 주"
+    },
+    {
+      "num": 215,
+      "grade": 2,
+      "gradeNum": 135,
+      "char": "近",
+      "onyomi": "キン",
+      "kunyomi": "ちか。い",
+      "meaning": "가까울 근"
+    },
+    {
+      "num": 216,
+      "grade": 2,
+      "gradeNum": 136,
+      "char": "通",
+      "onyomi": "ツウ,ツ",
+      "kunyomi": "とお。る,とお。す,かよ。う",
+      "meaning": "통할 통"
+    },
+    {
+      "num": 217,
+      "grade": 2,
+      "gradeNum": 137,
+      "char": "週",
+      "onyomi": "シュウ",
+      "kunyomi": "",
+      "meaning": "주일 주"
+    },
+    {
+      "num": 218,
+      "grade": 2,
+      "gradeNum": 138,
+      "char": "道",
+      "onyomi": "ドウ,トウ",
+      "kunyomi": "みち",
+      "meaning": "길 도"
+    },
+    {
+      "num": 219,
+      "grade": 2,
+      "gradeNum": 139,
+      "char": "遠",
+      "onyomi": "エン,オン",
+      "kunyomi": "とお。い",
+      "meaning": "멀 원"
+    },
+    {
+      "num": 220,
+      "grade": 2,
+      "gradeNum": 140,
+      "char": "里",
+      "onyomi": "リ",
+      "kunyomi": "さと",
+      "meaning": "마을 리"
+    },
+    {
+      "num": 221,
+      "grade": 2,
+      "gradeNum": 141,
+      "char": "野",
+      "onyomi": "ヤ",
+      "kunyomi": "の",
+      "meaning": "들 야"
+    },
+    {
+      "num": 222,
+      "grade": 2,
+      "gradeNum": 142,
+      "char": "長",
+      "onyomi": "チョウ",
+      "kunyomi": "なが。い",
+      "meaning": "길 장"
+    },
+    {
+      "num": 223,
+      "grade": 2,
+      "gradeNum": 143,
+      "char": "門",
+      "onyomi": "モン",
+      "kunyomi": "かど",
+      "meaning": "문 문"
+    },
+    {
+      "num": 224,
+      "grade": 2,
+      "gradeNum": 144,
+      "char": "間",
+      "onyomi": "カン,ケン",
+      "kunyomi": "あいだ,ま",
+      "meaning": "사이 간"
+    },
+    {
+      "num": 225,
+      "grade": 2,
+      "gradeNum": 145,
+      "char": "雪",
+      "onyomi": "セツ",
+      "kunyomi": "ゆき",
+      "meaning": "눈 설"
+    },
+    {
+      "num": 226,
+      "grade": 2,
+      "gradeNum": 146,
+      "char": "雲",
+      "onyomi": "ウン",
+      "kunyomi": "くも",
+      "meaning": "구름 운"
+    },
+    {
+      "num": 227,
+      "grade": 2,
+      "gradeNum": 147,
+      "char": "電",
+      "onyomi": "デン",
+      "kunyomi": "",
+      "meaning": "번개 전"
+    },
+    {
+      "num": 228,
+      "grade": 2,
+      "gradeNum": 148,
+      "char": "頭",
+      "onyomi": "トウ,ズ,ト",
+      "kunyomi": "あたま,かしら",
+      "meaning": "머리 두"
+    },
+    {
+      "num": 229,
+      "grade": 2,
+      "gradeNum": 149,
+      "char": "顔",
+      "onyomi": "ガン",
+      "kunyomi": "かお",
+      "meaning": "낯 안"
+    },
+    {
+      "num": 230,
+      "grade": 2,
+      "gradeNum": 150,
+      "char": "風",
+      "onyomi": "フウ,フ",
+      "kunyomi": "かぜ,かざ",
+      "meaning": "바람 풍"
+    },
+    {
+      "num": 231,
+      "grade": 2,
+      "gradeNum": 151,
+      "char": "食",
+      "onyomi": "ショク,ジキ",
+      "kunyomi": "く。う,く。らう,た。べる",
+      "meaning": "밥 식"
+    },
+    {
+      "num": 232,
+      "grade": 2,
+      "gradeNum": 152,
+      "char": "首",
+      "onyomi": "シュ",
+      "kunyomi": "くび",
+      "meaning": "머리 수"
+    },
+    {
+      "num": 233,
+      "grade": 2,
+      "gradeNum": 153,
+      "char": "馬",
+      "onyomi": "バ",
+      "kunyomi": "うま,ま",
+      "meaning": "말 마"
+    },
+    {
+      "num": 234,
+      "grade": 2,
+      "gradeNum": 154,
+      "char": "高",
+      "onyomi": "コウ",
+      "kunyomi": "たか。い,たか,たか。まる,たか。める",
+      "meaning": "높을 고"
+    },
+    {
+      "num": 235,
+      "grade": 2,
+      "gradeNum": 155,
+      "char": "魚",
+      "onyomi": "ギョ",
+      "kunyomi": "うお,さかな",
+      "meaning": "물고기 어"
+    },
+    {
+      "num": 236,
+      "grade": 2,
+      "gradeNum": 156,
+      "char": "鳥",
+      "onyomi": "チョウ",
+      "kunyomi": "とり",
+      "meaning": "새 조"
+    },
+    {
+      "num": 237,
+      "grade": 2,
+      "gradeNum": 157,
+      "char": "鳴",
+      "onyomi": "メイ",
+      "kunyomi": "な。く,な。る,な。らす",
+      "meaning": "울 명"
+    },
+    {
+      "num": 238,
+      "grade": 2,
+      "gradeNum": 158,
+      "char": "麦",
+      "onyomi": "バク",
+      "kunyomi": "むぎ",
+      "meaning": "보리 맥"
+    },
+    {
+      "num": 239,
+      "grade": 2,
+      "gradeNum": 159,
+      "char": "黄",
+      "onyomi": "コウ,オウ",
+      "kunyomi": "き,こ",
+      "meaning": "누를 황"
+    },
+    {
+      "num": 240,
+      "grade": 2,
+      "gradeNum": 160,
+      "char": "黒",
+      "onyomi": "コク",
+      "kunyomi": "くろ,くろ。い",
+      "meaning": "검을 흑"
+    },
+    {
+      "num": 241,
+      "grade": 3,
+      "gradeNum": 1,
+      "char": "丁",
+      "onyomi": "チョウ,テイ",
+      "kunyomi": "",
+      "meaning": "고무래 정"
+    },
+    {
+      "num": 242,
+      "grade": 3,
+      "gradeNum": 2,
+      "char": "世",
+      "onyomi": "セイ,セ",
+      "kunyomi": "よ",
+      "meaning": "인간 세"
+    },
+    {
+      "num": 243,
+      "grade": 3,
+      "gradeNum": 3,
+      "char": "両",
+      "onyomi": "リョウ",
+      "kunyomi": "",
+      "meaning": "두 량"
+    },
+    {
+      "num": 244,
+      "grade": 3,
+      "gradeNum": 4,
+      "char": "主",
+      "onyomi": "シュ,ス",
+      "kunyomi": "ぬし,おも",
+      "meaning": "주인 주"
+    },
+    {
+      "num": 245,
+      "grade": 3,
+      "gradeNum": 5,
+      "char": "乗",
+      "onyomi": "ジョウ",
+      "kunyomi": "の。る,の。せる",
+      "meaning": "탈 승"
+    },
+    {
+      "num": 246,
+      "grade": 3,
+      "gradeNum": 6,
+      "char": "予",
+      "onyomi": "ヨ",
+      "kunyomi": "あらかじ。め",
+      "meaning": "미리 예"
+    },
+    {
+      "num": 247,
+      "grade": 3,
+      "gradeNum": 7,
+      "char": "事",
+      "onyomi": "ジ,ズ",
+      "kunyomi": "こと",
+      "meaning": "일 사"
+    },
+    {
+      "num": 248,
+      "grade": 3,
+      "gradeNum": 8,
+      "char": "仕",
+      "onyomi": "シ,ジ",
+      "kunyomi": "つか。える",
+      "meaning": "섬길 사"
+    },
+    {
+      "num": 249,
+      "grade": 3,
+      "gradeNum": 9,
+      "char": "他",
+      "onyomi": "タ",
+      "kunyomi": "ほか",
+      "meaning": "다를 타"
+    },
+    {
+      "num": 250,
+      "grade": 3,
+      "gradeNum": 10,
+      "char": "代",
+      "onyomi": "ダイ,タイ",
+      "kunyomi": "か。わる,か。える,よ,しろ",
+      "meaning": "대신할 대"
+    },
+    {
+      "num": 251,
+      "grade": 3,
+      "gradeNum": 11,
+      "char": "住",
+      "onyomi": "ジュウ",
+      "kunyomi": "す。む,す。まう",
+      "meaning": "살 주"
+    },
+    {
+      "num": 252,
+      "grade": 3,
+      "gradeNum": 12,
+      "char": "使",
+      "onyomi": "シ",
+      "kunyomi": "つか。う",
+      "meaning": "부릴 사"
+    },
+    {
+      "num": 253,
+      "grade": 3,
+      "gradeNum": 13,
+      "char": "係",
+      "onyomi": "ケイ",
+      "kunyomi": "かかり,かか。る",
+      "meaning": "맬 계"
+    },
+    {
+      "num": 254,
+      "grade": 3,
+      "gradeNum": 14,
+      "char": "倍",
+      "onyomi": "バイ",
+      "kunyomi": "",
+      "meaning": "곱 배"
+    },
+    {
+      "num": 255,
+      "grade": 3,
+      "gradeNum": 15,
+      "char": "全",
+      "onyomi": "ゼン",
+      "kunyomi": "まった。く,すべ。て",
+      "meaning": "온전 전"
+    },
+    {
+      "num": 256,
+      "grade": 3,
+      "gradeNum": 16,
+      "char": "具",
+      "onyomi": "グ",
+      "kunyomi": "",
+      "meaning": "갖출 구"
+    },
+    {
+      "num": 257,
+      "grade": 3,
+      "gradeNum": 17,
+      "char": "写",
+      "onyomi": "シャ",
+      "kunyomi": "うつ。す,うつ。る",
+      "meaning": "베낄 사"
+    },
+    {
+      "num": 258,
+      "grade": 3,
+      "gradeNum": 18,
+      "char": "列",
+      "onyomi": "レツ",
+      "kunyomi": "",
+      "meaning": "벌일 열"
+    },
+    {
+      "num": 259,
+      "grade": 3,
+      "gradeNum": 19,
+      "char": "助",
+      "onyomi": "ジョ",
+      "kunyomi": "たす。ける,たす。かる,すけ",
+      "meaning": "도울 조"
+    },
+    {
+      "num": 260,
+      "grade": 3,
+      "gradeNum": 20,
+      "char": "勉",
+      "onyomi": "ベン",
+      "kunyomi": "",
+      "meaning": "힘쓸 면"
+    },
+    {
+      "num": 261,
+      "grade": 3,
+      "gradeNum": 21,
+      "char": "動",
+      "onyomi": "ドウ",
+      "kunyomi": "うご。く,うご。かす",
+      "meaning": "움직일 동"
+    },
+    {
+      "num": 262,
+      "grade": 3,
+      "gradeNum": 22,
+      "char": "勝",
+      "onyomi": "ショウ",
+      "kunyomi": "か。つ,まさ。る",
+      "meaning": "이길 승"
+    },
+    {
+      "num": 263,
+      "grade": 3,
+      "gradeNum": 23,
+      "char": "化",
+      "onyomi": "カ,ケ",
+      "kunyomi": "ば。ける,ば。かす",
+      "meaning": "될 화"
+    },
+    {
+      "num": 264,
+      "grade": 3,
+      "gradeNum": 24,
+      "char": "区",
+      "onyomi": "ク",
+      "kunyomi": "",
+      "meaning": "구역 구"
+    },
+    {
+      "num": 265,
+      "grade": 3,
+      "gradeNum": 25,
+      "char": "医",
+      "onyomi": "イ",
+      "kunyomi": "",
+      "meaning": "의원 의"
+    },
+    {
+      "num": 266,
+      "grade": 3,
+      "gradeNum": 26,
+      "char": "去",
+      "onyomi": "キョ,コ",
+      "kunyomi": "さ。る",
+      "meaning": "갈 거"
+    },
+    {
+      "num": 267,
+      "grade": 3,
+      "gradeNum": 27,
+      "char": "反",
+      "onyomi": "ハン,ホン,タン",
+      "kunyomi": "そ。る,そ。らす",
+      "meaning": "돌이킬 반"
+    },
+    {
+      "num": 268,
+      "grade": 3,
+      "gradeNum": 28,
+      "char": "取",
+      "onyomi": "シュ",
+      "kunyomi": "と。る",
+      "meaning": "가질 취"
+    },
+    {
+      "num": 269,
+      "grade": 3,
+      "gradeNum": 29,
+      "char": "受",
+      "onyomi": "ジュ",
+      "kunyomi": "う。ける,う。かる",
+      "meaning": "받을 수"
+    },
+    {
+      "num": 270,
+      "grade": 3,
+      "gradeNum": 30,
+      "char": "号",
+      "onyomi": "ゴウ",
+      "kunyomi": "",
+      "meaning": "이름 호"
+    },
+    {
+      "num": 271,
+      "grade": 3,
+      "gradeNum": 31,
+      "char": "向",
+      "onyomi": "コウ",
+      "kunyomi": "む。く,む。ける,む。かう,む。こう",
+      "meaning": "향할 향"
+    },
+    {
+      "num": 272,
+      "grade": 3,
+      "gradeNum": 32,
+      "char": "君",
+      "onyomi": "クン",
+      "kunyomi": "きみ",
+      "meaning": "임금 군"
+    },
+    {
+      "num": 273,
+      "grade": 3,
+      "gradeNum": 33,
+      "char": "味",
+      "onyomi": "ミ",
+      "kunyomi": "あじ,あじ。わう",
+      "meaning": "맛 미"
+    },
+    {
+      "num": 274,
+      "grade": 3,
+      "gradeNum": 34,
+      "char": "命",
+      "onyomi": "メイ,ミョウ",
+      "kunyomi": "いのち",
+      "meaning": "목숨 명"
+    },
+    {
+      "num": 275,
+      "grade": 3,
+      "gradeNum": 35,
+      "char": "和",
+      "onyomi": "ワ,オ",
+      "kunyomi": "やわ。らぐ,やわ。らげる,なご。む,なご。やか",
+      "meaning": "화할 화"
+    },
+    {
+      "num": 276,
+      "grade": 3,
+      "gradeNum": 36,
+      "char": "品",
+      "onyomi": "ヒン",
+      "kunyomi": "しな",
+      "meaning": "물건 품"
+    },
+    {
+      "num": 277,
+      "grade": 3,
+      "gradeNum": 37,
+      "char": "員",
+      "onyomi": "イン",
+      "kunyomi": "",
+      "meaning": "인원 원"
+    },
+    {
+      "num": 278,
+      "grade": 3,
+      "gradeNum": 38,
+      "char": "商",
+      "onyomi": "ショウ",
+      "kunyomi": "あきな。う",
+      "meaning": "장사 상"
+    },
+    {
+      "num": 279,
+      "grade": 3,
+      "gradeNum": 39,
+      "char": "問",
+      "onyomi": "モン",
+      "kunyomi": "と。う,と。い,とん",
+      "meaning": "물을 문"
+    },
+    {
+      "num": 280,
+      "grade": 3,
+      "gradeNum": 40,
+      "char": "坂",
+      "onyomi": "ハン",
+      "kunyomi": "さか",
+      "meaning": "언덕 판"
+    },
+    {
+      "num": 281,
+      "grade": 3,
+      "gradeNum": 41,
+      "char": "央",
+      "onyomi": "オウ",
+      "kunyomi": "",
+      "meaning": "가운데 앙"
+    },
+    {
+      "num": 282,
+      "grade": 3,
+      "gradeNum": 42,
+      "char": "始",
+      "onyomi": "シ",
+      "kunyomi": "はじ。める,はじ。まる",
+      "meaning": "비로소 시"
+    },
+    {
+      "num": 283,
+      "grade": 3,
+      "gradeNum": 43,
+      "char": "委",
+      "onyomi": "イ",
+      "kunyomi": "ゆだ。ねる",
+      "meaning": "맡길 위"
+    },
+    {
+      "num": 284,
+      "grade": 3,
+      "gradeNum": 44,
+      "char": "守",
+      "onyomi": "シュ,ス",
+      "kunyomi": "まも。る,も。り",
+      "meaning": "지킬 수"
+    },
+    {
+      "num": 285,
+      "grade": 3,
+      "gradeNum": 45,
+      "char": "安",
+      "onyomi": "アン",
+      "kunyomi": "やす。い",
+      "meaning": "편안 안"
+    },
+    {
+      "num": 286,
+      "grade": 3,
+      "gradeNum": 46,
+      "char": "定",
+      "onyomi": "テイ,ジョウ",
+      "kunyomi": "さだ。める,さだ。まる,さだ。か",
+      "meaning": "정할 정"
+    },
+    {
+      "num": 287,
+      "grade": 3,
+      "gradeNum": 47,
+      "char": "実",
+      "onyomi": "ジツ",
+      "kunyomi": "み,みの。る",
+      "meaning": "열매 실"
+    },
+    {
+      "num": 288,
+      "grade": 3,
+      "gradeNum": 48,
+      "char": "客",
+      "onyomi": "キャク,カク",
+      "kunyomi": "",
+      "meaning": "손 객"
+    },
+    {
+      "num": 289,
+      "grade": 3,
+      "gradeNum": 49,
+      "char": "宮",
+      "onyomi": "キュウ,グウ,ク",
+      "kunyomi": "みや",
+      "meaning": "집 궁"
+    },
+    {
+      "num": 290,
+      "grade": 3,
+      "gradeNum": 50,
+      "char": "宿",
+      "onyomi": "シュク",
+      "kunyomi": "やど,やど。る,やど。す",
+      "meaning": "잘 숙"
+    },
+    {
+      "num": 291,
+      "grade": 3,
+      "gradeNum": 51,
+      "char": "寒",
+      "onyomi": "カン",
+      "kunyomi": "さむ。い",
+      "meaning": "찰 한"
+    },
+    {
+      "num": 292,
+      "grade": 3,
+      "gradeNum": 52,
+      "char": "対",
+      "onyomi": "タイ,ツイ",
+      "kunyomi": "",
+      "meaning": "대할 대"
+    },
+    {
+      "num": 293,
+      "grade": 3,
+      "gradeNum": 53,
+      "char": "局",
+      "onyomi": "キョク",
+      "kunyomi": "",
+      "meaning": "판 국"
+    },
+    {
+      "num": 294,
+      "grade": 3,
+      "gradeNum": 54,
+      "char": "屋",
+      "onyomi": "オク",
+      "kunyomi": "や",
+      "meaning": "집 옥"
+    },
+    {
+      "num": 295,
+      "grade": 3,
+      "gradeNum": 55,
+      "char": "岸",
+      "onyomi": "ガン",
+      "kunyomi": "きし",
+      "meaning": "언덕 안"
+    },
+    {
+      "num": 296,
+      "grade": 3,
+      "gradeNum": 56,
+      "char": "島",
+      "onyomi": "トウ",
+      "kunyomi": "しま",
+      "meaning": "섬 도"
+    },
+    {
+      "num": 297,
+      "grade": 3,
+      "gradeNum": 57,
+      "char": "州",
+      "onyomi": "シュウ",
+      "kunyomi": "す",
+      "meaning": "고을 주"
+    },
+    {
+      "num": 298,
+      "grade": 3,
+      "gradeNum": 58,
+      "char": "帳",
+      "onyomi": "チョウ",
+      "kunyomi": "",
+      "meaning": "장막 장"
+    },
+    {
+      "num": 299,
+      "grade": 3,
+      "gradeNum": 59,
+      "char": "平",
+      "onyomi": "ヘイ,ビョウ",
+      "kunyomi": "たい。ら,ひら",
+      "meaning": "평평할 평"
+    },
+    {
+      "num": 300,
+      "grade": 3,
+      "gradeNum": 60,
+      "char": "幸",
+      "onyomi": "コウ",
+      "kunyomi": "さいわ。い,さち,しあわ。せ",
+      "meaning": "다행 행"
+    },
+    {
+      "num": 301,
+      "grade": 3,
+      "gradeNum": 61,
+      "char": "度",
+      "onyomi": "ド,ト,タク",
+      "kunyomi": "たび",
+      "meaning": "법도 도"
+    },
+    {
+      "num": 302,
+      "grade": 3,
+      "gradeNum": 62,
+      "char": "庫",
+      "onyomi": "コ,ク",
+      "kunyomi": "",
+      "meaning": "곳집 고"
+    },
+    {
+      "num": 303,
+      "grade": 3,
+      "gradeNum": 63,
+      "char": "庭",
+      "onyomi": "テイ",
+      "kunyomi": "にわ",
+      "meaning": "뜰 정"
+    },
+    {
+      "num": 304,
+      "grade": 3,
+      "gradeNum": 64,
+      "char": "式",
+      "onyomi": "シキ",
+      "kunyomi": "",
+      "meaning": "법 식"
+    },
+    {
+      "num": 305,
+      "grade": 3,
+      "gradeNum": 65,
+      "char": "役",
+      "onyomi": "ヤク,エキ",
+      "kunyomi": "",
+      "meaning": "부릴 역"
+    },
+    {
+      "num": 306,
+      "grade": 3,
+      "gradeNum": 66,
+      "char": "待",
+      "onyomi": "タイ",
+      "kunyomi": "ま。つ",
+      "meaning": "기다릴 대"
+    },
+    {
+      "num": 307,
+      "grade": 3,
+      "gradeNum": 67,
+      "char": "急",
+      "onyomi": "キュウ",
+      "kunyomi": "いそ。ぐ",
+      "meaning": "급할 급"
+    },
+    {
+      "num": 308,
+      "grade": 3,
+      "gradeNum": 68,
+      "char": "息",
+      "onyomi": "ソク",
+      "kunyomi": "いき",
+      "meaning": "쉴 식"
+    },
+    {
+      "num": 309,
+      "grade": 3,
+      "gradeNum": 69,
+      "char": "悪",
+      "onyomi": "アク,オ",
+      "kunyomi": "わる。い",
+      "meaning": "악할 악"
+    },
+    {
+      "num": 310,
+      "grade": 3,
+      "gradeNum": 70,
+      "char": "悲",
+      "onyomi": "ヒ",
+      "kunyomi": "かな。しい,かな。しむ",
+      "meaning": "슬플 비"
+    },
+    {
+      "num": 311,
+      "grade": 3,
+      "gradeNum": 71,
+      "char": "想",
+      "onyomi": "ソウ,ソ",
+      "kunyomi": "",
+      "meaning": "생각 상"
+    },
+    {
+      "num": 312,
+      "grade": 3,
+      "gradeNum": 72,
+      "char": "意",
+      "onyomi": "イ",
+      "kunyomi": "",
+      "meaning": "뜻 의"
+    },
+    {
+      "num": 313,
+      "grade": 3,
+      "gradeNum": 73,
+      "char": "感",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "느낄 감"
+    },
+    {
+      "num": 314,
+      "grade": 3,
+      "gradeNum": 74,
+      "char": "所",
+      "onyomi": "ショ",
+      "kunyomi": "ところ",
+      "meaning": "바 소"
+    },
+    {
+      "num": 315,
+      "grade": 3,
+      "gradeNum": 75,
+      "char": "打",
+      "onyomi": "ダ",
+      "kunyomi": "う。つ",
+      "meaning": "칠 타"
+    },
+    {
+      "num": 316,
+      "grade": 3,
+      "gradeNum": 76,
+      "char": "投",
+      "onyomi": "トウ",
+      "kunyomi": "な。げる",
+      "meaning": "던질 투"
+    },
+    {
+      "num": 317,
+      "grade": 3,
+      "gradeNum": 77,
+      "char": "拾",
+      "onyomi": "シュウ",
+      "kunyomi": "ひろ。う",
+      "meaning": "주울 습"
+    },
+    {
+      "num": 318,
+      "grade": 3,
+      "gradeNum": 78,
+      "char": "持",
+      "onyomi": "ジ",
+      "kunyomi": "も。つ",
+      "meaning": "가질 지"
+    },
+    {
+      "num": 319,
+      "grade": 3,
+      "gradeNum": 79,
+      "char": "指",
+      "onyomi": "シ",
+      "kunyomi": "ゆび,さ。す",
+      "meaning": "손가락 지"
+    },
+    {
+      "num": 320,
+      "grade": 3,
+      "gradeNum": 80,
+      "char": "放",
+      "onyomi": "ホウ",
+      "kunyomi": "はな。す,はな。つ,はな。れる,ほう。る",
+      "meaning": "놓을 방"
+    },
+    {
+      "num": 321,
+      "grade": 3,
+      "gradeNum": 81,
+      "char": "整",
+      "onyomi": "セイ",
+      "kunyomi": "ととの。える,ととの。う",
+      "meaning": "가지런할 정"
+    },
+    {
+      "num": 322,
+      "grade": 3,
+      "gradeNum": 82,
+      "char": "旅",
+      "onyomi": "リョ",
+      "kunyomi": "たび",
+      "meaning": "나그네 려"
+    },
+    {
+      "num": 323,
+      "grade": 3,
+      "gradeNum": 83,
+      "char": "族",
+      "onyomi": "ゾク",
+      "kunyomi": "",
+      "meaning": "겨레 족"
+    },
+    {
+      "num": 324,
+      "grade": 3,
+      "gradeNum": 84,
+      "char": "昔",
+      "onyomi": "セキ,シャク",
+      "kunyomi": "むかし",
+      "meaning": "예 석"
+    },
+    {
+      "num": 325,
+      "grade": 3,
+      "gradeNum": 85,
+      "char": "昭",
+      "onyomi": "ショウ",
+      "kunyomi": "",
+      "meaning": "밝을 소"
+    },
+    {
+      "num": 326,
+      "grade": 3,
+      "gradeNum": 86,
+      "char": "暑",
+      "onyomi": "ショ",
+      "kunyomi": "あつ。い",
+      "meaning": "더울 서"
+    },
+    {
+      "num": 327,
+      "grade": 3,
+      "gradeNum": 87,
+      "char": "暗",
+      "onyomi": "アン",
+      "kunyomi": "くら。い",
+      "meaning": "어두울 암"
+    },
+    {
+      "num": 328,
+      "grade": 3,
+      "gradeNum": 88,
+      "char": "曲",
+      "onyomi": "キョク",
+      "kunyomi": "ま。がる,ま。げる",
+      "meaning": "굽을 곡"
+    },
+    {
+      "num": 329,
+      "grade": 3,
+      "gradeNum": 89,
+      "char": "有",
+      "onyomi": "ユウ,ウ",
+      "kunyomi": "あ。る",
+      "meaning": "있을 유"
+    },
+    {
+      "num": 330,
+      "grade": 3,
+      "gradeNum": 90,
+      "char": "服",
+      "onyomi": "フク",
+      "kunyomi": "",
+      "meaning": "옷 복"
+    },
+    {
+      "num": 331,
+      "grade": 3,
+      "gradeNum": 91,
+      "char": "期",
+      "onyomi": "キ,ゴ",
+      "kunyomi": "",
+      "meaning": "기약할 기"
+    },
+    {
+      "num": 332,
+      "grade": 3,
+      "gradeNum": 92,
+      "char": "板",
+      "onyomi": "ハン,バン",
+      "kunyomi": "いた",
+      "meaning": "널 판"
+    },
+    {
+      "num": 333,
+      "grade": 3,
+      "gradeNum": 93,
+      "char": "柱",
+      "onyomi": "チュウ",
+      "kunyomi": "はしら",
+      "meaning": "기둥 주"
+    },
+    {
+      "num": 334,
+      "grade": 3,
+      "gradeNum": 94,
+      "char": "根",
+      "onyomi": "コン",
+      "kunyomi": "ね",
+      "meaning": "뿌리 근"
+    },
+    {
+      "num": 335,
+      "grade": 3,
+      "gradeNum": 95,
+      "char": "植",
+      "onyomi": "ショク",
+      "kunyomi": "う。える,う。わる",
+      "meaning": "심을 식"
+    },
+    {
+      "num": 336,
+      "grade": 3,
+      "gradeNum": 96,
+      "char": "業",
+      "onyomi": "ギョウ,ゴウ",
+      "kunyomi": "わざ",
+      "meaning": "업 업"
+    },
+    {
+      "num": 337,
+      "grade": 3,
+      "gradeNum": 97,
+      "char": "様",
+      "onyomi": "ヨウ",
+      "kunyomi": "さま",
+      "meaning": "모양 양"
+    },
+    {
+      "num": 338,
+      "grade": 3,
+      "gradeNum": 98,
+      "char": "横",
+      "onyomi": "オウ",
+      "kunyomi": "よこ",
+      "meaning": "가로 횡"
+    },
+    {
+      "num": 339,
+      "grade": 3,
+      "gradeNum": 99,
+      "char": "橋",
+      "onyomi": "キョウ",
+      "kunyomi": "はし",
+      "meaning": "다리 교"
+    },
+    {
+      "num": 340,
+      "grade": 3,
+      "gradeNum": 100,
+      "char": "次",
+      "onyomi": "ジ,シ",
+      "kunyomi": "つぎ,つ。ぐ",
+      "meaning": "버금 차"
+    },
+    {
+      "num": 341,
+      "grade": 3,
+      "gradeNum": 101,
+      "char": "歯",
+      "onyomi": "シ",
+      "kunyomi": "は",
+      "meaning": "이 치"
+    },
+    {
+      "num": 342,
+      "grade": 3,
+      "gradeNum": 102,
+      "char": "死",
+      "onyomi": "シ",
+      "kunyomi": "し。ぬ",
+      "meaning": "죽을 사"
+    },
+    {
+      "num": 343,
+      "grade": 3,
+      "gradeNum": 103,
+      "char": "氷",
+      "onyomi": "ヒョウ",
+      "kunyomi": "こおり,ひ",
+      "meaning": "얼음 빙"
+    },
+    {
+      "num": 344,
+      "grade": 3,
+      "gradeNum": 104,
+      "char": "決",
+      "onyomi": "ケツ",
+      "kunyomi": "き。める,き。まる",
+      "meaning": "결단할 결"
+    },
+    {
+      "num": 345,
+      "grade": 3,
+      "gradeNum": 105,
+      "char": "油",
+      "onyomi": "ユ",
+      "kunyomi": "あぶら",
+      "meaning": "기름 유"
+    },
+    {
+      "num": 346,
+      "grade": 3,
+      "gradeNum": 106,
+      "char": "波",
+      "onyomi": "ハ",
+      "kunyomi": "なみ",
+      "meaning": "물결 파"
+    },
+    {
+      "num": 347,
+      "grade": 3,
+      "gradeNum": 107,
+      "char": "注",
+      "onyomi": "チュウ",
+      "kunyomi": "そそ。ぐ",
+      "meaning": "부을 주"
+    },
+    {
+      "num": 348,
+      "grade": 3,
+      "gradeNum": 108,
+      "char": "泳",
+      "onyomi": "エイ",
+      "kunyomi": "およ。ぐ",
+      "meaning": "헤엄칠 영"
+    },
+    {
+      "num": 349,
+      "grade": 3,
+      "gradeNum": 109,
+      "char": "洋",
+      "onyomi": "ヨウ",
+      "kunyomi": "",
+      "meaning": "큰바다 양"
+    },
+    {
+      "num": 350,
+      "grade": 3,
+      "gradeNum": 110,
+      "char": "流",
+      "onyomi": "リュウ,ル",
+      "kunyomi": "なが。れる,なが。す",
+      "meaning": "흐를 류"
+    },
+    {
+      "num": 351,
+      "grade": 3,
+      "gradeNum": 111,
+      "char": "消",
+      "onyomi": "ショウ",
+      "kunyomi": "き。える,け。す",
+      "meaning": "사라질 소"
+    },
+    {
+      "num": 352,
+      "grade": 3,
+      "gradeNum": 112,
+      "char": "深",
+      "onyomi": "シン",
+      "kunyomi": "ふか。い,ふか。まる,ふか。める",
+      "meaning": "깊을 심"
+    },
+    {
+      "num": 353,
+      "grade": 3,
+      "gradeNum": 113,
+      "char": "温",
+      "onyomi": "オン",
+      "kunyomi": "あたた。かい,あたた。まる,あたた。める",
+      "meaning": "따뜻할 온"
+    },
+    {
+      "num": 354,
+      "grade": 3,
+      "gradeNum": 114,
+      "char": "港",
+      "onyomi": "コウ",
+      "kunyomi": "みなと",
+      "meaning": "항구 항"
+    },
+    {
+      "num": 355,
+      "grade": 3,
+      "gradeNum": 115,
+      "char": "湖",
+      "onyomi": "コ",
+      "kunyomi": "みずうみ",
+      "meaning": "호수 호"
+    },
+    {
+      "num": 356,
+      "grade": 3,
+      "gradeNum": 116,
+      "char": "湯",
+      "onyomi": "トウ",
+      "kunyomi": "ゆ",
+      "meaning": "끓을 탕"
+    },
+    {
+      "num": 357,
+      "grade": 3,
+      "gradeNum": 117,
+      "char": "漢",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "한나라 한"
+    },
+    {
+      "num": 358,
+      "grade": 3,
+      "gradeNum": 118,
+      "char": "炭",
+      "onyomi": "タン",
+      "kunyomi": "すみ",
+      "meaning": "숯 탄"
+    },
+    {
+      "num": 359,
+      "grade": 3,
+      "gradeNum": 119,
+      "char": "物",
+      "onyomi": "ブツ,モツ",
+      "kunyomi": "もの",
+      "meaning": "물건 물"
+    },
+    {
+      "num": 360,
+      "grade": 3,
+      "gradeNum": 120,
+      "char": "球",
+      "onyomi": "キュウ",
+      "kunyomi": "たま",
+      "meaning": "공 구"
+    },
+    {
+      "num": 361,
+      "grade": 3,
+      "gradeNum": 121,
+      "char": "由",
+      "onyomi": "ユ,ユウ",
+      "kunyomi": "よし",
+      "meaning": "말미암을 유"
+    },
+    {
+      "num": 362,
+      "grade": 3,
+      "gradeNum": 122,
+      "char": "申",
+      "onyomi": "シン",
+      "kunyomi": "もう。す",
+      "meaning": "납 신"
+    },
+    {
+      "num": 363,
+      "grade": 3,
+      "gradeNum": 123,
+      "char": "界",
+      "onyomi": "カイ",
+      "kunyomi": "",
+      "meaning": "지경 계"
+    },
+    {
+      "num": 364,
+      "grade": 3,
+      "gradeNum": 124,
+      "char": "畑",
+      "onyomi": "",
+      "kunyomi": "はた,はたけ",
+      "meaning": "화전 전"
+    },
+    {
+      "num": 365,
+      "grade": 3,
+      "gradeNum": 125,
+      "char": "病",
+      "onyomi": "ビョウ,ヘイ",
+      "kunyomi": "や。む,やまい",
+      "meaning": "병 병"
+    },
+    {
+      "num": 366,
+      "grade": 3,
+      "gradeNum": 126,
+      "char": "発",
+      "onyomi": "ハツ,ホツ",
+      "kunyomi": "",
+      "meaning": "필 발"
+    },
+    {
+      "num": 367,
+      "grade": 3,
+      "gradeNum": 127,
+      "char": "登",
+      "onyomi": "トウ,ト",
+      "kunyomi": "のぼ。る",
+      "meaning": "오를 등"
+    },
+    {
+      "num": 368,
+      "grade": 3,
+      "gradeNum": 128,
+      "char": "皮",
+      "onyomi": "ヒ",
+      "kunyomi": "かわ",
+      "meaning": "가죽 피"
+    },
+    {
+      "num": 369,
+      "grade": 3,
+      "gradeNum": 129,
+      "char": "皿",
+      "onyomi": "",
+      "kunyomi": "さら",
+      "meaning": "그릇 명"
+    },
+    {
+      "num": 370,
+      "grade": 3,
+      "gradeNum": 130,
+      "char": "相",
+      "onyomi": "ソウ,ショウ",
+      "kunyomi": "あい",
+      "meaning": "서로 상"
+    },
+    {
+      "num": 371,
+      "grade": 3,
+      "gradeNum": 131,
+      "char": "県",
+      "onyomi": "ケン",
+      "kunyomi": "",
+      "meaning": "고을 현"
+    },
+    {
+      "num": 372,
+      "grade": 3,
+      "gradeNum": 132,
+      "char": "真",
+      "onyomi": "シン",
+      "kunyomi": "ま",
+      "meaning": "참 진"
+    },
+    {
+      "num": 373,
+      "grade": 3,
+      "gradeNum": 133,
+      "char": "着",
+      "onyomi": "チャク,ジャク",
+      "kunyomi": "き。る,つ。く,つ。ける",
+      "meaning": "붙을 착"
+    },
+    {
+      "num": 374,
+      "grade": 3,
+      "gradeNum": 134,
+      "char": "短",
+      "onyomi": "タン",
+      "kunyomi": "みじか。い",
+      "meaning": "짧을 단"
+    },
+    {
+      "num": 375,
+      "grade": 3,
+      "gradeNum": 135,
+      "char": "研",
+      "onyomi": "ケン",
+      "kunyomi": "と。ぐ",
+      "meaning": "갈 연"
+    },
+    {
+      "num": 376,
+      "grade": 3,
+      "gradeNum": 136,
+      "char": "礼",
+      "onyomi": "レイ,ライ",
+      "kunyomi": "",
+      "meaning": "예도 례"
+    },
+    {
+      "num": 377,
+      "grade": 3,
+      "gradeNum": 137,
+      "char": "神",
+      "onyomi": "シン,ジン",
+      "kunyomi": "かみ,かん,こう",
+      "meaning": "귀신 신"
+    },
+    {
+      "num": 378,
+      "grade": 3,
+      "gradeNum": 138,
+      "char": "祭",
+      "onyomi": "サイ",
+      "kunyomi": "まつ。る,まつ。り",
+      "meaning": "제사 제"
+    },
+    {
+      "num": 379,
+      "grade": 3,
+      "gradeNum": 139,
+      "char": "福",
+      "onyomi": "フク",
+      "kunyomi": "",
+      "meaning": "복 복"
+    },
+    {
+      "num": 380,
+      "grade": 3,
+      "gradeNum": 140,
+      "char": "秒",
+      "onyomi": "ビョウ",
+      "kunyomi": "",
+      "meaning": "초 초"
+    },
+    {
+      "num": 381,
+      "grade": 3,
+      "gradeNum": 141,
+      "char": "究",
+      "onyomi": "キュウ",
+      "kunyomi": "きわ。める",
+      "meaning": "연구할 구"
+    },
+    {
+      "num": 382,
+      "grade": 3,
+      "gradeNum": 142,
+      "char": "章",
+      "onyomi": "ショウ",
+      "kunyomi": "",
+      "meaning": "글 장"
+    },
+    {
+      "num": 383,
+      "grade": 3,
+      "gradeNum": 143,
+      "char": "童",
+      "onyomi": "ドウ",
+      "kunyomi": "わらべ",
+      "meaning": "아이 동"
+    },
+    {
+      "num": 384,
+      "grade": 3,
+      "gradeNum": 144,
+      "char": "笛",
+      "onyomi": "テキ",
+      "kunyomi": "ふえ",
+      "meaning": "피리 적"
+    },
+    {
+      "num": 385,
+      "grade": 3,
+      "gradeNum": 145,
+      "char": "第",
+      "onyomi": "ダイ",
+      "kunyomi": "",
+      "meaning": "차례 제"
+    },
+    {
+      "num": 386,
+      "grade": 3,
+      "gradeNum": 146,
+      "char": "筆",
+      "onyomi": "ヒツ",
+      "kunyomi": "ふで",
+      "meaning": "붓 필"
+    },
+    {
+      "num": 387,
+      "grade": 3,
+      "gradeNum": 147,
+      "char": "等",
+      "onyomi": "トウ",
+      "kunyomi": "ひと。しい",
+      "meaning": "무리 등"
+    },
+    {
+      "num": 388,
+      "grade": 3,
+      "gradeNum": 148,
+      "char": "箱",
+      "onyomi": "ソウ",
+      "kunyomi": "はこ",
+      "meaning": "상자 상"
+    },
+    {
+      "num": 389,
+      "grade": 3,
+      "gradeNum": 149,
+      "char": "級",
+      "onyomi": "キュウ",
+      "kunyomi": "",
+      "meaning": "등급 급"
+    },
+    {
+      "num": 390,
+      "grade": 3,
+      "gradeNum": 150,
+      "char": "終",
+      "onyomi": "シュウ",
+      "kunyomi": "お。わる,お。える",
+      "meaning": "마칠 종"
+    },
+    {
+      "num": 391,
+      "grade": 3,
+      "gradeNum": 151,
+      "char": "緑",
+      "onyomi": "リョク,ロク",
+      "kunyomi": "みどり",
+      "meaning": "푸를 록"
+    },
+    {
+      "num": 392,
+      "grade": 3,
+      "gradeNum": 152,
+      "char": "練",
+      "onyomi": "レン",
+      "kunyomi": "ね。る",
+      "meaning": "익힐 련"
+    },
+    {
+      "num": 393,
+      "grade": 3,
+      "gradeNum": 153,
+      "char": "羊",
+      "onyomi": "ヨウ",
+      "kunyomi": "ひつじ",
+      "meaning": "양 양"
+    },
+    {
+      "num": 394,
+      "grade": 3,
+      "gradeNum": 154,
+      "char": "美",
+      "onyomi": "ビ",
+      "kunyomi": "うつく。しい",
+      "meaning": "아름다울 미"
+    },
+    {
+      "num": 395,
+      "grade": 3,
+      "gradeNum": 155,
+      "char": "習",
+      "onyomi": "シュウ",
+      "kunyomi": "なら。う",
+      "meaning": "익힐 습"
+    },
+    {
+      "num": 396,
+      "grade": 3,
+      "gradeNum": 156,
+      "char": "者",
+      "onyomi": "シャ",
+      "kunyomi": "もの",
+      "meaning": "놈 자"
+    },
+    {
+      "num": 397,
+      "grade": 3,
+      "gradeNum": 157,
+      "char": "育",
+      "onyomi": "イク",
+      "kunyomi": "そだ。つ,そだ。てる,はぐく。む",
+      "meaning": "기를 육"
+    },
+    {
+      "num": 398,
+      "grade": 3,
+      "gradeNum": 158,
+      "char": "苦",
+      "onyomi": "ク",
+      "kunyomi": "くる。しい,くる。しむ,くる。しめる,にが。い,にが。る",
+      "meaning": "쓸 고"
+    },
+    {
+      "num": 399,
+      "grade": 3,
+      "gradeNum": 159,
+      "char": "荷",
+      "onyomi": "カ",
+      "kunyomi": "に",
+      "meaning": "멜 하"
+    },
+    {
+      "num": 400,
+      "grade": 3,
+      "gradeNum": 160,
+      "char": "落",
+      "onyomi": "ラク",
+      "kunyomi": "お。ちる,お。とす",
+      "meaning": "떨어질 락"
+    },
+    {
+      "num": 401,
+      "grade": 3,
+      "gradeNum": 161,
+      "char": "葉",
+      "onyomi": "ヨウ",
+      "kunyomi": "は",
+      "meaning": "잎 엽"
+    },
+    {
+      "num": 402,
+      "grade": 3,
+      "gradeNum": 162,
+      "char": "薬",
+      "onyomi": "ヤク",
+      "kunyomi": "くすり",
+      "meaning": "약 약"
+    },
+    {
+      "num": 403,
+      "grade": 3,
+      "gradeNum": 163,
+      "char": "血",
+      "onyomi": "ケツ",
+      "kunyomi": "ち",
+      "meaning": "피 혈"
+    },
+    {
+      "num": 404,
+      "grade": 3,
+      "gradeNum": 164,
+      "char": "表",
+      "onyomi": "ヒョウ",
+      "kunyomi": "おもて,あらわ。す,あらわ。れる",
+      "meaning": "겉 표"
+    },
+    {
+      "num": 405,
+      "grade": 3,
+      "gradeNum": 165,
+      "char": "詩",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "시 시"
+    },
+    {
+      "num": 406,
+      "grade": 3,
+      "gradeNum": 166,
+      "char": "調",
+      "onyomi": "チョウ",
+      "kunyomi": "しら。べる,ととの。う,ととの。える",
+      "meaning": "고를 조"
+    },
+    {
+      "num": 407,
+      "grade": 3,
+      "gradeNum": 167,
+      "char": "談",
+      "onyomi": "ダン",
+      "kunyomi": "",
+      "meaning": "말씀 담"
+    },
+    {
+      "num": 408,
+      "grade": 3,
+      "gradeNum": 168,
+      "char": "豆",
+      "onyomi": "トウ,ズ",
+      "kunyomi": "まめ",
+      "meaning": "콩 두"
+    },
+    {
+      "num": 409,
+      "grade": 3,
+      "gradeNum": 169,
+      "char": "負",
+      "onyomi": "フ",
+      "kunyomi": "ま。ける,ま。かす,お。う",
+      "meaning": "질 부"
+    },
+    {
+      "num": 410,
+      "grade": 3,
+      "gradeNum": 170,
+      "char": "起",
+      "onyomi": "キ",
+      "kunyomi": "お。きる,お。こる,お。こす",
+      "meaning": "일어날 기"
+    },
+    {
+      "num": 411,
+      "grade": 3,
+      "gradeNum": 171,
+      "char": "路",
+      "onyomi": "ロ",
+      "kunyomi": "じ",
+      "meaning": "길 로"
+    },
+    {
+      "num": 412,
+      "grade": 3,
+      "gradeNum": 172,
+      "char": "身",
+      "onyomi": "シン",
+      "kunyomi": "み",
+      "meaning": "몸 신"
+    },
+    {
+      "num": 413,
+      "grade": 3,
+      "gradeNum": 173,
+      "char": "転",
+      "onyomi": "テン",
+      "kunyomi": "ころ。がる,ころ。げる,ころ。がす,ころ。ぶ",
+      "meaning": "구를 전"
+    },
+    {
+      "num": 414,
+      "grade": 3,
+      "gradeNum": 174,
+      "char": "軽",
+      "onyomi": "ケイ",
+      "kunyomi": "かる。い,かろ。やか",
+      "meaning": "가벼울 경"
+    },
+    {
+      "num": 415,
+      "grade": 3,
+      "gradeNum": 175,
+      "char": "農",
+      "onyomi": "ノウ",
+      "kunyomi": "",
+      "meaning": "농사 농"
+    },
+    {
+      "num": 416,
+      "grade": 3,
+      "gradeNum": 176,
+      "char": "返",
+      "onyomi": "ヘン",
+      "kunyomi": "かえ。す,かえ。る",
+      "meaning": "돌이킬 반"
+    },
+    {
+      "num": 417,
+      "grade": 3,
+      "gradeNum": 177,
+      "char": "追",
+      "onyomi": "ツイ",
+      "kunyomi": "お。う",
+      "meaning": "쫓을 추"
+    },
+    {
+      "num": 418,
+      "grade": 3,
+      "gradeNum": 178,
+      "char": "送",
+      "onyomi": "ソウ",
+      "kunyomi": "おく。る",
+      "meaning": "보낼 송"
+    },
+    {
+      "num": 419,
+      "grade": 3,
+      "gradeNum": 179,
+      "char": "速",
+      "onyomi": "ソク",
+      "kunyomi": "はや。い,はや。める,すみ。やか",
+      "meaning": "빠를 속"
+    },
+    {
+      "num": 420,
+      "grade": 3,
+      "gradeNum": 180,
+      "char": "進",
+      "onyomi": "シン",
+      "kunyomi": "すす。む,すす。める",
+      "meaning": "나아갈 진"
+    },
+    {
+      "num": 421,
+      "grade": 3,
+      "gradeNum": 181,
+      "char": "遊",
+      "onyomi": "ユウ",
+      "kunyomi": "あそ。ぶ",
+      "meaning": "놀 유"
+    },
+    {
+      "num": 422,
+      "grade": 3,
+      "gradeNum": 182,
+      "char": "運",
+      "onyomi": "ウン",
+      "kunyomi": "はこ。ぶ",
+      "meaning": "옮길 운"
+    },
+    {
+      "num": 423,
+      "grade": 3,
+      "gradeNum": 183,
+      "char": "部",
+      "onyomi": "ブ",
+      "kunyomi": "",
+      "meaning": "떼 부"
+    },
+    {
+      "num": 424,
+      "grade": 3,
+      "gradeNum": 184,
+      "char": "都",
+      "onyomi": "ト,ツ",
+      "kunyomi": "みやこ",
+      "meaning": "도읍 도"
+    },
+    {
+      "num": 425,
+      "grade": 3,
+      "gradeNum": 185,
+      "char": "配",
+      "onyomi": "ハイ",
+      "kunyomi": "くば。る",
+      "meaning": "나눌 배"
+    },
+    {
+      "num": 426,
+      "grade": 3,
+      "gradeNum": 186,
+      "char": "酒",
+      "onyomi": "シュ",
+      "kunyomi": "さけ,さか",
+      "meaning": "술 주"
+    },
+    {
+      "num": 427,
+      "grade": 3,
+      "gradeNum": 187,
+      "char": "重",
+      "onyomi": "ジュウ,チョウ",
+      "kunyomi": "おも。い,かさ。ねる,かさ。なる",
+      "meaning": "무거울 중"
+    },
+    {
+      "num": 428,
+      "grade": 3,
+      "gradeNum": 188,
+      "char": "鉄",
+      "onyomi": "テツ",
+      "kunyomi": "",
+      "meaning": "쇠 철"
+    },
+    {
+      "num": 429,
+      "grade": 3,
+      "gradeNum": 189,
+      "char": "銀",
+      "onyomi": "ギン",
+      "kunyomi": "",
+      "meaning": "은 은"
+    },
+    {
+      "num": 430,
+      "grade": 3,
+      "gradeNum": 190,
+      "char": "開",
+      "onyomi": "カイ",
+      "kunyomi": "ひら。く,ひら。ける,あ。く,あ。ける",
+      "meaning": "열 개"
+    },
+    {
+      "num": 431,
+      "grade": 3,
+      "gradeNum": 191,
+      "char": "院",
+      "onyomi": "イン",
+      "kunyomi": "",
+      "meaning": "집 원"
+    },
+    {
+      "num": 432,
+      "grade": 3,
+      "gradeNum": 192,
+      "char": "陽",
+      "onyomi": "ヨウ",
+      "kunyomi": "",
+      "meaning": "볕 양"
+    },
+    {
+      "num": 433,
+      "grade": 3,
+      "gradeNum": 193,
+      "char": "階",
+      "onyomi": "カイ",
+      "kunyomi": "",
+      "meaning": "섬돌 계"
+    },
+    {
+      "num": 434,
+      "grade": 3,
+      "gradeNum": 194,
+      "char": "集",
+      "onyomi": "シュウ",
+      "kunyomi": "あつ。まる,あつ。める,つど。う",
+      "meaning": "모을 집"
+    },
+    {
+      "num": 435,
+      "grade": 3,
+      "gradeNum": 195,
+      "char": "面",
+      "onyomi": "メン",
+      "kunyomi": "おも,おもて,つら",
+      "meaning": "낯 면"
+    },
+    {
+      "num": 436,
+      "grade": 3,
+      "gradeNum": 196,
+      "char": "題",
+      "onyomi": "ダイ",
+      "kunyomi": "",
+      "meaning": "제목 제"
+    },
+    {
+      "num": 437,
+      "grade": 3,
+      "gradeNum": 197,
+      "char": "飲",
+      "onyomi": "イン",
+      "kunyomi": "の。む",
+      "meaning": "마실 음"
+    },
+    {
+      "num": 438,
+      "grade": 3,
+      "gradeNum": 198,
+      "char": "館",
+      "onyomi": "カン",
+      "kunyomi": "やかた",
+      "meaning": "집 관"
+    },
+    {
+      "num": 439,
+      "grade": 3,
+      "gradeNum": 199,
+      "char": "駅",
+      "onyomi": "エキ",
+      "kunyomi": "",
+      "meaning": "역 역"
+    },
+    {
+      "num": 440,
+      "grade": 3,
+      "gradeNum": 200,
+      "char": "鼻",
+      "onyomi": "ビ",
+      "kunyomi": "はな",
+      "meaning": "코 비"
+    },
+    {
+      "num": 441,
+      "grade": 4,
+      "gradeNum": 1,
+      "char": "不",
+      "onyomi": "フ,ブ",
+      "kunyomi": "",
+      "meaning": "아니 불"
+    },
+    {
+      "num": 442,
+      "grade": 4,
+      "gradeNum": 2,
+      "char": "争",
+      "onyomi": "ソウ",
+      "kunyomi": "あらそ。う",
+      "meaning": "다툴 쟁"
+    },
+    {
+      "num": 443,
+      "grade": 4,
+      "gradeNum": 3,
+      "char": "井",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "い",
+      "meaning": "우물 정"
+    },
+    {
+      "num": 444,
+      "grade": 4,
+      "gradeNum": 4,
+      "char": "付",
+      "onyomi": "フ",
+      "kunyomi": "つ。ける,つ。く",
+      "meaning": "붙일 부"
+    },
+    {
+      "num": 445,
+      "grade": 4,
+      "gradeNum": 5,
+      "char": "令",
+      "onyomi": "レイ",
+      "kunyomi": "",
+      "meaning": "하여금 령"
+    },
+    {
+      "num": 446,
+      "grade": 4,
+      "gradeNum": 6,
+      "char": "以",
+      "onyomi": "イ",
+      "kunyomi": "",
+      "meaning": "써 이"
+    },
+    {
+      "num": 447,
+      "grade": 4,
+      "gradeNum": 7,
+      "char": "仲",
+      "onyomi": "チュウ",
+      "kunyomi": "なか",
+      "meaning": "버금 중"
+    },
+    {
+      "num": 448,
+      "grade": 4,
+      "gradeNum": 8,
+      "char": "伝",
+      "onyomi": "デン",
+      "kunyomi": "つた。わる,つた。える,つた。う",
+      "meaning": "전할 전"
+    },
+    {
+      "num": 449,
+      "grade": 4,
+      "gradeNum": 9,
+      "char": "位",
+      "onyomi": "イ",
+      "kunyomi": "くらい",
+      "meaning": "자리 위"
+    },
+    {
+      "num": 450,
+      "grade": 4,
+      "gradeNum": 10,
+      "char": "低",
+      "onyomi": "テイ",
+      "kunyomi": "ひく。い,ひく。める,ひく。まる",
+      "meaning": "낮을 저"
+    },
+    {
+      "num": 451,
+      "grade": 4,
+      "gradeNum": 11,
+      "char": "佐",
+      "onyomi": "サ",
+      "kunyomi": "たす。ける",
+      "meaning": "도울 좌"
+    },
+    {
+      "num": 452,
+      "grade": 4,
+      "gradeNum": 12,
+      "char": "例",
+      "onyomi": "レイ",
+      "kunyomi": "たと。える",
+      "meaning": "법식 례"
+    },
+    {
+      "num": 453,
+      "grade": 4,
+      "gradeNum": 13,
+      "char": "便",
+      "onyomi": "ベン,ビン",
+      "kunyomi": "たよ。り",
+      "meaning": "편할 편"
+    },
+    {
+      "num": 454,
+      "grade": 4,
+      "gradeNum": 14,
+      "char": "信",
+      "onyomi": "シン",
+      "kunyomi": "",
+      "meaning": "믿을 신"
+    },
+    {
+      "num": 455,
+      "grade": 4,
+      "gradeNum": 15,
+      "char": "倉",
+      "onyomi": "ソウ",
+      "kunyomi": "くら",
+      "meaning": "곳집 창"
+    },
+    {
+      "num": 456,
+      "grade": 4,
+      "gradeNum": 16,
+      "char": "候",
+      "onyomi": "コウ",
+      "kunyomi": "そうろう",
+      "meaning": "물을 후"
+    },
+    {
+      "num": 457,
+      "grade": 4,
+      "gradeNum": 17,
+      "char": "借",
+      "onyomi": "シャク",
+      "kunyomi": "か。りる",
+      "meaning": "빌릴 차"
+    },
+    {
+      "num": 458,
+      "grade": 4,
+      "gradeNum": 18,
+      "char": "健",
+      "onyomi": "ケン",
+      "kunyomi": "すこ。やか",
+      "meaning": "굳셀 건"
+    },
+    {
+      "num": 459,
+      "grade": 4,
+      "gradeNum": 19,
+      "char": "側",
+      "onyomi": "ソク",
+      "kunyomi": "がわ,そば",
+      "meaning": "곁 측"
+    },
+    {
+      "num": 460,
+      "grade": 4,
+      "gradeNum": 20,
+      "char": "働",
+      "onyomi": "ドウ",
+      "kunyomi": "はたら。く",
+      "meaning": "일할 동"
+    },
+    {
+      "num": 461,
+      "grade": 4,
+      "gradeNum": 21,
+      "char": "億",
+      "onyomi": "オク",
+      "kunyomi": "",
+      "meaning": "억 억"
+    },
+    {
+      "num": 462,
+      "grade": 4,
+      "gradeNum": 22,
+      "char": "兆",
+      "onyomi": "チョウ",
+      "kunyomi": "きざ。し",
+      "meaning": "조짐 조"
+    },
+    {
+      "num": 463,
+      "grade": 4,
+      "gradeNum": 23,
+      "char": "児",
+      "onyomi": "ジ,ニ",
+      "kunyomi": "こ",
+      "meaning": "아이 아"
+    },
+    {
+      "num": 464,
+      "grade": 4,
+      "gradeNum": 24,
+      "char": "共",
+      "onyomi": "キョウ",
+      "kunyomi": "とも",
+      "meaning": "한가지 공"
+    },
+    {
+      "num": 465,
+      "grade": 4,
+      "gradeNum": 25,
+      "char": "兵",
+      "onyomi": "ヘイ,ヒョウ",
+      "kunyomi": "",
+      "meaning": "병사 병"
+    },
+    {
+      "num": 466,
+      "grade": 4,
+      "gradeNum": 26,
+      "char": "典",
+      "onyomi": "テン",
+      "kunyomi": "",
+      "meaning": "법 전"
+    },
+    {
+      "num": 467,
+      "grade": 4,
+      "gradeNum": 27,
+      "char": "冷",
+      "onyomi": "レイ",
+      "kunyomi": "つめ。たい,ひ。える,ひ。やす,ひ。やかす,さ。める,さ。ます",
+      "meaning": "찰 랭"
+    },
+    {
+      "num": 468,
+      "grade": 4,
+      "gradeNum": 28,
+      "char": "初",
+      "onyomi": "ショ",
+      "kunyomi": "はじ。め,はじ。めて,はつ,うい,そ。める",
+      "meaning": "처음 초"
+    },
+    {
+      "num": 469,
+      "grade": 4,
+      "gradeNum": 29,
+      "char": "別",
+      "onyomi": "ベツ",
+      "kunyomi": "わか。れる",
+      "meaning": "다를 별"
+    },
+    {
+      "num": 470,
+      "grade": 4,
+      "gradeNum": 30,
+      "char": "利",
+      "onyomi": "リ",
+      "kunyomi": "き。く",
+      "meaning": "이로울 리"
+    },
+    {
+      "num": 471,
+      "grade": 4,
+      "gradeNum": 31,
+      "char": "刷",
+      "onyomi": "サツ",
+      "kunyomi": "す。る",
+      "meaning": "인쇄할 쇄"
+    },
+    {
+      "num": 472,
+      "grade": 4,
+      "gradeNum": 32,
+      "char": "副",
+      "onyomi": "フク",
+      "kunyomi": "",
+      "meaning": "버금 부"
+    },
+    {
+      "num": 473,
+      "grade": 4,
+      "gradeNum": 33,
+      "char": "功",
+      "onyomi": "コウ,ク",
+      "kunyomi": "",
+      "meaning": "공 공"
+    },
+    {
+      "num": 474,
+      "grade": 4,
+      "gradeNum": 34,
+      "char": "加",
+      "onyomi": "カ",
+      "kunyomi": "くわ。える,くわ。わる",
+      "meaning": "더할 가"
+    },
+    {
+      "num": 475,
+      "grade": 4,
+      "gradeNum": 35,
+      "char": "努",
+      "onyomi": "ド",
+      "kunyomi": "つと。める",
+      "meaning": "힘쓸 노"
+    },
+    {
+      "num": 476,
+      "grade": 4,
+      "gradeNum": 36,
+      "char": "労",
+      "onyomi": "ロウ",
+      "kunyomi": "いたわ。る",
+      "meaning": "일할 로"
+    },
+    {
+      "num": 477,
+      "grade": 4,
+      "gradeNum": 37,
+      "char": "勇",
+      "onyomi": "ユウ",
+      "kunyomi": "いさ。む",
+      "meaning": "날랠 용"
+    },
+    {
+      "num": 478,
+      "grade": 4,
+      "gradeNum": 38,
+      "char": "包",
+      "onyomi": "ホウ",
+      "kunyomi": "つつ。む",
+      "meaning": "쌀 포"
+    },
+    {
+      "num": 479,
+      "grade": 4,
+      "gradeNum": 39,
+      "char": "卒",
+      "onyomi": "ソツ",
+      "kunyomi": "",
+      "meaning": "마칠 졸"
+    },
+    {
+      "num": 480,
+      "grade": 4,
+      "gradeNum": 40,
+      "char": "協",
+      "onyomi": "キョウ",
+      "kunyomi": "",
+      "meaning": "화할 협"
+    },
+    {
+      "num": 481,
+      "grade": 4,
+      "gradeNum": 41,
+      "char": "単",
+      "onyomi": "タン",
+      "kunyomi": "",
+      "meaning": "홑 단"
+    },
+    {
+      "num": 482,
+      "grade": 4,
+      "gradeNum": 42,
+      "char": "博",
+      "onyomi": "ハク,バク",
+      "kunyomi": "",
+      "meaning": "넓을 박"
+    },
+    {
+      "num": 483,
+      "grade": 4,
+      "gradeNum": 43,
+      "char": "印",
+      "onyomi": "イン",
+      "kunyomi": "しるし",
+      "meaning": "도장 인"
+    },
+    {
+      "num": 484,
+      "grade": 4,
+      "gradeNum": 44,
+      "char": "参",
+      "onyomi": "サン",
+      "kunyomi": "まい。る",
+      "meaning": "참여할 참"
+    },
+    {
+      "num": 485,
+      "grade": 4,
+      "gradeNum": 45,
+      "char": "司",
+      "onyomi": "シ",
+      "kunyomi": "つかさど。る",
+      "meaning": "맡을 사"
+    },
+    {
+      "num": 486,
+      "grade": 4,
+      "gradeNum": 46,
+      "char": "各",
+      "onyomi": "カク",
+      "kunyomi": "おのおの",
+      "meaning": "각각 각"
+    },
+    {
+      "num": 487,
+      "grade": 4,
+      "gradeNum": 47,
+      "char": "周",
+      "onyomi": "シュウ",
+      "kunyomi": "まわ。り",
+      "meaning": "두루 주"
+    },
+    {
+      "num": 488,
+      "grade": 4,
+      "gradeNum": 48,
+      "char": "唱",
+      "onyomi": "ショウ",
+      "kunyomi": "とな。える",
+      "meaning": "부를 창"
+    },
+    {
+      "num": 489,
+      "grade": 4,
+      "gradeNum": 49,
+      "char": "器",
+      "onyomi": "キ",
+      "kunyomi": "うつわ",
+      "meaning": "그릇 기"
+    },
+    {
+      "num": 490,
+      "grade": 4,
+      "gradeNum": 50,
+      "char": "固",
+      "onyomi": "コ",
+      "kunyomi": "かた。める,かた。まる,かた。い",
+      "meaning": "굳을 고"
+    },
+    {
+      "num": 491,
+      "grade": 4,
+      "gradeNum": 51,
+      "char": "城",
+      "onyomi": "ジョウ",
+      "kunyomi": "しろ",
+      "meaning": "재 성"
+    },
+    {
+      "num": 492,
+      "grade": 4,
+      "gradeNum": 52,
+      "char": "埼",
+      "onyomi": "キ",
+      "kunyomi": "さき,さい,みさき",
+      "meaning": "곶 기(지명용)"
+    },
+    {
+      "num": 493,
+      "grade": 4,
+      "gradeNum": 53,
+      "char": "塩",
+      "onyomi": "エン",
+      "kunyomi": "しお",
+      "meaning": "소금 염"
+    },
+    {
+      "num": 494,
+      "grade": 4,
+      "gradeNum": 54,
+      "char": "変",
+      "onyomi": "ヘン",
+      "kunyomi": "か。わる,か。える",
+      "meaning": "변할 변"
+    },
+    {
+      "num": 495,
+      "grade": 4,
+      "gradeNum": 55,
+      "char": "夫",
+      "onyomi": "フ,フウ",
+      "kunyomi": "おっと",
+      "meaning": "지아비 부"
+    },
+    {
+      "num": 496,
+      "grade": 4,
+      "gradeNum": 56,
+      "char": "失",
+      "onyomi": "シツ",
+      "kunyomi": "うしな。う",
+      "meaning": "잃을 실"
+    },
+    {
+      "num": 497,
+      "grade": 4,
+      "gradeNum": 57,
+      "char": "奈",
+      "onyomi": "ナ",
+      "kunyomi": "",
+      "meaning": "어찌 나"
+    },
+    {
+      "num": 498,
+      "grade": 4,
+      "gradeNum": 58,
+      "char": "好",
+      "onyomi": "コウ",
+      "kunyomi": "この。む,す。く",
+      "meaning": "좋을 호"
+    },
+    {
+      "num": 499,
+      "grade": 4,
+      "gradeNum": 59,
+      "char": "媛",
+      "onyomi": "エン",
+      "kunyomi": "ひめ",
+      "meaning": "계집 원"
+    },
+    {
+      "num": 500,
+      "grade": 4,
+      "gradeNum": 60,
+      "char": "季",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "계절 계"
+    },
+    {
+      "num": 501,
+      "grade": 4,
+      "gradeNum": 61,
+      "char": "孫",
+      "onyomi": "ソン",
+      "kunyomi": "まご",
+      "meaning": "손자 손"
+    },
+    {
+      "num": 502,
+      "grade": 4,
+      "gradeNum": 62,
+      "char": "完",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "완전할 완"
+    },
+    {
+      "num": 503,
+      "grade": 4,
+      "gradeNum": 63,
+      "char": "官",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "벼슬 관"
+    },
+    {
+      "num": 504,
+      "grade": 4,
+      "gradeNum": 64,
+      "char": "害",
+      "onyomi": "ガイ",
+      "kunyomi": "",
+      "meaning": "해할 해"
+    },
+    {
+      "num": 505,
+      "grade": 4,
+      "gradeNum": 65,
+      "char": "富",
+      "onyomi": "フ,フウ",
+      "kunyomi": "と。む,とみ",
+      "meaning": "부유할 부"
+    },
+    {
+      "num": 506,
+      "grade": 4,
+      "gradeNum": 66,
+      "char": "察",
+      "onyomi": "サツ",
+      "kunyomi": "",
+      "meaning": "살필 찰"
+    },
+    {
+      "num": 507,
+      "grade": 4,
+      "gradeNum": 67,
+      "char": "岐",
+      "onyomi": "キ,ギ",
+      "kunyomi": "",
+      "meaning": "갈림길 기"
+    },
+    {
+      "num": 508,
+      "grade": 4,
+      "gradeNum": 68,
+      "char": "岡",
+      "onyomi": "コウ",
+      "kunyomi": "おか",
+      "meaning": "언덕 강"
+    },
+    {
+      "num": 509,
+      "grade": 4,
+      "gradeNum": 69,
+      "char": "崎",
+      "onyomi": "キ",
+      "kunyomi": "さき,さい,みさき",
+      "meaning": "산부리 기(지명용)"
+    },
+    {
+      "num": 510,
+      "grade": 4,
+      "gradeNum": 70,
+      "char": "巣",
+      "onyomi": "ソウ",
+      "kunyomi": "す",
+      "meaning": "새집 소"
+    },
+    {
+      "num": 511,
+      "grade": 4,
+      "gradeNum": 71,
+      "char": "差",
+      "onyomi": "サ",
+      "kunyomi": "さ。す",
+      "meaning": "어긋날 차"
+    },
+    {
+      "num": 512,
+      "grade": 4,
+      "gradeNum": 72,
+      "char": "希",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "바랄 희"
+    },
+    {
+      "num": 513,
+      "grade": 4,
+      "gradeNum": 73,
+      "char": "席",
+      "onyomi": "セキ",
+      "kunyomi": "",
+      "meaning": "자리 석"
+    },
+    {
+      "num": 514,
+      "grade": 4,
+      "gradeNum": 74,
+      "char": "帯",
+      "onyomi": "タイ",
+      "kunyomi": "おび,お。びる",
+      "meaning": "띠 대"
+    },
+    {
+      "num": 515,
+      "grade": 4,
+      "gradeNum": 75,
+      "char": "底",
+      "onyomi": "テイ",
+      "kunyomi": "そこ",
+      "meaning": "밑 저"
+    },
+    {
+      "num": 516,
+      "grade": 4,
+      "gradeNum": 76,
+      "char": "府",
+      "onyomi": "フ",
+      "kunyomi": "",
+      "meaning": "고을 부"
+    },
+    {
+      "num": 517,
+      "grade": 4,
+      "gradeNum": 77,
+      "char": "康",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "편안 강"
+    },
+    {
+      "num": 518,
+      "grade": 4,
+      "gradeNum": 78,
+      "char": "建",
+      "onyomi": "ケン,コン",
+      "kunyomi": "た。てる,た。つ",
+      "meaning": "세울 건"
+    },
+    {
+      "num": 519,
+      "grade": 4,
+      "gradeNum": 79,
+      "char": "径",
+      "onyomi": "ケイ",
+      "kunyomi": "",
+      "meaning": "지름길 경"
+    },
+    {
+      "num": 520,
+      "grade": 4,
+      "gradeNum": 80,
+      "char": "徒",
+      "onyomi": "ト",
+      "kunyomi": "",
+      "meaning": "무리 도"
+    },
+    {
+      "num": 521,
+      "grade": 4,
+      "gradeNum": 81,
+      "char": "徳",
+      "onyomi": "トク",
+      "kunyomi": "",
+      "meaning": "큰 덕"
+    },
+    {
+      "num": 522,
+      "grade": 4,
+      "gradeNum": 82,
+      "char": "必",
+      "onyomi": "ヒツ",
+      "kunyomi": "かなら。ず",
+      "meaning": "반드시 필"
+    },
+    {
+      "num": 523,
+      "grade": 4,
+      "gradeNum": 83,
+      "char": "念",
+      "onyomi": "ネン",
+      "kunyomi": "",
+      "meaning": "생각 념"
+    },
+    {
+      "num": 524,
+      "grade": 4,
+      "gradeNum": 84,
+      "char": "愛",
+      "onyomi": "アイ",
+      "kunyomi": "",
+      "meaning": "사랑 애"
+    },
+    {
+      "num": 525,
+      "grade": 4,
+      "gradeNum": 85,
+      "char": "成",
+      "onyomi": "セイ,ジョウ",
+      "kunyomi": "な。る,な。す",
+      "meaning": "이룰 성"
+    },
+    {
+      "num": 526,
+      "grade": 4,
+      "gradeNum": 86,
+      "char": "戦",
+      "onyomi": "セン",
+      "kunyomi": "いくさ,たたか。う",
+      "meaning": "싸움 전"
+    },
+    {
+      "num": 527,
+      "grade": 4,
+      "gradeNum": 87,
+      "char": "折",
+      "onyomi": "セツ",
+      "kunyomi": "お。る,お。れる,おり",
+      "meaning": "꺾을 절"
+    },
+    {
+      "num": 528,
+      "grade": 4,
+      "gradeNum": 88,
+      "char": "挙",
+      "onyomi": "キョ",
+      "kunyomi": "あ。げる,あ。がる",
+      "meaning": "들 거"
+    },
+    {
+      "num": 529,
+      "grade": 4,
+      "gradeNum": 89,
+      "char": "改",
+      "onyomi": "カイ",
+      "kunyomi": "あらた。める,あらた。まる",
+      "meaning": "고칠 개"
+    },
+    {
+      "num": 530,
+      "grade": 4,
+      "gradeNum": 90,
+      "char": "敗",
+      "onyomi": "ハイ",
+      "kunyomi": "やぶ。れる",
+      "meaning": "패할 패"
+    },
+    {
+      "num": 531,
+      "grade": 4,
+      "gradeNum": 91,
+      "char": "散",
+      "onyomi": "サン",
+      "kunyomi": "ち。る,ち。らす,ち。らかす,ち。らかる",
+      "meaning": "흩을 산"
+    },
+    {
+      "num": 532,
+      "grade": 4,
+      "gradeNum": 92,
+      "char": "料",
+      "onyomi": "リョウ",
+      "kunyomi": "",
+      "meaning": "헤아릴 료"
+    },
+    {
+      "num": 533,
+      "grade": 4,
+      "gradeNum": 93,
+      "char": "旗",
+      "onyomi": "キ",
+      "kunyomi": "はた",
+      "meaning": "기 기"
+    },
+    {
+      "num": 534,
+      "grade": 4,
+      "gradeNum": 94,
+      "char": "昨",
+      "onyomi": "サク",
+      "kunyomi": "",
+      "meaning": "어제 작"
+    },
+    {
+      "num": 535,
+      "grade": 4,
+      "gradeNum": 95,
+      "char": "景",
+      "onyomi": "ケイ",
+      "kunyomi": "",
+      "meaning": "볕 경"
+    },
+    {
+      "num": 536,
+      "grade": 4,
+      "gradeNum": 96,
+      "char": "最",
+      "onyomi": "サイ",
+      "kunyomi": "もっと。も",
+      "meaning": "가장 최"
+    },
+    {
+      "num": 537,
+      "grade": 4,
+      "gradeNum": 97,
+      "char": "望",
+      "onyomi": "ボウ,モウ",
+      "kunyomi": "のぞ。む",
+      "meaning": "바랄 망"
+    },
+    {
+      "num": 538,
+      "grade": 4,
+      "gradeNum": 98,
+      "char": "未",
+      "onyomi": "ミ",
+      "kunyomi": "",
+      "meaning": "아닐 미"
+    },
+    {
+      "num": 539,
+      "grade": 4,
+      "gradeNum": 99,
+      "char": "末",
+      "onyomi": "マツ,バツ",
+      "kunyomi": "すえ",
+      "meaning": "끝 말"
+    },
+    {
+      "num": 540,
+      "grade": 4,
+      "gradeNum": 100,
+      "char": "札",
+      "onyomi": "サツ",
+      "kunyomi": "ふだ",
+      "meaning": "편지 찰"
+    },
+    {
+      "num": 541,
+      "grade": 4,
+      "gradeNum": 101,
+      "char": "材",
+      "onyomi": "ザイ",
+      "kunyomi": "",
+      "meaning": "재목 재"
+    },
+    {
+      "num": 542,
+      "grade": 4,
+      "gradeNum": 102,
+      "char": "束",
+      "onyomi": "ソク",
+      "kunyomi": "たば",
+      "meaning": "묶을 속"
+    },
+    {
+      "num": 543,
+      "grade": 4,
+      "gradeNum": 103,
+      "char": "松",
+      "onyomi": "ショウ",
+      "kunyomi": "まつ",
+      "meaning": "소나무 송"
+    },
+    {
+      "num": 544,
+      "grade": 4,
+      "gradeNum": 104,
+      "char": "果",
+      "onyomi": "カ",
+      "kunyomi": "は。たす,は。てる,は。て",
+      "meaning": "실과 과"
+    },
+    {
+      "num": 545,
+      "grade": 4,
+      "gradeNum": 105,
+      "char": "栃",
+      "onyomi": "",
+      "kunyomi": "とち",
+      "meaning": "상수리나무 회(일본 고유한자, 지명용)"
+    },
+    {
+      "num": 546,
+      "grade": 4,
+      "gradeNum": 106,
+      "char": "栄",
+      "onyomi": "エイ",
+      "kunyomi": "さか。える,は。え,は。える",
+      "meaning": "영화 영"
+    },
+    {
+      "num": 547,
+      "grade": 4,
+      "gradeNum": 107,
+      "char": "案",
+      "onyomi": "アン",
+      "kunyomi": "",
+      "meaning": "책상 안"
+    },
+    {
+      "num": 548,
+      "grade": 4,
+      "gradeNum": 108,
+      "char": "梅",
+      "onyomi": "バイ",
+      "kunyomi": "うめ",
+      "meaning": "매화 매"
+    },
+    {
+      "num": 549,
+      "grade": 4,
+      "gradeNum": 109,
+      "char": "梨",
+      "onyomi": "リ",
+      "kunyomi": "なし",
+      "meaning": "배나무 리"
+    },
+    {
+      "num": 550,
+      "grade": 4,
+      "gradeNum": 110,
+      "char": "械",
+      "onyomi": "カイ",
+      "kunyomi": "",
+      "meaning": "기계 계"
+    },
+    {
+      "num": 551,
+      "grade": 4,
+      "gradeNum": 111,
+      "char": "極",
+      "onyomi": "キョク,ゴク",
+      "kunyomi": "きわ。める,きわ。まる,きわ。み",
+      "meaning": "다할 극"
+    },
+    {
+      "num": 552,
+      "grade": 4,
+      "gradeNum": 112,
+      "char": "標",
+      "onyomi": "ヒョウ",
+      "kunyomi": "",
+      "meaning": "표할 표"
+    },
+    {
+      "num": 553,
+      "grade": 4,
+      "gradeNum": 113,
+      "char": "機",
+      "onyomi": "キ",
+      "kunyomi": "はた",
+      "meaning": "틀 기"
+    },
+    {
+      "num": 554,
+      "grade": 4,
+      "gradeNum": 114,
+      "char": "欠",
+      "onyomi": "ケツ",
+      "kunyomi": "か。ける,か。く",
+      "meaning": "이지러질 결"
+    },
+    {
+      "num": 555,
+      "grade": 4,
+      "gradeNum": 115,
+      "char": "残",
+      "onyomi": "ザン",
+      "kunyomi": "のこ。る,のこ。す",
+      "meaning": "남을 잔"
+    },
+    {
+      "num": 556,
+      "grade": 4,
+      "gradeNum": 116,
+      "char": "氏",
+      "onyomi": "シ",
+      "kunyomi": "うじ",
+      "meaning": "성씨 씨"
+    },
+    {
+      "num": 557,
+      "grade": 4,
+      "gradeNum": 117,
+      "char": "民",
+      "onyomi": "ミン",
+      "kunyomi": "たみ",
+      "meaning": "백성 민"
+    },
+    {
+      "num": 558,
+      "grade": 4,
+      "gradeNum": 118,
+      "char": "求",
+      "onyomi": "キュウ",
+      "kunyomi": "もと。める",
+      "meaning": "구할 구"
+    },
+    {
+      "num": 559,
+      "grade": 4,
+      "gradeNum": 119,
+      "char": "沖",
+      "onyomi": "チュウ",
+      "kunyomi": "おき",
+      "meaning": "화할 충"
+    },
+    {
+      "num": 560,
+      "grade": 4,
+      "gradeNum": 120,
+      "char": "治",
+      "onyomi": "ジ,チ",
+      "kunyomi": "おさ。める,おさ。まる,なお。る,なお。す",
+      "meaning": "다스릴 치"
+    },
+    {
+      "num": 561,
+      "grade": 4,
+      "gradeNum": 121,
+      "char": "法",
+      "onyomi": "ホウ",
+      "kunyomi": "",
+      "meaning": "법 법"
+    },
+    {
+      "num": 562,
+      "grade": 4,
+      "gradeNum": 122,
+      "char": "泣",
+      "onyomi": "キュウ",
+      "kunyomi": "な。く",
+      "meaning": "울 읍"
+    },
+    {
+      "num": 563,
+      "grade": 4,
+      "gradeNum": 123,
+      "char": "浅",
+      "onyomi": "セン",
+      "kunyomi": "あさ。い",
+      "meaning": "얕을 천"
+    },
+    {
+      "num": 564,
+      "grade": 4,
+      "gradeNum": 124,
+      "char": "浴",
+      "onyomi": "ヨク",
+      "kunyomi": "あ。びる,あ。びせる",
+      "meaning": "목욕할 욕"
+    },
+    {
+      "num": 565,
+      "grade": 4,
+      "gradeNum": 125,
+      "char": "清",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "きよ。い,きよ。まる,きよ。める",
+      "meaning": "맑을 청"
+    },
+    {
+      "num": 566,
+      "grade": 4,
+      "gradeNum": 126,
+      "char": "満",
+      "onyomi": "マン",
+      "kunyomi": "み。ちる,み。たす",
+      "meaning": "찰 만"
+    },
+    {
+      "num": 567,
+      "grade": 4,
+      "gradeNum": 127,
+      "char": "滋",
+      "onyomi": "ジ",
+      "kunyomi": "",
+      "meaning": "불을 자"
+    },
+    {
+      "num": 568,
+      "grade": 4,
+      "gradeNum": 128,
+      "char": "漁",
+      "onyomi": "ギョ,リョウ",
+      "kunyomi": "",
+      "meaning": "고기잡을 어"
+    },
+    {
+      "num": 569,
+      "grade": 4,
+      "gradeNum": 129,
+      "char": "潟",
+      "onyomi": "セキ",
+      "kunyomi": "かた",
+      "meaning": "개펄 석(지명용)"
+    },
+    {
+      "num": 570,
+      "grade": 4,
+      "gradeNum": 130,
+      "char": "灯",
+      "onyomi": "トウ",
+      "kunyomi": "ひ",
+      "meaning": "등불 등"
+    },
+    {
+      "num": 571,
+      "grade": 4,
+      "gradeNum": 131,
+      "char": "無",
+      "onyomi": "ム,ブ",
+      "kunyomi": "な。い",
+      "meaning": "없을 무"
+    },
+    {
+      "num": 572,
+      "grade": 4,
+      "gradeNum": 132,
+      "char": "然",
+      "onyomi": "ゼン,ネン",
+      "kunyomi": "",
+      "meaning": "그럴 연"
+    },
+    {
+      "num": 573,
+      "grade": 4,
+      "gradeNum": 133,
+      "char": "焼",
+      "onyomi": "ショウ",
+      "kunyomi": "や。く,や。ける",
+      "meaning": "사를 소"
+    },
+    {
+      "num": 574,
+      "grade": 4,
+      "gradeNum": 134,
+      "char": "照",
+      "onyomi": "ショウ",
+      "kunyomi": "て。る,て。らす,て。れる",
+      "meaning": "비칠 조"
+    },
+    {
+      "num": 575,
+      "grade": 4,
+      "gradeNum": 135,
+      "char": "熊",
+      "onyomi": "ユウ",
+      "kunyomi": "くま",
+      "meaning": "곰 웅"
+    },
+    {
+      "num": 576,
+      "grade": 4,
+      "gradeNum": 136,
+      "char": "熱",
+      "onyomi": "ネツ",
+      "kunyomi": "あつ。い",
+      "meaning": "더울 열"
+    },
+    {
+      "num": 577,
+      "grade": 4,
+      "gradeNum": 137,
+      "char": "牧",
+      "onyomi": "ボク",
+      "kunyomi": "まき",
+      "meaning": "칠 목"
+    },
+    {
+      "num": 578,
+      "grade": 4,
+      "gradeNum": 138,
+      "char": "特",
+      "onyomi": "トク",
+      "kunyomi": "",
+      "meaning": "특별할 특"
+    },
+    {
+      "num": 579,
+      "grade": 4,
+      "gradeNum": 139,
+      "char": "産",
+      "onyomi": "サン",
+      "kunyomi": "う。む,う。まれる,うぶ",
+      "meaning": "낳을 산"
+    },
+    {
+      "num": 580,
+      "grade": 4,
+      "gradeNum": 140,
+      "char": "的",
+      "onyomi": "テキ",
+      "kunyomi": "まと",
+      "meaning": "과녁 적"
+    },
+    {
+      "num": 581,
+      "grade": 4,
+      "gradeNum": 141,
+      "char": "省",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "かえり。みる,はぶ。く",
+      "meaning": "살필 성"
+    },
+    {
+      "num": 582,
+      "grade": 4,
+      "gradeNum": 142,
+      "char": "祝",
+      "onyomi": "シュク,シュウ",
+      "kunyomi": "いわ。う",
+      "meaning": "빌 축"
+    },
+    {
+      "num": 583,
+      "grade": 4,
+      "gradeNum": 143,
+      "char": "票",
+      "onyomi": "ヒョウ",
+      "kunyomi": "",
+      "meaning": "표 표"
+    },
+    {
+      "num": 584,
+      "grade": 4,
+      "gradeNum": 144,
+      "char": "種",
+      "onyomi": "シュ",
+      "kunyomi": "たね",
+      "meaning": "씨 종"
+    },
+    {
+      "num": 585,
+      "grade": 4,
+      "gradeNum": 145,
+      "char": "積",
+      "onyomi": "セキ",
+      "kunyomi": "つ。む,つ。もる",
+      "meaning": "쌓을 적"
+    },
+    {
+      "num": 586,
+      "grade": 4,
+      "gradeNum": 146,
+      "char": "競",
+      "onyomi": "キョウ,ケイ",
+      "kunyomi": "きそ。う,せ。る",
+      "meaning": "다툴 경"
+    },
+    {
+      "num": 587,
+      "grade": 4,
+      "gradeNum": 147,
+      "char": "笑",
+      "onyomi": "ショウ",
+      "kunyomi": "わら。う,え。む",
+      "meaning": "웃을 소"
+    },
+    {
+      "num": 588,
+      "grade": 4,
+      "gradeNum": 148,
+      "char": "管",
+      "onyomi": "カン",
+      "kunyomi": "くだ",
+      "meaning": "대롱 관"
+    },
+    {
+      "num": 589,
+      "grade": 4,
+      "gradeNum": 149,
+      "char": "節",
+      "onyomi": "セツ,セチ",
+      "kunyomi": "ふし",
+      "meaning": "마디 절"
+    },
+    {
+      "num": 590,
+      "grade": 4,
+      "gradeNum": 150,
+      "char": "約",
+      "onyomi": "ヤク",
+      "kunyomi": "",
+      "meaning": "맺을 약"
+    },
+    {
+      "num": 591,
+      "grade": 4,
+      "gradeNum": 151,
+      "char": "結",
+      "onyomi": "ケツ",
+      "kunyomi": "むす。ぶ,ゆ。う,ゆ。わえる",
+      "meaning": "맺을 결"
+    },
+    {
+      "num": 592,
+      "grade": 4,
+      "gradeNum": 152,
+      "char": "給",
+      "onyomi": "キュウ",
+      "kunyomi": "",
+      "meaning": "줄 급"
+    },
+    {
+      "num": 593,
+      "grade": 4,
+      "gradeNum": 153,
+      "char": "続",
+      "onyomi": "ゾク",
+      "kunyomi": "つづ。く,つづ。ける",
+      "meaning": "이을 속"
+    },
+    {
+      "num": 594,
+      "grade": 4,
+      "gradeNum": 154,
+      "char": "縄",
+      "onyomi": "ジョウ",
+      "kunyomi": "なわ",
+      "meaning": "노끈 승"
+    },
+    {
+      "num": 595,
+      "grade": 4,
+      "gradeNum": 155,
+      "char": "置",
+      "onyomi": "チ",
+      "kunyomi": "お。く",
+      "meaning": "둘 치"
+    },
+    {
+      "num": 596,
+      "grade": 4,
+      "gradeNum": 156,
+      "char": "群",
+      "onyomi": "グン",
+      "kunyomi": "む。れる,む。れ,むら",
+      "meaning": "무리 군"
+    },
+    {
+      "num": 597,
+      "grade": 4,
+      "gradeNum": 157,
+      "char": "老",
+      "onyomi": "ロウ",
+      "kunyomi": "お。いる,ふ。ける",
+      "meaning": "늙을 로"
+    },
+    {
+      "num": 598,
+      "grade": 4,
+      "gradeNum": 158,
+      "char": "臣",
+      "onyomi": "シン,ジン",
+      "kunyomi": "",
+      "meaning": "신하 신"
+    },
+    {
+      "num": 599,
+      "grade": 4,
+      "gradeNum": 159,
+      "char": "良",
+      "onyomi": "リョウ",
+      "kunyomi": "よ。い",
+      "meaning": "어질 량"
+    },
+    {
+      "num": 600,
+      "grade": 4,
+      "gradeNum": 160,
+      "char": "芸",
+      "onyomi": "ゲイ",
+      "kunyomi": "",
+      "meaning": "재주 예"
+    },
+    {
+      "num": 601,
+      "grade": 4,
+      "gradeNum": 161,
+      "char": "芽",
+      "onyomi": "ガ",
+      "kunyomi": "め",
+      "meaning": "싹 아"
+    },
+    {
+      "num": 602,
+      "grade": 4,
+      "gradeNum": 162,
+      "char": "英",
+      "onyomi": "エイ",
+      "kunyomi": "",
+      "meaning": "꽃부리 영"
+    },
+    {
+      "num": 603,
+      "grade": 4,
+      "gradeNum": 163,
+      "char": "茨",
+      "onyomi": "シ",
+      "kunyomi": "いばら",
+      "meaning": "가시나무 자(지명용)"
+    },
+    {
+      "num": 604,
+      "grade": 4,
+      "gradeNum": 164,
+      "char": "菜",
+      "onyomi": "サイ",
+      "kunyomi": "な",
+      "meaning": "나물 채"
+    },
+    {
+      "num": 605,
+      "grade": 4,
+      "gradeNum": 165,
+      "char": "街",
+      "onyomi": "ガイ,カイ",
+      "kunyomi": "まち",
+      "meaning": "거리 가"
+    },
+    {
+      "num": 606,
+      "grade": 4,
+      "gradeNum": 166,
+      "char": "衣",
+      "onyomi": "イ",
+      "kunyomi": "ころも",
+      "meaning": "옷 의"
+    },
+    {
+      "num": 607,
+      "grade": 4,
+      "gradeNum": 167,
+      "char": "要",
+      "onyomi": "ヨウ",
+      "kunyomi": "い。る",
+      "meaning": "요긴할 요"
+    },
+    {
+      "num": 608,
+      "grade": 4,
+      "gradeNum": 168,
+      "char": "覚",
+      "onyomi": "カク",
+      "kunyomi": "おぼ。える,さ。ます,さ。める",
+      "meaning": "깨달을 각"
+    },
+    {
+      "num": 609,
+      "grade": 4,
+      "gradeNum": 169,
+      "char": "観",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "볼 관"
+    },
+    {
+      "num": 610,
+      "grade": 4,
+      "gradeNum": 170,
+      "char": "訓",
+      "onyomi": "クン",
+      "kunyomi": "",
+      "meaning": "가르칠 훈"
+    },
+    {
+      "num": 611,
+      "grade": 4,
+      "gradeNum": 171,
+      "char": "試",
+      "onyomi": "シ",
+      "kunyomi": "こころ。みる,ため。す",
+      "meaning": "시험 시"
+    },
+    {
+      "num": 612,
+      "grade": 4,
+      "gradeNum": 172,
+      "char": "説",
+      "onyomi": "セツ,ゼイ",
+      "kunyomi": "と。く",
+      "meaning": "말씀 설"
+    },
+    {
+      "num": 613,
+      "grade": 4,
+      "gradeNum": 173,
+      "char": "課",
+      "onyomi": "カ",
+      "kunyomi": "",
+      "meaning": "공부할 과"
+    },
+    {
+      "num": 614,
+      "grade": 4,
+      "gradeNum": 174,
+      "char": "議",
+      "onyomi": "ギ",
+      "kunyomi": "",
+      "meaning": "의논할 의"
+    },
+    {
+      "num": 615,
+      "grade": 4,
+      "gradeNum": 175,
+      "char": "貨",
+      "onyomi": "カ",
+      "kunyomi": "",
+      "meaning": "재물 화"
+    },
+    {
+      "num": 616,
+      "grade": 4,
+      "gradeNum": 176,
+      "char": "賀",
+      "onyomi": "ガ",
+      "kunyomi": "",
+      "meaning": "하례할 하"
+    },
+    {
+      "num": 617,
+      "grade": 4,
+      "gradeNum": 177,
+      "char": "軍",
+      "onyomi": "グン",
+      "kunyomi": "",
+      "meaning": "군사 군"
+    },
+    {
+      "num": 618,
+      "grade": 4,
+      "gradeNum": 178,
+      "char": "輪",
+      "onyomi": "リン",
+      "kunyomi": "わ",
+      "meaning": "바퀴 륜"
+    },
+    {
+      "num": 619,
+      "grade": 4,
+      "gradeNum": 179,
+      "char": "辞",
+      "onyomi": "ジ",
+      "kunyomi": "や。める",
+      "meaning": "말씀 사"
+    },
+    {
+      "num": 620,
+      "grade": 4,
+      "gradeNum": 180,
+      "char": "辺",
+      "onyomi": "ヘン",
+      "kunyomi": "あた。り,べ",
+      "meaning": "가 변"
+    },
+    {
+      "num": 621,
+      "grade": 4,
+      "gradeNum": 181,
+      "char": "連",
+      "onyomi": "レン",
+      "kunyomi": "つら。なる,つら。ねる,つ。れる",
+      "meaning": "이을 련"
+    },
+    {
+      "num": 622,
+      "grade": 4,
+      "gradeNum": 182,
+      "char": "達",
+      "onyomi": "タツ",
+      "kunyomi": "",
+      "meaning": "통달할 달"
+    },
+    {
+      "num": 623,
+      "grade": 4,
+      "gradeNum": 183,
+      "char": "選",
+      "onyomi": "セン",
+      "kunyomi": "えら。ぶ",
+      "meaning": "가릴 선"
+    },
+    {
+      "num": 624,
+      "grade": 4,
+      "gradeNum": 184,
+      "char": "郡",
+      "onyomi": "グン",
+      "kunyomi": "",
+      "meaning": "고을 군"
+    },
+    {
+      "num": 625,
+      "grade": 4,
+      "gradeNum": 185,
+      "char": "量",
+      "onyomi": "リョウ",
+      "kunyomi": "はか。る",
+      "meaning": "헤아릴 량"
+    },
+    {
+      "num": 626,
+      "grade": 4,
+      "gradeNum": 186,
+      "char": "録",
+      "onyomi": "ロク",
+      "kunyomi": "",
+      "meaning": "기록할 록"
+    },
+    {
+      "num": 627,
+      "grade": 4,
+      "gradeNum": 187,
+      "char": "鏡",
+      "onyomi": "キョウ",
+      "kunyomi": "かがみ",
+      "meaning": "거울 경"
+    },
+    {
+      "num": 628,
+      "grade": 4,
+      "gradeNum": 188,
+      "char": "関",
+      "onyomi": "カン",
+      "kunyomi": "せき,かかわ。る",
+      "meaning": "관계할 관"
+    },
+    {
+      "num": 629,
+      "grade": 4,
+      "gradeNum": 189,
+      "char": "阜",
+      "onyomi": "フ",
+      "kunyomi": "",
+      "meaning": "언덕 부(지명용)"
+    },
+    {
+      "num": 630,
+      "grade": 4,
+      "gradeNum": 190,
+      "char": "阪",
+      "onyomi": "ハン",
+      "kunyomi": "さか",
+      "meaning": "언덕 판(지명용)"
+    },
+    {
+      "num": 631,
+      "grade": 4,
+      "gradeNum": 191,
+      "char": "陸",
+      "onyomi": "リク",
+      "kunyomi": "",
+      "meaning": "뭍 륙"
+    },
+    {
+      "num": 632,
+      "grade": 4,
+      "gradeNum": 192,
+      "char": "隊",
+      "onyomi": "タイ",
+      "kunyomi": "",
+      "meaning": "무리 대"
+    },
+    {
+      "num": 633,
+      "grade": 4,
+      "gradeNum": 193,
+      "char": "静",
+      "onyomi": "セイ,ジョウ",
+      "kunyomi": "しず,しず。か,しず。まる,しず。める",
+      "meaning": "고요할 정"
+    },
+    {
+      "num": 634,
+      "grade": 4,
+      "gradeNum": 194,
+      "char": "順",
+      "onyomi": "ジュン",
+      "kunyomi": "",
+      "meaning": "순할 순"
+    },
+    {
+      "num": 635,
+      "grade": 4,
+      "gradeNum": 195,
+      "char": "願",
+      "onyomi": "ガン",
+      "kunyomi": "ねが。う",
+      "meaning": "원할 원"
+    },
+    {
+      "num": 636,
+      "grade": 4,
+      "gradeNum": 196,
+      "char": "類",
+      "onyomi": "ルイ",
+      "kunyomi": "",
+      "meaning": "무리 류"
+    },
+    {
+      "num": 637,
+      "grade": 4,
+      "gradeNum": 197,
+      "char": "飛",
+      "onyomi": "ヒ",
+      "kunyomi": "と。ぶ,と。ばす",
+      "meaning": "날 비"
+    },
+    {
+      "num": 638,
+      "grade": 4,
+      "gradeNum": 198,
+      "char": "飯",
+      "onyomi": "ハン",
+      "kunyomi": "めし",
+      "meaning": "밥 반"
+    },
+    {
+      "num": 639,
+      "grade": 4,
+      "gradeNum": 199,
+      "char": "養",
+      "onyomi": "ヨウ",
+      "kunyomi": "やしな。う",
+      "meaning": "기를 양"
+    },
+    {
+      "num": 640,
+      "grade": 4,
+      "gradeNum": 200,
+      "char": "香",
+      "onyomi": "コウ,キョウ",
+      "kunyomi": "か,かお。り,かお。る",
+      "meaning": "향기 향"
+    },
+    {
+      "num": 641,
+      "grade": 4,
+      "gradeNum": 201,
+      "char": "験",
+      "onyomi": "ケン,ゲン",
+      "kunyomi": "",
+      "meaning": "시험 험"
+    },
+    {
+      "num": 642,
+      "grade": 4,
+      "gradeNum": 202,
+      "char": "鹿",
+      "onyomi": "",
+      "kunyomi": "しか,か",
+      "meaning": "사슴 록"
+    },
+    {
+      "num": 643,
+      "grade": 5,
+      "gradeNum": 1,
+      "char": "久",
+      "onyomi": "キュウ,ク",
+      "kunyomi": "ひさ。しい",
+      "meaning": "오랠 구"
+    },
+    {
+      "num": 644,
+      "grade": 5,
+      "gradeNum": 2,
+      "char": "仏",
+      "onyomi": "ブツ",
+      "kunyomi": "ほとけ",
+      "meaning": "부처 불"
+    },
+    {
+      "num": 645,
+      "grade": 5,
+      "gradeNum": 3,
+      "char": "仮",
+      "onyomi": "カ,ケ",
+      "kunyomi": "かり",
+      "meaning": "거짓 가"
+    },
+    {
+      "num": 646,
+      "grade": 5,
+      "gradeNum": 4,
+      "char": "件",
+      "onyomi": "ケン",
+      "kunyomi": "",
+      "meaning": "사건 건"
+    },
+    {
+      "num": 647,
+      "grade": 5,
+      "gradeNum": 5,
+      "char": "任",
+      "onyomi": "ニン",
+      "kunyomi": "まか。せる,まか。す",
+      "meaning": "맡길 임"
+    },
+    {
+      "num": 648,
+      "grade": 5,
+      "gradeNum": 6,
+      "char": "似",
+      "onyomi": "ジ",
+      "kunyomi": "に。る",
+      "meaning": "닮을 사"
+    },
+    {
+      "num": 649,
+      "grade": 5,
+      "gradeNum": 7,
+      "char": "余",
+      "onyomi": "ヨ",
+      "kunyomi": "あま。る,あま。す",
+      "meaning": "남을 여"
+    },
+    {
+      "num": 650,
+      "grade": 5,
+      "gradeNum": 8,
+      "char": "価",
+      "onyomi": "カ",
+      "kunyomi": "あたい",
+      "meaning": "값 가"
+    },
+    {
+      "num": 651,
+      "grade": 5,
+      "gradeNum": 9,
+      "char": "保",
+      "onyomi": "ホ",
+      "kunyomi": "たも。つ",
+      "meaning": "지킬 보"
+    },
+    {
+      "num": 652,
+      "grade": 5,
+      "gradeNum": 10,
+      "char": "修",
+      "onyomi": "シュウ,シュ",
+      "kunyomi": "おさ。める,おさ。まる",
+      "meaning": "닦을 수"
+    },
+    {
+      "num": 653,
+      "grade": 5,
+      "gradeNum": 11,
+      "char": "個",
+      "onyomi": "コ",
+      "kunyomi": "",
+      "meaning": "낱 개"
+    },
+    {
+      "num": 654,
+      "grade": 5,
+      "gradeNum": 12,
+      "char": "停",
+      "onyomi": "テイ",
+      "kunyomi": "",
+      "meaning": "머무를 정"
+    },
+    {
+      "num": 655,
+      "grade": 5,
+      "gradeNum": 13,
+      "char": "備",
+      "onyomi": "ビ",
+      "kunyomi": "そな。える,そな。わる",
+      "meaning": "갖출 비"
+    },
+    {
+      "num": 656,
+      "grade": 5,
+      "gradeNum": 14,
+      "char": "像",
+      "onyomi": "ゾウ",
+      "kunyomi": "",
+      "meaning": "모양 상"
+    },
+    {
+      "num": 657,
+      "grade": 5,
+      "gradeNum": 15,
+      "char": "再",
+      "onyomi": "サイ,サ",
+      "kunyomi": "ふたた。び",
+      "meaning": "두 재"
+    },
+    {
+      "num": 658,
+      "grade": 5,
+      "gradeNum": 16,
+      "char": "刊",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "새길 간"
+    },
+    {
+      "num": 659,
+      "grade": 5,
+      "gradeNum": 17,
+      "char": "判",
+      "onyomi": "ハン,バン",
+      "kunyomi": "",
+      "meaning": "판단할 판"
+    },
+    {
+      "num": 660,
+      "grade": 5,
+      "gradeNum": 18,
+      "char": "制",
+      "onyomi": "セイ",
+      "kunyomi": "",
+      "meaning": "절제할 제"
+    },
+    {
+      "num": 661,
+      "grade": 5,
+      "gradeNum": 19,
+      "char": "則",
+      "onyomi": "ソク",
+      "kunyomi": "",
+      "meaning": "법칙 칙"
+    },
+    {
+      "num": 662,
+      "grade": 5,
+      "gradeNum": 20,
+      "char": "効",
+      "onyomi": "コウ",
+      "kunyomi": "き。く",
+      "meaning": "본받을 효"
+    },
+    {
+      "num": 663,
+      "grade": 5,
+      "gradeNum": 21,
+      "char": "務",
+      "onyomi": "ム",
+      "kunyomi": "つと。める,つと。まる",
+      "meaning": "힘쓸 무"
+    },
+    {
+      "num": 664,
+      "grade": 5,
+      "gradeNum": 22,
+      "char": "勢",
+      "onyomi": "セイ",
+      "kunyomi": "いきお。い",
+      "meaning": "형세 세"
+    },
+    {
+      "num": 665,
+      "grade": 5,
+      "gradeNum": 23,
+      "char": "厚",
+      "onyomi": "コウ",
+      "kunyomi": "あつ。い",
+      "meaning": "두터울 후"
+    },
+    {
+      "num": 666,
+      "grade": 5,
+      "gradeNum": 24,
+      "char": "句",
+      "onyomi": "ク",
+      "kunyomi": "",
+      "meaning": "글귀 구"
+    },
+    {
+      "num": 667,
+      "grade": 5,
+      "gradeNum": 25,
+      "char": "可",
+      "onyomi": "カ",
+      "kunyomi": "",
+      "meaning": "옳을 가"
+    },
+    {
+      "num": 668,
+      "grade": 5,
+      "gradeNum": 26,
+      "char": "史",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "역사 사"
+    },
+    {
+      "num": 669,
+      "grade": 5,
+      "gradeNum": 27,
+      "char": "告",
+      "onyomi": "コク",
+      "kunyomi": "つ。げる",
+      "meaning": "고할 고"
+    },
+    {
+      "num": 670,
+      "grade": 5,
+      "gradeNum": 28,
+      "char": "喜",
+      "onyomi": "キ",
+      "kunyomi": "よろこ。ぶ",
+      "meaning": "기쁠 희"
+    },
+    {
+      "num": 671,
+      "grade": 5,
+      "gradeNum": 29,
+      "char": "営",
+      "onyomi": "エイ",
+      "kunyomi": "いとな。む",
+      "meaning": "경영할 영"
+    },
+    {
+      "num": 672,
+      "grade": 5,
+      "gradeNum": 30,
+      "char": "因",
+      "onyomi": "イン",
+      "kunyomi": "よ。る",
+      "meaning": "인할 인"
+    },
+    {
+      "num": 673,
+      "grade": 5,
+      "gradeNum": 31,
+      "char": "団",
+      "onyomi": "ダン,トン",
+      "kunyomi": "",
+      "meaning": "둥글 단"
+    },
+    {
+      "num": 674,
+      "grade": 5,
+      "gradeNum": 32,
+      "char": "囲",
+      "onyomi": "イ",
+      "kunyomi": "かこ。む,かこ。う",
+      "meaning": "에워쌀 위"
+    },
+    {
+      "num": 675,
+      "grade": 5,
+      "gradeNum": 33,
+      "char": "圧",
+      "onyomi": "アツ",
+      "kunyomi": "",
+      "meaning": "누를 압"
+    },
+    {
+      "num": 676,
+      "grade": 5,
+      "gradeNum": 34,
+      "char": "在",
+      "onyomi": "ザイ",
+      "kunyomi": "あ。る",
+      "meaning": "있을 재"
+    },
+    {
+      "num": 677,
+      "grade": 5,
+      "gradeNum": 35,
+      "char": "均",
+      "onyomi": "キン",
+      "kunyomi": "",
+      "meaning": "고를 균"
+    },
+    {
+      "num": 678,
+      "grade": 5,
+      "gradeNum": 36,
+      "char": "型",
+      "onyomi": "ケイ",
+      "kunyomi": "かた",
+      "meaning": "모형 형"
+    },
+    {
+      "num": 679,
+      "grade": 5,
+      "gradeNum": 37,
+      "char": "基",
+      "onyomi": "キ",
+      "kunyomi": "もと,もとい",
+      "meaning": "터 기"
+    },
+    {
+      "num": 680,
+      "grade": 5,
+      "gradeNum": 38,
+      "char": "堂",
+      "onyomi": "ドウ",
+      "kunyomi": "",
+      "meaning": "집 당"
+    },
+    {
+      "num": 681,
+      "grade": 5,
+      "gradeNum": 39,
+      "char": "報",
+      "onyomi": "ホウ",
+      "kunyomi": "むく。いる",
+      "meaning": "갚을 보"
+    },
+    {
+      "num": 682,
+      "grade": 5,
+      "gradeNum": 40,
+      "char": "境",
+      "onyomi": "キョウ,ケイ",
+      "kunyomi": "さかい",
+      "meaning": "지경 경"
+    },
+    {
+      "num": 683,
+      "grade": 5,
+      "gradeNum": 41,
+      "char": "墓",
+      "onyomi": "ボ",
+      "kunyomi": "はか",
+      "meaning": "무덤 묘"
+    },
+    {
+      "num": 684,
+      "grade": 5,
+      "gradeNum": 42,
+      "char": "増",
+      "onyomi": "ゾウ",
+      "kunyomi": "ま。す,ふ。える,ふ。やす",
+      "meaning": "더할 증"
+    },
+    {
+      "num": 685,
+      "grade": 5,
+      "gradeNum": 43,
+      "char": "士",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "선비 사"
+    },
+    {
+      "num": 686,
+      "grade": 5,
+      "gradeNum": 44,
+      "char": "夢",
+      "onyomi": "ム",
+      "kunyomi": "ゆめ",
+      "meaning": "꿈 몽"
+    },
+    {
+      "num": 687,
+      "grade": 5,
+      "gradeNum": 45,
+      "char": "妻",
+      "onyomi": "サイ",
+      "kunyomi": "つま",
+      "meaning": "아내 처"
+    },
+    {
+      "num": 688,
+      "grade": 5,
+      "gradeNum": 46,
+      "char": "婦",
+      "onyomi": "フ",
+      "kunyomi": "",
+      "meaning": "며느리 부"
+    },
+    {
+      "num": 689,
+      "grade": 5,
+      "gradeNum": 47,
+      "char": "容",
+      "onyomi": "ヨウ",
+      "kunyomi": "",
+      "meaning": "얼굴 용"
+    },
+    {
+      "num": 690,
+      "grade": 5,
+      "gradeNum": 48,
+      "char": "寄",
+      "onyomi": "キ",
+      "kunyomi": "よ。る,よ。せる",
+      "meaning": "부칠 기"
+    },
+    {
+      "num": 691,
+      "grade": 5,
+      "gradeNum": 49,
+      "char": "導",
+      "onyomi": "ドウ",
+      "kunyomi": "みちび。く",
+      "meaning": "인도할 도"
+    },
+    {
+      "num": 692,
+      "grade": 5,
+      "gradeNum": 50,
+      "char": "居",
+      "onyomi": "キョ",
+      "kunyomi": "い。る",
+      "meaning": "살 거"
+    },
+    {
+      "num": 693,
+      "grade": 5,
+      "gradeNum": 51,
+      "char": "属",
+      "onyomi": "ゾク",
+      "kunyomi": "",
+      "meaning": "무리 속"
+    },
+    {
+      "num": 694,
+      "grade": 5,
+      "gradeNum": 52,
+      "char": "布",
+      "onyomi": "フ",
+      "kunyomi": "ぬの",
+      "meaning": "베 포"
+    },
+    {
+      "num": 695,
+      "grade": 5,
+      "gradeNum": 53,
+      "char": "師",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "스승 사"
+    },
+    {
+      "num": 696,
+      "grade": 5,
+      "gradeNum": 54,
+      "char": "常",
+      "onyomi": "ジョウ",
+      "kunyomi": "つね,とこ",
+      "meaning": "떳떳할 상"
+    },
+    {
+      "num": 697,
+      "grade": 5,
+      "gradeNum": 55,
+      "char": "幹",
+      "onyomi": "カン",
+      "kunyomi": "みき",
+      "meaning": "줄기 간"
+    },
+    {
+      "num": 698,
+      "grade": 5,
+      "gradeNum": 56,
+      "char": "序",
+      "onyomi": "ジョ",
+      "kunyomi": "",
+      "meaning": "차례 서"
+    },
+    {
+      "num": 699,
+      "grade": 5,
+      "gradeNum": 57,
+      "char": "弁",
+      "onyomi": "ベン",
+      "kunyomi": "",
+      "meaning": "고깔 변"
+    },
+    {
+      "num": 700,
+      "grade": 5,
+      "gradeNum": 58,
+      "char": "張",
+      "onyomi": "チョウ",
+      "kunyomi": "は。る",
+      "meaning": "베풀 장"
+    },
+    {
+      "num": 701,
+      "grade": 5,
+      "gradeNum": 59,
+      "char": "往",
+      "onyomi": "オウ",
+      "kunyomi": "",
+      "meaning": "갈 왕"
+    },
+    {
+      "num": 702,
+      "grade": 5,
+      "gradeNum": 60,
+      "char": "得",
+      "onyomi": "トク",
+      "kunyomi": "え。る,う。る",
+      "meaning": "얻을 득"
+    },
+    {
+      "num": 703,
+      "grade": 5,
+      "gradeNum": 61,
+      "char": "復",
+      "onyomi": "フク",
+      "kunyomi": "",
+      "meaning": "회복할 복"
+    },
+    {
+      "num": 704,
+      "grade": 5,
+      "gradeNum": 62,
+      "char": "志",
+      "onyomi": "シ",
+      "kunyomi": "こころざ。す,こころざし",
+      "meaning": "뜻 지"
+    },
+    {
+      "num": 705,
+      "grade": 5,
+      "gradeNum": 63,
+      "char": "応",
+      "onyomi": "オウ",
+      "kunyomi": "こた。える",
+      "meaning": "응할 응"
+    },
+    {
+      "num": 706,
+      "grade": 5,
+      "gradeNum": 64,
+      "char": "快",
+      "onyomi": "カイ",
+      "kunyomi": "こころよ。い",
+      "meaning": "쾌할 쾌"
+    },
+    {
+      "num": 707,
+      "grade": 5,
+      "gradeNum": 65,
+      "char": "性",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "",
+      "meaning": "성품 성"
+    },
+    {
+      "num": 708,
+      "grade": 5,
+      "gradeNum": 66,
+      "char": "情",
+      "onyomi": "ジョウ,セイ",
+      "kunyomi": "なさ。け",
+      "meaning": "뜻 정"
+    },
+    {
+      "num": 709,
+      "grade": 5,
+      "gradeNum": 67,
+      "char": "態",
+      "onyomi": "タイ",
+      "kunyomi": "",
+      "meaning": "모습 태"
+    },
+    {
+      "num": 710,
+      "grade": 5,
+      "gradeNum": 68,
+      "char": "慣",
+      "onyomi": "カン",
+      "kunyomi": "な。れる,な。らす",
+      "meaning": "익숙할 관"
+    },
+    {
+      "num": 711,
+      "grade": 5,
+      "gradeNum": 69,
+      "char": "技",
+      "onyomi": "ギ",
+      "kunyomi": "わざ",
+      "meaning": "재주 기"
+    },
+    {
+      "num": 712,
+      "grade": 5,
+      "gradeNum": 70,
+      "char": "招",
+      "onyomi": "ショウ",
+      "kunyomi": "まね。く",
+      "meaning": "부를 초"
+    },
+    {
+      "num": 713,
+      "grade": 5,
+      "gradeNum": 71,
+      "char": "授",
+      "onyomi": "ジュ",
+      "kunyomi": "さず。ける,さず。かる",
+      "meaning": "줄 수"
+    },
+    {
+      "num": 714,
+      "grade": 5,
+      "gradeNum": 72,
+      "char": "採",
+      "onyomi": "サイ",
+      "kunyomi": "と。る",
+      "meaning": "캘 채"
+    },
+    {
+      "num": 715,
+      "grade": 5,
+      "gradeNum": 73,
+      "char": "接",
+      "onyomi": "セツ",
+      "kunyomi": "つ。ぐ",
+      "meaning": "이을 접"
+    },
+    {
+      "num": 716,
+      "grade": 5,
+      "gradeNum": 74,
+      "char": "提",
+      "onyomi": "テイ",
+      "kunyomi": "さ。げる",
+      "meaning": "끌 제"
+    },
+    {
+      "num": 717,
+      "grade": 5,
+      "gradeNum": 75,
+      "char": "損",
+      "onyomi": "ソン",
+      "kunyomi": "そこ。なう,そこ。ねる",
+      "meaning": "덜 손"
+    },
+    {
+      "num": 718,
+      "grade": 5,
+      "gradeNum": 76,
+      "char": "支",
+      "onyomi": "シ",
+      "kunyomi": "ささ。える",
+      "meaning": "지탱할 지"
+    },
+    {
+      "num": 719,
+      "grade": 5,
+      "gradeNum": 77,
+      "char": "政",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "まつりごと",
+      "meaning": "정사 정"
+    },
+    {
+      "num": 720,
+      "grade": 5,
+      "gradeNum": 78,
+      "char": "故",
+      "onyomi": "コ",
+      "kunyomi": "ゆえ",
+      "meaning": "연고 고"
+    },
+    {
+      "num": 721,
+      "grade": 5,
+      "gradeNum": 79,
+      "char": "救",
+      "onyomi": "キュウ",
+      "kunyomi": "すく。う",
+      "meaning": "구원할 구"
+    },
+    {
+      "num": 722,
+      "grade": 5,
+      "gradeNum": 80,
+      "char": "断",
+      "onyomi": "ダン",
+      "kunyomi": "た。つ,ことわ。る",
+      "meaning": "끊을 단"
+    },
+    {
+      "num": 723,
+      "grade": 5,
+      "gradeNum": 81,
+      "char": "旧",
+      "onyomi": "キュウ",
+      "kunyomi": "",
+      "meaning": "예 구"
+    },
+    {
+      "num": 724,
+      "grade": 5,
+      "gradeNum": 82,
+      "char": "易",
+      "onyomi": "イ,エキ",
+      "kunyomi": "やさ。しい",
+      "meaning": "바꿀 역"
+    },
+    {
+      "num": 725,
+      "grade": 5,
+      "gradeNum": 83,
+      "char": "暴",
+      "onyomi": "ボウ,バク",
+      "kunyomi": "あば。く,あば。れる",
+      "meaning": "사나울 폭"
+    },
+    {
+      "num": 726,
+      "grade": 5,
+      "gradeNum": 84,
+      "char": "条",
+      "onyomi": "ジョウ",
+      "kunyomi": "",
+      "meaning": "가지 조"
+    },
+    {
+      "num": 727,
+      "grade": 5,
+      "gradeNum": 85,
+      "char": "枝",
+      "onyomi": "シ",
+      "kunyomi": "えだ",
+      "meaning": "가지 지"
+    },
+    {
+      "num": 728,
+      "grade": 5,
+      "gradeNum": 86,
+      "char": "査",
+      "onyomi": "サ",
+      "kunyomi": "",
+      "meaning": "조사할 사"
+    },
+    {
+      "num": 729,
+      "grade": 5,
+      "gradeNum": 87,
+      "char": "格",
+      "onyomi": "カク,コウ",
+      "kunyomi": "",
+      "meaning": "격식 격"
+    },
+    {
+      "num": 730,
+      "grade": 5,
+      "gradeNum": 88,
+      "char": "桜",
+      "onyomi": "オウ",
+      "kunyomi": "さくら",
+      "meaning": "벚나무 앵"
+    },
+    {
+      "num": 731,
+      "grade": 5,
+      "gradeNum": 89,
+      "char": "検",
+      "onyomi": "ケン",
+      "kunyomi": "",
+      "meaning": "검사할 검"
+    },
+    {
+      "num": 732,
+      "grade": 5,
+      "gradeNum": 90,
+      "char": "構",
+      "onyomi": "コウ",
+      "kunyomi": "かま。える,かま。う",
+      "meaning": "얽을 구"
+    },
+    {
+      "num": 733,
+      "grade": 5,
+      "gradeNum": 91,
+      "char": "武",
+      "onyomi": "ブ,ム",
+      "kunyomi": "",
+      "meaning": "굳셀 무"
+    },
+    {
+      "num": 734,
+      "grade": 5,
+      "gradeNum": 92,
+      "char": "歴",
+      "onyomi": "レキ",
+      "kunyomi": "",
+      "meaning": "지날 력"
+    },
+    {
+      "num": 735,
+      "grade": 5,
+      "gradeNum": 93,
+      "char": "殺",
+      "onyomi": "サツ,サイ,セツ",
+      "kunyomi": "ころ。す",
+      "meaning": "죽일 살"
+    },
+    {
+      "num": 736,
+      "grade": 5,
+      "gradeNum": 94,
+      "char": "毒",
+      "onyomi": "ドク",
+      "kunyomi": "",
+      "meaning": "독 독"
+    },
+    {
+      "num": 737,
+      "grade": 5,
+      "gradeNum": 95,
+      "char": "比",
+      "onyomi": "ヒ",
+      "kunyomi": "くら。べる",
+      "meaning": "견줄 비"
+    },
+    {
+      "num": 738,
+      "grade": 5,
+      "gradeNum": 96,
+      "char": "永",
+      "onyomi": "エイ",
+      "kunyomi": "なが。い",
+      "meaning": "길 영"
+    },
+    {
+      "num": 739,
+      "grade": 5,
+      "gradeNum": 97,
+      "char": "河",
+      "onyomi": "カ",
+      "kunyomi": "かわ",
+      "meaning": "물 하"
+    },
+    {
+      "num": 740,
+      "grade": 5,
+      "gradeNum": 98,
+      "char": "液",
+      "onyomi": "エキ",
+      "kunyomi": "",
+      "meaning": "진 액"
+    },
+    {
+      "num": 741,
+      "grade": 5,
+      "gradeNum": 99,
+      "char": "混",
+      "onyomi": "コン",
+      "kunyomi": "ま。じる,ま。ざる,ま。ぜる,こ。む",
+      "meaning": "섞을 혼"
+    },
+    {
+      "num": 742,
+      "grade": 5,
+      "gradeNum": 100,
+      "char": "減",
+      "onyomi": "ゲン",
+      "kunyomi": "へ。る,へ。らす",
+      "meaning": "덜 감"
+    },
+    {
+      "num": 743,
+      "grade": 5,
+      "gradeNum": 101,
+      "char": "測",
+      "onyomi": "ソク",
+      "kunyomi": "はか。る",
+      "meaning": "헤아릴 측"
+    },
+    {
+      "num": 744,
+      "grade": 5,
+      "gradeNum": 102,
+      "char": "準",
+      "onyomi": "ジュン",
+      "kunyomi": "",
+      "meaning": "준할 준"
+    },
+    {
+      "num": 745,
+      "grade": 5,
+      "gradeNum": 103,
+      "char": "演",
+      "onyomi": "エン",
+      "kunyomi": "",
+      "meaning": "펼 연"
+    },
+    {
+      "num": 746,
+      "grade": 5,
+      "gradeNum": 104,
+      "char": "潔",
+      "onyomi": "ケツ",
+      "kunyomi": "いさぎよ。い",
+      "meaning": "깨끗할 결"
+    },
+    {
+      "num": 747,
+      "grade": 5,
+      "gradeNum": 105,
+      "char": "災",
+      "onyomi": "サイ",
+      "kunyomi": "わざわ。い",
+      "meaning": "재앙 재"
+    },
+    {
+      "num": 748,
+      "grade": 5,
+      "gradeNum": 106,
+      "char": "燃",
+      "onyomi": "ネン",
+      "kunyomi": "も。える,も。やす,も。す",
+      "meaning": "탈 연"
+    },
+    {
+      "num": 749,
+      "grade": 5,
+      "gradeNum": 107,
+      "char": "版",
+      "onyomi": "ハン",
+      "kunyomi": "",
+      "meaning": "판목 판"
+    },
+    {
+      "num": 750,
+      "grade": 5,
+      "gradeNum": 108,
+      "char": "犯",
+      "onyomi": "ハン",
+      "kunyomi": "おか。す",
+      "meaning": "범할 범"
+    },
+    {
+      "num": 751,
+      "grade": 5,
+      "gradeNum": 109,
+      "char": "状",
+      "onyomi": "ジョウ",
+      "kunyomi": "",
+      "meaning": "형상 상"
+    },
+    {
+      "num": 752,
+      "grade": 5,
+      "gradeNum": 110,
+      "char": "独",
+      "onyomi": "ドク",
+      "kunyomi": "ひと。り",
+      "meaning": "홀로 독"
+    },
+    {
+      "num": 753,
+      "grade": 5,
+      "gradeNum": 111,
+      "char": "率",
+      "onyomi": "ソツ,リツ",
+      "kunyomi": "ひき。いる",
+      "meaning": "거느릴 솔"
+    },
+    {
+      "num": 754,
+      "grade": 5,
+      "gradeNum": 112,
+      "char": "現",
+      "onyomi": "ゲン",
+      "kunyomi": "あらわ。れる,あらわ。す",
+      "meaning": "나타날 현"
+    },
+    {
+      "num": 755,
+      "grade": 5,
+      "gradeNum": 113,
+      "char": "留",
+      "onyomi": "リュウ,ル",
+      "kunyomi": "と。める,と。まる",
+      "meaning": "머무를 류"
+    },
+    {
+      "num": 756,
+      "grade": 5,
+      "gradeNum": 114,
+      "char": "略",
+      "onyomi": "リャク",
+      "kunyomi": "",
+      "meaning": "간략할 략"
+    },
+    {
+      "num": 757,
+      "grade": 5,
+      "gradeNum": 115,
+      "char": "益",
+      "onyomi": "エキ,ヤク",
+      "kunyomi": "",
+      "meaning": "더할 익"
+    },
+    {
+      "num": 758,
+      "grade": 5,
+      "gradeNum": 116,
+      "char": "眼",
+      "onyomi": "ガン,ゲン",
+      "kunyomi": "まなこ",
+      "meaning": "눈 안"
+    },
+    {
+      "num": 759,
+      "grade": 5,
+      "gradeNum": 117,
+      "char": "破",
+      "onyomi": "ハ",
+      "kunyomi": "やぶ。る,やぶ。れる",
+      "meaning": "깨뜨릴 파"
+    },
+    {
+      "num": 760,
+      "grade": 5,
+      "gradeNum": 118,
+      "char": "確",
+      "onyomi": "カク",
+      "kunyomi": "たし。か,たし。かめる",
+      "meaning": "굳을 확"
+    },
+    {
+      "num": 761,
+      "grade": 5,
+      "gradeNum": 119,
+      "char": "示",
+      "onyomi": "ジ,シ",
+      "kunyomi": "しめ。す",
+      "meaning": "보일 시"
+    },
+    {
+      "num": 762,
+      "grade": 5,
+      "gradeNum": 120,
+      "char": "祖",
+      "onyomi": "ソ",
+      "kunyomi": "",
+      "meaning": "할아버지 조"
+    },
+    {
+      "num": 763,
+      "grade": 5,
+      "gradeNum": 121,
+      "char": "禁",
+      "onyomi": "キン",
+      "kunyomi": "",
+      "meaning": "금할 금"
+    },
+    {
+      "num": 764,
+      "grade": 5,
+      "gradeNum": 122,
+      "char": "移",
+      "onyomi": "イ",
+      "kunyomi": "うつ。る,うつ。す",
+      "meaning": "옮길 이"
+    },
+    {
+      "num": 765,
+      "grade": 5,
+      "gradeNum": 123,
+      "char": "程",
+      "onyomi": "テイ",
+      "kunyomi": "ほど",
+      "meaning": "한도 정"
+    },
+    {
+      "num": 766,
+      "grade": 5,
+      "gradeNum": 124,
+      "char": "税",
+      "onyomi": "ゼイ",
+      "kunyomi": "",
+      "meaning": "세금 세"
+    },
+    {
+      "num": 767,
+      "grade": 5,
+      "gradeNum": 125,
+      "char": "築",
+      "onyomi": "チク",
+      "kunyomi": "きず。く",
+      "meaning": "쌓을 축"
+    },
+    {
+      "num": 768,
+      "grade": 5,
+      "gradeNum": 126,
+      "char": "粉",
+      "onyomi": "フン",
+      "kunyomi": "こ,こな",
+      "meaning": "가루 분"
+    },
+    {
+      "num": 769,
+      "grade": 5,
+      "gradeNum": 127,
+      "char": "精",
+      "onyomi": "セイ,ショウ",
+      "kunyomi": "",
+      "meaning": "정할 정"
+    },
+    {
+      "num": 770,
+      "grade": 5,
+      "gradeNum": 128,
+      "char": "紀",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "벼리 기"
+    },
+    {
+      "num": 771,
+      "grade": 5,
+      "gradeNum": 129,
+      "char": "素",
+      "onyomi": "ソ,ス",
+      "kunyomi": "",
+      "meaning": "본디 소"
+    },
+    {
+      "num": 772,
+      "grade": 5,
+      "gradeNum": 130,
+      "char": "経",
+      "onyomi": "ケイ,キョウ",
+      "kunyomi": "へ。る",
+      "meaning": "지날 경"
+    },
+    {
+      "num": 773,
+      "grade": 5,
+      "gradeNum": 131,
+      "char": "統",
+      "onyomi": "トウ",
+      "kunyomi": "す。べる",
+      "meaning": "거느릴 통"
+    },
+    {
+      "num": 774,
+      "grade": 5,
+      "gradeNum": 132,
+      "char": "絶",
+      "onyomi": "ゼツ",
+      "kunyomi": "た。える,た。やす,た。つ",
+      "meaning": "끊을 절"
+    },
+    {
+      "num": 775,
+      "grade": 5,
+      "gradeNum": 133,
+      "char": "綿",
+      "onyomi": "メン",
+      "kunyomi": "わた",
+      "meaning": "솜 면"
+    },
+    {
+      "num": 776,
+      "grade": 5,
+      "gradeNum": 134,
+      "char": "総",
+      "onyomi": "ソウ",
+      "kunyomi": "",
+      "meaning": "다 총"
+    },
+    {
+      "num": 777,
+      "grade": 5,
+      "gradeNum": 135,
+      "char": "編",
+      "onyomi": "ヘン",
+      "kunyomi": "あ。む",
+      "meaning": "엮을 편"
+    },
+    {
+      "num": 778,
+      "grade": 5,
+      "gradeNum": 136,
+      "char": "績",
+      "onyomi": "セキ",
+      "kunyomi": "",
+      "meaning": "길쌈 적"
+    },
+    {
+      "num": 779,
+      "grade": 5,
+      "gradeNum": 137,
+      "char": "織",
+      "onyomi": "ショク,シキ",
+      "kunyomi": "お。る",
+      "meaning": "짤 직"
+    },
+    {
+      "num": 780,
+      "grade": 5,
+      "gradeNum": 138,
+      "char": "罪",
+      "onyomi": "ザイ",
+      "kunyomi": "つみ",
+      "meaning": "허물 죄"
+    },
+    {
+      "num": 781,
+      "grade": 5,
+      "gradeNum": 139,
+      "char": "義",
+      "onyomi": "ギ",
+      "kunyomi": "",
+      "meaning": "옳을 의"
+    },
+    {
+      "num": 782,
+      "grade": 5,
+      "gradeNum": 140,
+      "char": "耕",
+      "onyomi": "コウ",
+      "kunyomi": "たがや。す",
+      "meaning": "밭갈 경"
+    },
+    {
+      "num": 783,
+      "grade": 5,
+      "gradeNum": 141,
+      "char": "職",
+      "onyomi": "ショク",
+      "kunyomi": "",
+      "meaning": "직분 직"
+    },
+    {
+      "num": 784,
+      "grade": 5,
+      "gradeNum": 142,
+      "char": "肥",
+      "onyomi": "ヒ",
+      "kunyomi": "こ。える,こえ,こ。やす,こ。やし",
+      "meaning": "살찔 비"
+    },
+    {
+      "num": 785,
+      "grade": 5,
+      "gradeNum": 143,
+      "char": "能",
+      "onyomi": "ノウ",
+      "kunyomi": "",
+      "meaning": "능할 능"
+    },
+    {
+      "num": 786,
+      "grade": 5,
+      "gradeNum": 144,
+      "char": "脈",
+      "onyomi": "ミャク",
+      "kunyomi": "",
+      "meaning": "줄기 맥"
+    },
+    {
+      "num": 787,
+      "grade": 5,
+      "gradeNum": 145,
+      "char": "興",
+      "onyomi": "コウ,キョウ",
+      "kunyomi": "おこ。る,おこ。す",
+      "meaning": "일 흥"
+    },
+    {
+      "num": 788,
+      "grade": 5,
+      "gradeNum": 146,
+      "char": "舎",
+      "onyomi": "シャ",
+      "kunyomi": "",
+      "meaning": "집 사"
+    },
+    {
+      "num": 789,
+      "grade": 5,
+      "gradeNum": 147,
+      "char": "航",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "배 항"
+    },
+    {
+      "num": 790,
+      "grade": 5,
+      "gradeNum": 148,
+      "char": "術",
+      "onyomi": "ジュツ",
+      "kunyomi": "",
+      "meaning": "재주 술"
+    },
+    {
+      "num": 791,
+      "grade": 5,
+      "gradeNum": 149,
+      "char": "衛",
+      "onyomi": "エイ",
+      "kunyomi": "",
+      "meaning": "지킬 위"
+    },
+    {
+      "num": 792,
+      "grade": 5,
+      "gradeNum": 150,
+      "char": "製",
+      "onyomi": "セイ",
+      "kunyomi": "",
+      "meaning": "지을 제"
+    },
+    {
+      "num": 793,
+      "grade": 5,
+      "gradeNum": 151,
+      "char": "複",
+      "onyomi": "フク",
+      "kunyomi": "",
+      "meaning": "겹칠 복"
+    },
+    {
+      "num": 794,
+      "grade": 5,
+      "gradeNum": 152,
+      "char": "規",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "법 규"
+    },
+    {
+      "num": 795,
+      "grade": 5,
+      "gradeNum": 153,
+      "char": "解",
+      "onyomi": "カイ,ゲ",
+      "kunyomi": "と。く,と。ける,と。かす",
+      "meaning": "풀 해"
+    },
+    {
+      "num": 796,
+      "grade": 5,
+      "gradeNum": 154,
+      "char": "設",
+      "onyomi": "セツ",
+      "kunyomi": "もう。ける",
+      "meaning": "베풀 설"
+    },
+    {
+      "num": 797,
+      "grade": 5,
+      "gradeNum": 155,
+      "char": "許",
+      "onyomi": "キョ",
+      "kunyomi": "ゆる。す",
+      "meaning": "허락할 허"
+    },
+    {
+      "num": 798,
+      "grade": 5,
+      "gradeNum": 156,
+      "char": "証",
+      "onyomi": "ショウ",
+      "kunyomi": "",
+      "meaning": "증거 증"
+    },
+    {
+      "num": 799,
+      "grade": 5,
+      "gradeNum": 157,
+      "char": "評",
+      "onyomi": "ヒョウ",
+      "kunyomi": "",
+      "meaning": "평할 평"
+    },
+    {
+      "num": 800,
+      "grade": 5,
+      "gradeNum": 158,
+      "char": "講",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "익힐 강"
+    },
+    {
+      "num": 801,
+      "grade": 5,
+      "gradeNum": 159,
+      "char": "謝",
+      "onyomi": "シャ",
+      "kunyomi": "あやま。る",
+      "meaning": "사례할 사"
+    },
+    {
+      "num": 802,
+      "grade": 5,
+      "gradeNum": 160,
+      "char": "識",
+      "onyomi": "シキ",
+      "kunyomi": "",
+      "meaning": "알 식"
+    },
+    {
+      "num": 803,
+      "grade": 5,
+      "gradeNum": 161,
+      "char": "護",
+      "onyomi": "ゴ",
+      "kunyomi": "",
+      "meaning": "도울 호"
+    },
+    {
+      "num": 804,
+      "grade": 5,
+      "gradeNum": 162,
+      "char": "豊",
+      "onyomi": "ホウ",
+      "kunyomi": "ゆた。か",
+      "meaning": "풍년 풍"
+    },
+    {
+      "num": 805,
+      "grade": 5,
+      "gradeNum": 163,
+      "char": "象",
+      "onyomi": "ショウ,ゾウ",
+      "kunyomi": "",
+      "meaning": "코끼리 상"
+    },
+    {
+      "num": 806,
+      "grade": 5,
+      "gradeNum": 164,
+      "char": "財",
+      "onyomi": "ザイ,サイ",
+      "kunyomi": "",
+      "meaning": "재물 재"
+    },
+    {
+      "num": 807,
+      "grade": 5,
+      "gradeNum": 165,
+      "char": "貧",
+      "onyomi": "ヒン,ビン",
+      "kunyomi": "まず。しい",
+      "meaning": "가난할 빈"
+    },
+    {
+      "num": 808,
+      "grade": 5,
+      "gradeNum": 166,
+      "char": "責",
+      "onyomi": "セキ",
+      "kunyomi": "せ。める",
+      "meaning": "꾸짖을 책"
+    },
+    {
+      "num": 809,
+      "grade": 5,
+      "gradeNum": 167,
+      "char": "貯",
+      "onyomi": "チョ",
+      "kunyomi": "",
+      "meaning": "쌓을 저"
+    },
+    {
+      "num": 810,
+      "grade": 5,
+      "gradeNum": 168,
+      "char": "貸",
+      "onyomi": "タイ",
+      "kunyomi": "か。す",
+      "meaning": "빌릴 대"
+    },
+    {
+      "num": 811,
+      "grade": 5,
+      "gradeNum": 169,
+      "char": "費",
+      "onyomi": "ヒ",
+      "kunyomi": "つい。やす,つい。える",
+      "meaning": "쓸 비"
+    },
+    {
+      "num": 812,
+      "grade": 5,
+      "gradeNum": 170,
+      "char": "貿",
+      "onyomi": "ボウ",
+      "kunyomi": "",
+      "meaning": "무역할 무"
+    },
+    {
+      "num": 813,
+      "grade": 5,
+      "gradeNum": 171,
+      "char": "資",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "재물 자"
+    },
+    {
+      "num": 814,
+      "grade": 5,
+      "gradeNum": 172,
+      "char": "賛",
+      "onyomi": "サン",
+      "kunyomi": "",
+      "meaning": "도울 찬"
+    },
+    {
+      "num": 815,
+      "grade": 5,
+      "gradeNum": 173,
+      "char": "賞",
+      "onyomi": "ショウ",
+      "kunyomi": "",
+      "meaning": "상줄 상"
+    },
+    {
+      "num": 816,
+      "grade": 5,
+      "gradeNum": 174,
+      "char": "質",
+      "onyomi": "シツ,シチ,チ",
+      "kunyomi": "",
+      "meaning": "바탕 질"
+    },
+    {
+      "num": 817,
+      "grade": 5,
+      "gradeNum": 175,
+      "char": "輸",
+      "onyomi": "ユ",
+      "kunyomi": "",
+      "meaning": "보낼 수"
+    },
+    {
+      "num": 818,
+      "grade": 5,
+      "gradeNum": 176,
+      "char": "述",
+      "onyomi": "ジュツ",
+      "kunyomi": "の。べる",
+      "meaning": "펼 술"
+    },
+    {
+      "num": 819,
+      "grade": 5,
+      "gradeNum": 177,
+      "char": "迷",
+      "onyomi": "メイ",
+      "kunyomi": "まよ。う",
+      "meaning": "미혹할 미"
+    },
+    {
+      "num": 820,
+      "grade": 5,
+      "gradeNum": 178,
+      "char": "逆",
+      "onyomi": "ギャク",
+      "kunyomi": "さか,さか。らう",
+      "meaning": "거스릴 역"
+    },
+    {
+      "num": 821,
+      "grade": 5,
+      "gradeNum": 179,
+      "char": "造",
+      "onyomi": "ゾウ",
+      "kunyomi": "つく。る",
+      "meaning": "지을 조"
+    },
+    {
+      "num": 822,
+      "grade": 5,
+      "gradeNum": 180,
+      "char": "過",
+      "onyomi": "カ",
+      "kunyomi": "す。ぎる,す。ごす,あやま。つ,あやま。ち",
+      "meaning": "지날 과"
+    },
+    {
+      "num": 823,
+      "grade": 5,
+      "gradeNum": 181,
+      "char": "適",
+      "onyomi": "テキ",
+      "kunyomi": "",
+      "meaning": "맞을 적"
+    },
+    {
+      "num": 824,
+      "grade": 5,
+      "gradeNum": 182,
+      "char": "酸",
+      "onyomi": "サン",
+      "kunyomi": "す。い",
+      "meaning": "실 산"
+    },
+    {
+      "num": 825,
+      "grade": 5,
+      "gradeNum": 183,
+      "char": "鉱",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "쇳돌 광"
+    },
+    {
+      "num": 826,
+      "grade": 5,
+      "gradeNum": 184,
+      "char": "銅",
+      "onyomi": "ドウ",
+      "kunyomi": "",
+      "meaning": "구리 동"
+    },
+    {
+      "num": 827,
+      "grade": 5,
+      "gradeNum": 185,
+      "char": "防",
+      "onyomi": "ボウ",
+      "kunyomi": "ふせ。ぐ",
+      "meaning": "막을 방"
+    },
+    {
+      "num": 828,
+      "grade": 5,
+      "gradeNum": 186,
+      "char": "限",
+      "onyomi": "ゲン",
+      "kunyomi": "かぎ。る",
+      "meaning": "한할 한"
+    },
+    {
+      "num": 829,
+      "grade": 5,
+      "gradeNum": 187,
+      "char": "険",
+      "onyomi": "ケン",
+      "kunyomi": "けわ。しい",
+      "meaning": "험할 험"
+    },
+    {
+      "num": 830,
+      "grade": 5,
+      "gradeNum": 188,
+      "char": "際",
+      "onyomi": "サイ",
+      "kunyomi": "きわ",
+      "meaning": "즈음 제"
+    },
+    {
+      "num": 831,
+      "grade": 5,
+      "gradeNum": 189,
+      "char": "雑",
+      "onyomi": "ザツ,ゾウ",
+      "kunyomi": "",
+      "meaning": "섞일 잡"
+    },
+    {
+      "num": 832,
+      "grade": 5,
+      "gradeNum": 190,
+      "char": "非",
+      "onyomi": "ヒ",
+      "kunyomi": "",
+      "meaning": "아닐 비"
+    },
+    {
+      "num": 833,
+      "grade": 5,
+      "gradeNum": 191,
+      "char": "領",
+      "onyomi": "リョウ",
+      "kunyomi": "",
+      "meaning": "거느릴 령"
+    },
+    {
+      "num": 834,
+      "grade": 5,
+      "gradeNum": 192,
+      "char": "額",
+      "onyomi": "ガク",
+      "kunyomi": "ひたい",
+      "meaning": "이마 액"
+    },
+    {
+      "num": 835,
+      "grade": 5,
+      "gradeNum": 193,
+      "char": "飼",
+      "onyomi": "シ",
+      "kunyomi": "か。う",
+      "meaning": "기를 사"
+    },
+    {
+      "num": 836,
+      "grade": 6,
+      "gradeNum": 1,
+      "char": "並",
+      "onyomi": "ヘイ",
+      "kunyomi": "なみ,なら。びに,なら。べる",
+      "meaning": "나란히 병"
+    },
+    {
+      "num": 837,
+      "grade": 6,
+      "gradeNum": 2,
+      "char": "乱",
+      "onyomi": "ラン",
+      "kunyomi": "みだ。す,みだ。れる",
+      "meaning": "어지러울 란"
+    },
+    {
+      "num": 838,
+      "grade": 6,
+      "gradeNum": 3,
+      "char": "乳",
+      "onyomi": "ニュウ",
+      "kunyomi": "ち,ちち",
+      "meaning": "젖 유"
+    },
+    {
+      "num": 839,
+      "grade": 6,
+      "gradeNum": 4,
+      "char": "亡",
+      "onyomi": "ボウ,モウ",
+      "kunyomi": "な。い,な。くなる",
+      "meaning": "망할 망"
+    },
+    {
+      "num": 840,
+      "grade": 6,
+      "gradeNum": 5,
+      "char": "仁",
+      "onyomi": "ジン,ニ",
+      "kunyomi": "",
+      "meaning": "어질 인"
+    },
+    {
+      "num": 841,
+      "grade": 6,
+      "gradeNum": 6,
+      "char": "供",
+      "onyomi": "キョウ,ク",
+      "kunyomi": "そな。える,とも",
+      "meaning": "이바지할 공"
+    },
+    {
+      "num": 842,
+      "grade": 6,
+      "gradeNum": 7,
+      "char": "俳",
+      "onyomi": "ハイ",
+      "kunyomi": "",
+      "meaning": "배우 배"
+    },
+    {
+      "num": 843,
+      "grade": 6,
+      "gradeNum": 8,
+      "char": "俵",
+      "onyomi": "ヒョウ",
+      "kunyomi": "たわら",
+      "meaning": "섬 표"
+    },
+    {
+      "num": 844,
+      "grade": 6,
+      "gradeNum": 9,
+      "char": "値",
+      "onyomi": "チ",
+      "kunyomi": "あたい,ね",
+      "meaning": "값 치"
+    },
+    {
+      "num": 845,
+      "grade": 6,
+      "gradeNum": 10,
+      "char": "傷",
+      "onyomi": "ショウ",
+      "kunyomi": "いた。む,きず",
+      "meaning": "다칠 상"
+    },
+    {
+      "num": 846,
+      "grade": 6,
+      "gradeNum": 11,
+      "char": "優",
+      "onyomi": "ユウ,ウ",
+      "kunyomi": "すぐ。れる,やさ。しい",
+      "meaning": "넉넉할 우"
+    },
+    {
+      "num": 847,
+      "grade": 6,
+      "gradeNum": 12,
+      "char": "党",
+      "onyomi": "トウ",
+      "kunyomi": "",
+      "meaning": "무리 당"
+    },
+    {
+      "num": 848,
+      "grade": 6,
+      "gradeNum": 13,
+      "char": "冊",
+      "onyomi": "サク,サツ",
+      "kunyomi": "",
+      "meaning": "책 책"
+    },
+    {
+      "num": 849,
+      "grade": 6,
+      "gradeNum": 14,
+      "char": "処",
+      "onyomi": "ショ",
+      "kunyomi": "ところ",
+      "meaning": "곳 처"
+    },
+    {
+      "num": 850,
+      "grade": 6,
+      "gradeNum": 15,
+      "char": "券",
+      "onyomi": "ケン",
+      "kunyomi": "",
+      "meaning": "문서 권"
+    },
+    {
+      "num": 851,
+      "grade": 6,
+      "gradeNum": 16,
+      "char": "刻",
+      "onyomi": "コク",
+      "kunyomi": "きざ。む",
+      "meaning": "새길 각"
+    },
+    {
+      "num": 852,
+      "grade": 6,
+      "gradeNum": 17,
+      "char": "割",
+      "onyomi": "カツ",
+      "kunyomi": "わ。る,わり,わ。れる,さ。く",
+      "meaning": "벨 할"
+    },
+    {
+      "num": 853,
+      "grade": 6,
+      "gradeNum": 18,
+      "char": "創",
+      "onyomi": "ソウ",
+      "kunyomi": "",
+      "meaning": "비롯할 창"
+    },
+    {
+      "num": 854,
+      "grade": 6,
+      "gradeNum": 19,
+      "char": "劇",
+      "onyomi": "ゲキ",
+      "kunyomi": "",
+      "meaning": "심할 극"
+    },
+    {
+      "num": 855,
+      "grade": 6,
+      "gradeNum": 20,
+      "char": "勤",
+      "onyomi": "キン,ゴン",
+      "kunyomi": "つと。める,つと。まる",
+      "meaning": "부지런할 근"
+    },
+    {
+      "num": 856,
+      "grade": 6,
+      "gradeNum": 21,
+      "char": "危",
+      "onyomi": "キ",
+      "kunyomi": "あぶ。ない,あや。うい,あや。ぶむ",
+      "meaning": "위태할 위"
+    },
+    {
+      "num": 857,
+      "grade": 6,
+      "gradeNum": 22,
+      "char": "卵",
+      "onyomi": "ラン",
+      "kunyomi": "たまご",
+      "meaning": "알 란"
+    },
+    {
+      "num": 858,
+      "grade": 6,
+      "gradeNum": 23,
+      "char": "厳",
+      "onyomi": "ゲン,ゴン",
+      "kunyomi": "おごそ。か,きび。しい",
+      "meaning": "엄할 엄"
+    },
+    {
+      "num": 859,
+      "grade": 6,
+      "gradeNum": 24,
+      "char": "収",
+      "onyomi": "シュウ",
+      "kunyomi": "おさ。める,おさ。まる",
+      "meaning": "거둘 수"
+    },
+    {
+      "num": 860,
+      "grade": 6,
+      "gradeNum": 25,
+      "char": "后",
+      "onyomi": "コウ,ゴ",
+      "kunyomi": "きさき",
+      "meaning": "왕후 후"
+    },
+    {
+      "num": 861,
+      "grade": 6,
+      "gradeNum": 26,
+      "char": "否",
+      "onyomi": "ヒ",
+      "kunyomi": "いな",
+      "meaning": "아닐 부"
+    },
+    {
+      "num": 862,
+      "grade": 6,
+      "gradeNum": 27,
+      "char": "吸",
+      "onyomi": "キュウ",
+      "kunyomi": "す。う",
+      "meaning": "마실 흡"
+    },
+    {
+      "num": 863,
+      "grade": 6,
+      "gradeNum": 28,
+      "char": "呼",
+      "onyomi": "コ",
+      "kunyomi": "よ。ぶ",
+      "meaning": "부를 호"
+    },
+    {
+      "num": 864,
+      "grade": 6,
+      "gradeNum": 29,
+      "char": "善",
+      "onyomi": "ゼン",
+      "kunyomi": "よ。い",
+      "meaning": "착할 선"
+    },
+    {
+      "num": 865,
+      "grade": 6,
+      "gradeNum": 30,
+      "char": "困",
+      "onyomi": "コン",
+      "kunyomi": "こま。る",
+      "meaning": "곤할 곤"
+    },
+    {
+      "num": 866,
+      "grade": 6,
+      "gradeNum": 31,
+      "char": "垂",
+      "onyomi": "スイ",
+      "kunyomi": "た。れる,た。らす",
+      "meaning": "드리울 수"
+    },
+    {
+      "num": 867,
+      "grade": 6,
+      "gradeNum": 32,
+      "char": "域",
+      "onyomi": "イキ",
+      "kunyomi": "",
+      "meaning": "지경 역"
+    },
+    {
+      "num": 868,
+      "grade": 6,
+      "gradeNum": 33,
+      "char": "奏",
+      "onyomi": "ソウ",
+      "kunyomi": "かな。でる",
+      "meaning": "아뢸 주"
+    },
+    {
+      "num": 869,
+      "grade": 6,
+      "gradeNum": 34,
+      "char": "奮",
+      "onyomi": "フン",
+      "kunyomi": "ふる。う",
+      "meaning": "떨칠 분"
+    },
+    {
+      "num": 870,
+      "grade": 6,
+      "gradeNum": 35,
+      "char": "姿",
+      "onyomi": "シ",
+      "kunyomi": "すがた",
+      "meaning": "모습 자"
+    },
+    {
+      "num": 871,
+      "grade": 6,
+      "gradeNum": 36,
+      "char": "存",
+      "onyomi": "ソン,ゾン",
+      "kunyomi": "",
+      "meaning": "있을 존"
+    },
+    {
+      "num": 872,
+      "grade": 6,
+      "gradeNum": 37,
+      "char": "孝",
+      "onyomi": "コウ",
+      "kunyomi": "",
+      "meaning": "효도 효"
+    },
+    {
+      "num": 873,
+      "grade": 6,
+      "gradeNum": 38,
+      "char": "宅",
+      "onyomi": "タク",
+      "kunyomi": "",
+      "meaning": "집 택"
+    },
+    {
+      "num": 874,
+      "grade": 6,
+      "gradeNum": 39,
+      "char": "宇",
+      "onyomi": "ウ",
+      "kunyomi": "",
+      "meaning": "집 우"
+    },
+    {
+      "num": 875,
+      "grade": 6,
+      "gradeNum": 40,
+      "char": "宗",
+      "onyomi": "シュウ,ソウ",
+      "kunyomi": "",
+      "meaning": "마루 종"
+    },
+    {
+      "num": 876,
+      "grade": 6,
+      "gradeNum": 41,
+      "char": "宙",
+      "onyomi": "チュウ",
+      "kunyomi": "",
+      "meaning": "집 주"
+    },
+    {
+      "num": 877,
+      "grade": 6,
+      "gradeNum": 42,
+      "char": "宝",
+      "onyomi": "ホウ",
+      "kunyomi": "たから",
+      "meaning": "보배 보"
+    },
+    {
+      "num": 878,
+      "grade": 6,
+      "gradeNum": 43,
+      "char": "宣",
+      "onyomi": "セン",
+      "kunyomi": "",
+      "meaning": "베풀 선"
+    },
+    {
+      "num": 879,
+      "grade": 6,
+      "gradeNum": 44,
+      "char": "密",
+      "onyomi": "ミツ",
+      "kunyomi": "ひそ。か",
+      "meaning": "빽빽할 밀"
+    },
+    {
+      "num": 880,
+      "grade": 6,
+      "gradeNum": 45,
+      "char": "寸",
+      "onyomi": "スン",
+      "kunyomi": "",
+      "meaning": "마디 촌"
+    },
+    {
+      "num": 881,
+      "grade": 6,
+      "gradeNum": 46,
+      "char": "専",
+      "onyomi": "セン",
+      "kunyomi": "もっぱ。ら",
+      "meaning": "오로지 전"
+    },
+    {
+      "num": 882,
+      "grade": 6,
+      "gradeNum": 47,
+      "char": "射",
+      "onyomi": "シャ",
+      "kunyomi": "い。る",
+      "meaning": "쏠 사"
+    },
+    {
+      "num": 883,
+      "grade": 6,
+      "gradeNum": 48,
+      "char": "将",
+      "onyomi": "ショウ",
+      "kunyomi": "",
+      "meaning": "장수 장"
+    },
+    {
+      "num": 884,
+      "grade": 6,
+      "gradeNum": 49,
+      "char": "尊",
+      "onyomi": "ソン",
+      "kunyomi": "たっと。い,とうと。い,たっと。ぶ,とうと。ぶ",
+      "meaning": "높을 존"
+    },
+    {
+      "num": 885,
+      "grade": 6,
+      "gradeNum": 50,
+      "char": "就",
+      "onyomi": "シュウ,ジュ",
+      "kunyomi": "つ。く,つ。ける",
+      "meaning": "나아갈 취"
+    },
+    {
+      "num": 886,
+      "grade": 6,
+      "gradeNum": 51,
+      "char": "尺",
+      "onyomi": "シャク",
+      "kunyomi": "",
+      "meaning": "자 척"
+    },
+    {
+      "num": 887,
+      "grade": 6,
+      "gradeNum": 52,
+      "char": "届",
+      "onyomi": "カイ",
+      "kunyomi": "とど。く,とど。ける",
+      "meaning": "이를 계"
+    },
+    {
+      "num": 888,
+      "grade": 6,
+      "gradeNum": 53,
+      "char": "展",
+      "onyomi": "テン",
+      "kunyomi": "",
+      "meaning": "펼 전"
+    },
+    {
+      "num": 889,
+      "grade": 6,
+      "gradeNum": 54,
+      "char": "層",
+      "onyomi": "ソウ",
+      "kunyomi": "",
+      "meaning": "층 층"
+    },
+    {
+      "num": 890,
+      "grade": 6,
+      "gradeNum": 55,
+      "char": "己",
+      "onyomi": "コ,キ",
+      "kunyomi": "おのれ",
+      "meaning": "몸 기"
+    },
+    {
+      "num": 891,
+      "grade": 6,
+      "gradeNum": 56,
+      "char": "巻",
+      "onyomi": "カン,ケン",
+      "kunyomi": "ま。く,まき",
+      "meaning": "책 권"
+    },
+    {
+      "num": 892,
+      "grade": 6,
+      "gradeNum": 57,
+      "char": "幕",
+      "onyomi": "マク,バク",
+      "kunyomi": "",
+      "meaning": "장막 막"
+    },
+    {
+      "num": 893,
+      "grade": 6,
+      "gradeNum": 58,
+      "char": "干",
+      "onyomi": "カン",
+      "kunyomi": "ひ。る,ほ。す",
+      "meaning": "방패 간"
+    },
+    {
+      "num": 894,
+      "grade": 6,
+      "gradeNum": 59,
+      "char": "幼",
+      "onyomi": "ヨウ",
+      "kunyomi": "おさな。い",
+      "meaning": "어릴 유"
+    },
+    {
+      "num": 895,
+      "grade": 6,
+      "gradeNum": 60,
+      "char": "庁",
+      "onyomi": "チョウ",
+      "kunyomi": "",
+      "meaning": "관청 청"
+    },
+    {
+      "num": 896,
+      "grade": 6,
+      "gradeNum": 61,
+      "char": "座",
+      "onyomi": "ザ",
+      "kunyomi": "すわ。る",
+      "meaning": "자리 좌"
+    },
+    {
+      "num": 897,
+      "grade": 6,
+      "gradeNum": 62,
+      "char": "延",
+      "onyomi": "エン",
+      "kunyomi": "の。びる,の。ばす,の。べる",
+      "meaning": "늘일 연"
+    },
+    {
+      "num": 898,
+      "grade": 6,
+      "gradeNum": 63,
+      "char": "律",
+      "onyomi": "リツ,リチ",
+      "kunyomi": "",
+      "meaning": "법칙 률"
+    },
+    {
+      "num": 899,
+      "grade": 6,
+      "gradeNum": 64,
+      "char": "従",
+      "onyomi": "ジュウ,ショウ,ジュ",
+      "kunyomi": "したが。う,したが。える",
+      "meaning": "좇을 종"
+    },
+    {
+      "num": 900,
+      "grade": 6,
+      "gradeNum": 65,
+      "char": "忘",
+      "onyomi": "ボウ",
+      "kunyomi": "わす。れる",
+      "meaning": "잊을 망"
+    },
+    {
+      "num": 901,
+      "grade": 6,
+      "gradeNum": 66,
+      "char": "忠",
+      "onyomi": "チュウ",
+      "kunyomi": "",
+      "meaning": "충성 충"
+    },
+    {
+      "num": 902,
+      "grade": 6,
+      "gradeNum": 67,
+      "char": "恩",
+      "onyomi": "オン",
+      "kunyomi": "",
+      "meaning": "은혜 은"
+    },
+    {
+      "num": 903,
+      "grade": 6,
+      "gradeNum": 68,
+      "char": "憲",
+      "onyomi": "ケン",
+      "kunyomi": "",
+      "meaning": "법 헌"
+    },
+    {
+      "num": 904,
+      "grade": 6,
+      "gradeNum": 69,
+      "char": "我",
+      "onyomi": "ガ",
+      "kunyomi": "われ,わ",
+      "meaning": "나 아"
+    },
+    {
+      "num": 905,
+      "grade": 6,
+      "gradeNum": 70,
+      "char": "批",
+      "onyomi": "ヒ",
+      "kunyomi": "",
+      "meaning": "비평할 비"
+    },
+    {
+      "num": 906,
+      "grade": 6,
+      "gradeNum": 71,
+      "char": "承",
+      "onyomi": "ショウ",
+      "kunyomi": "うけたまわ。る",
+      "meaning": "이을 승"
+    },
+    {
+      "num": 907,
+      "grade": 6,
+      "gradeNum": 72,
+      "char": "担",
+      "onyomi": "タン",
+      "kunyomi": "かつ。ぐ,にな。う",
+      "meaning": "멜 담"
+    },
+    {
+      "num": 908,
+      "grade": 6,
+      "gradeNum": 73,
+      "char": "拝",
+      "onyomi": "ハイ",
+      "kunyomi": "おが。む",
+      "meaning": "절 배"
+    },
+    {
+      "num": 909,
+      "grade": 6,
+      "gradeNum": 74,
+      "char": "拡",
+      "onyomi": "カク",
+      "kunyomi": "",
+      "meaning": "넓힐 확"
+    },
+    {
+      "num": 910,
+      "grade": 6,
+      "gradeNum": 75,
+      "char": "捨",
+      "onyomi": "シャ",
+      "kunyomi": "す。てる",
+      "meaning": "버릴 사"
+    },
+    {
+      "num": 911,
+      "grade": 6,
+      "gradeNum": 76,
+      "char": "探",
+      "onyomi": "タン",
+      "kunyomi": "さぐ。る,さが。す",
+      "meaning": "찾을 탐"
+    },
+    {
+      "num": 912,
+      "grade": 6,
+      "gradeNum": 77,
+      "char": "推",
+      "onyomi": "スイ",
+      "kunyomi": "お。す",
+      "meaning": "밀 추"
+    },
+    {
+      "num": 913,
+      "grade": 6,
+      "gradeNum": 78,
+      "char": "揮",
+      "onyomi": "キ",
+      "kunyomi": "",
+      "meaning": "휘두를 휘"
+    },
+    {
+      "num": 914,
+      "grade": 6,
+      "gradeNum": 79,
+      "char": "操",
+      "onyomi": "ソウ",
+      "kunyomi": "あやつ。る,みさお",
+      "meaning": "잡을 조"
+    },
+    {
+      "num": 915,
+      "grade": 6,
+      "gradeNum": 80,
+      "char": "敬",
+      "onyomi": "ケイ",
+      "kunyomi": "うやま。う",
+      "meaning": "공경 경"
+    },
+    {
+      "num": 916,
+      "grade": 6,
+      "gradeNum": 81,
+      "char": "敵",
+      "onyomi": "テキ",
+      "kunyomi": "かたき",
+      "meaning": "대적할 적"
+    },
+    {
+      "num": 917,
+      "grade": 6,
+      "gradeNum": 82,
+      "char": "映",
+      "onyomi": "エイ",
+      "kunyomi": "うつ。る,うつ。す,は。える",
+      "meaning": "비칠 영"
+    },
+    {
+      "num": 918,
+      "grade": 6,
+      "gradeNum": 83,
+      "char": "晩",
+      "onyomi": "バン",
+      "kunyomi": "",
+      "meaning": "늦을 만"
+    },
+    {
+      "num": 919,
+      "grade": 6,
+      "gradeNum": 84,
+      "char": "暖",
+      "onyomi": "ダン",
+      "kunyomi": "あたた。か,あたた。かい,あたた。まる,あたた。める",
+      "meaning": "따뜻할 난"
+    },
+    {
+      "num": 920,
+      "grade": 6,
+      "gradeNum": 85,
+      "char": "暮",
+      "onyomi": "ボ",
+      "kunyomi": "く。れる,く。らす",
+      "meaning": "저물 모"
+    },
+    {
+      "num": 921,
+      "grade": 6,
+      "gradeNum": 86,
+      "char": "朗",
+      "onyomi": "ロウ",
+      "kunyomi": "ほが。らか",
+      "meaning": "밝을 랑"
+    },
+    {
+      "num": 922,
+      "grade": 6,
+      "gradeNum": 87,
+      "char": "机",
+      "onyomi": "キ",
+      "kunyomi": "つくえ",
+      "meaning": "책상 궤"
+    },
+    {
+      "num": 923,
+      "grade": 6,
+      "gradeNum": 88,
+      "char": "枚",
+      "onyomi": "マイ",
+      "kunyomi": "",
+      "meaning": "낱 매"
+    },
+    {
+      "num": 924,
+      "grade": 6,
+      "gradeNum": 89,
+      "char": "染",
+      "onyomi": "セン",
+      "kunyomi": "そ。める,そ。まる,し。みる,し。み",
+      "meaning": "물들 염"
+    },
+    {
+      "num": 925,
+      "grade": 6,
+      "gradeNum": 90,
+      "char": "株",
+      "onyomi": "",
+      "kunyomi": "かぶ",
+      "meaning": "그루 주"
+    },
+    {
+      "num": 926,
+      "grade": 6,
+      "gradeNum": 91,
+      "char": "棒",
+      "onyomi": "ボウ",
+      "kunyomi": "",
+      "meaning": "몽둥이 봉"
+    },
+    {
+      "num": 927,
+      "grade": 6,
+      "gradeNum": 92,
+      "char": "模",
+      "onyomi": "モ,ボ",
+      "kunyomi": "",
+      "meaning": "본뜰 모"
+    },
+    {
+      "num": 928,
+      "grade": 6,
+      "gradeNum": 93,
+      "char": "権",
+      "onyomi": "ケン,ゴン",
+      "kunyomi": "",
+      "meaning": "권세 권"
+    },
+    {
+      "num": 929,
+      "grade": 6,
+      "gradeNum": 94,
+      "char": "樹",
+      "onyomi": "ジュ",
+      "kunyomi": "き",
+      "meaning": "나무 수"
+    },
+    {
+      "num": 930,
+      "grade": 6,
+      "gradeNum": 95,
+      "char": "欲",
+      "onyomi": "ヨク",
+      "kunyomi": "ほ。しい",
+      "meaning": "하고자할 욕"
+    },
+    {
+      "num": 931,
+      "grade": 6,
+      "gradeNum": 96,
+      "char": "段",
+      "onyomi": "ダン",
+      "kunyomi": "",
+      "meaning": "층계 단"
+    },
+    {
+      "num": 932,
+      "grade": 6,
+      "gradeNum": 97,
+      "char": "沿",
+      "onyomi": "エン",
+      "kunyomi": "そ。う",
+      "meaning": "물따라갈 연"
+    },
+    {
+      "num": 933,
+      "grade": 6,
+      "gradeNum": 98,
+      "char": "泉",
+      "onyomi": "セン",
+      "kunyomi": "いずみ",
+      "meaning": "샘 천"
+    },
+    {
+      "num": 934,
+      "grade": 6,
+      "gradeNum": 99,
+      "char": "洗",
+      "onyomi": "セン",
+      "kunyomi": "あら。う",
+      "meaning": "씻을 세"
+    },
+    {
+      "num": 935,
+      "grade": 6,
+      "gradeNum": 100,
+      "char": "派",
+      "onyomi": "ハ",
+      "kunyomi": "",
+      "meaning": "갈래 파"
+    },
+    {
+      "num": 936,
+      "grade": 6,
+      "gradeNum": 101,
+      "char": "済",
+      "onyomi": "サイ",
+      "kunyomi": "す。む,す。ます",
+      "meaning": "건널 제"
+    },
+    {
+      "num": 937,
+      "grade": 6,
+      "gradeNum": 102,
+      "char": "源",
+      "onyomi": "ゲン",
+      "kunyomi": "みなもと",
+      "meaning": "근원 원"
+    },
+    {
+      "num": 938,
+      "grade": 6,
+      "gradeNum": 103,
+      "char": "潮",
+      "onyomi": "チョウ",
+      "kunyomi": "しお,うしお",
+      "meaning": "밀물 조"
+    },
+    {
+      "num": 939,
+      "grade": 6,
+      "gradeNum": 104,
+      "char": "激",
+      "onyomi": "ゲキ",
+      "kunyomi": "はげ。しい",
+      "meaning": "격할 격"
+    },
+    {
+      "num": 940,
+      "grade": 6,
+      "gradeNum": 105,
+      "char": "灰",
+      "onyomi": "カイ",
+      "kunyomi": "はい",
+      "meaning": "재 회"
+    },
+    {
+      "num": 941,
+      "grade": 6,
+      "gradeNum": 106,
+      "char": "熟",
+      "onyomi": "ジュク",
+      "kunyomi": "う。れる",
+      "meaning": "익을 숙"
+    },
+    {
+      "num": 942,
+      "grade": 6,
+      "gradeNum": 107,
+      "char": "片",
+      "onyomi": "ヘン",
+      "kunyomi": "かた",
+      "meaning": "조각 편"
+    },
+    {
+      "num": 943,
+      "grade": 6,
+      "gradeNum": 108,
+      "char": "班",
+      "onyomi": "ハン",
+      "kunyomi": "",
+      "meaning": "나눌 반"
+    },
+    {
+      "num": 944,
+      "grade": 6,
+      "gradeNum": 109,
+      "char": "異",
+      "onyomi": "イ",
+      "kunyomi": "こと。なる",
+      "meaning": "다를 이"
+    },
+    {
+      "num": 945,
+      "grade": 6,
+      "gradeNum": 110,
+      "char": "疑",
+      "onyomi": "ギ",
+      "kunyomi": "うたが。う",
+      "meaning": "의심할 의"
+    },
+    {
+      "num": 946,
+      "grade": 6,
+      "gradeNum": 111,
+      "char": "痛",
+      "onyomi": "ツウ",
+      "kunyomi": "いた。い,いた。む,いた。める",
+      "meaning": "아플 통"
+    },
+    {
+      "num": 947,
+      "grade": 6,
+      "gradeNum": 112,
+      "char": "皇",
+      "onyomi": "コウ,オウ",
+      "kunyomi": "",
+      "meaning": "임금 황"
+    },
+    {
+      "num": 948,
+      "grade": 6,
+      "gradeNum": 113,
+      "char": "盛",
+      "onyomi": "セイ,ジョウ",
+      "kunyomi": "も。る,さか。ん,さか。る",
+      "meaning": "성할 성"
+    },
+    {
+      "num": 949,
+      "grade": 6,
+      "gradeNum": 114,
+      "char": "盟",
+      "onyomi": "メイ",
+      "kunyomi": "",
+      "meaning": "맹세 맹"
+    },
+    {
+      "num": 950,
+      "grade": 6,
+      "gradeNum": 115,
+      "char": "看",
+      "onyomi": "カン",
+      "kunyomi": "み。る",
+      "meaning": "볼 간"
+    },
+    {
+      "num": 951,
+      "grade": 6,
+      "gradeNum": 116,
+      "char": "砂",
+      "onyomi": "サ,シャ",
+      "kunyomi": "すな",
+      "meaning": "모래 사"
+    },
+    {
+      "num": 952,
+      "grade": 6,
+      "gradeNum": 117,
+      "char": "磁",
+      "onyomi": "ジ",
+      "kunyomi": "",
+      "meaning": "자석 자"
+    },
+    {
+      "num": 953,
+      "grade": 6,
+      "gradeNum": 118,
+      "char": "私",
+      "onyomi": "シ",
+      "kunyomi": "わたくし,わたし",
+      "meaning": "사사 사"
+    },
+    {
+      "num": 954,
+      "grade": 6,
+      "gradeNum": 119,
+      "char": "秘",
+      "onyomi": "ヒ",
+      "kunyomi": "ひ。める",
+      "meaning": "숨길 비"
+    },
+    {
+      "num": 955,
+      "grade": 6,
+      "gradeNum": 120,
+      "char": "穀",
+      "onyomi": "コク",
+      "kunyomi": "",
+      "meaning": "곡식 곡"
+    },
+    {
+      "num": 956,
+      "grade": 6,
+      "gradeNum": 121,
+      "char": "穴",
+      "onyomi": "ケツ",
+      "kunyomi": "あな",
+      "meaning": "구멍 혈"
+    },
+    {
+      "num": 957,
+      "grade": 6,
+      "gradeNum": 122,
+      "char": "窓",
+      "onyomi": "ソウ",
+      "kunyomi": "まど",
+      "meaning": "창 창"
+    },
+    {
+      "num": 958,
+      "grade": 6,
+      "gradeNum": 123,
+      "char": "筋",
+      "onyomi": "キン",
+      "kunyomi": "すじ",
+      "meaning": "힘줄 근"
+    },
+    {
+      "num": 959,
+      "grade": 6,
+      "gradeNum": 124,
+      "char": "策",
+      "onyomi": "サク",
+      "kunyomi": "",
+      "meaning": "꾀 책"
+    },
+    {
+      "num": 960,
+      "grade": 6,
+      "gradeNum": 125,
+      "char": "簡",
+      "onyomi": "カン",
+      "kunyomi": "",
+      "meaning": "대쪽 간"
+    },
+    {
+      "num": 961,
+      "grade": 6,
+      "gradeNum": 126,
+      "char": "糖",
+      "onyomi": "トウ",
+      "kunyomi": "",
+      "meaning": "엿 당"
+    },
+    {
+      "num": 962,
+      "grade": 6,
+      "gradeNum": 127,
+      "char": "系",
+      "onyomi": "ケイ",
+      "kunyomi": "",
+      "meaning": "이어맬 계"
+    },
+    {
+      "num": 963,
+      "grade": 6,
+      "gradeNum": 128,
+      "char": "紅",
+      "onyomi": "コウ,ク",
+      "kunyomi": "べに,くれない",
+      "meaning": "붉을 홍"
+    },
+    {
+      "num": 964,
+      "grade": 6,
+      "gradeNum": 129,
+      "char": "納",
+      "onyomi": "ノウ,ナッ,ナ,ナン,トウ",
+      "kunyomi": "おさ。める,おさ。まる",
+      "meaning": "들일 납"
+    },
+    {
+      "num": 965,
+      "grade": 6,
+      "gradeNum": 130,
+      "char": "純",
+      "onyomi": "ジュン",
+      "kunyomi": "",
+      "meaning": "순수할 순"
+    },
+    {
+      "num": 966,
+      "grade": 6,
+      "gradeNum": 131,
+      "char": "絹",
+      "onyomi": "ケン",
+      "kunyomi": "きぬ",
+      "meaning": "비단 견"
+    },
+    {
+      "num": 967,
+      "grade": 6,
+      "gradeNum": 132,
+      "char": "縦",
+      "onyomi": "ジュウ",
+      "kunyomi": "たて",
+      "meaning": "세로 종"
+    },
+    {
+      "num": 968,
+      "grade": 6,
+      "gradeNum": 133,
+      "char": "縮",
+      "onyomi": "シュク",
+      "kunyomi": "ちぢ。む,ちぢ。まる,ちぢ。める,ちぢ。れる,ちぢ。らす",
+      "meaning": "줄일 축"
+    },
+    {
+      "num": 969,
+      "grade": 6,
+      "gradeNum": 134,
+      "char": "署",
+      "onyomi": "ショ",
+      "kunyomi": "",
+      "meaning": "관청 서"
+    },
+    {
+      "num": 970,
+      "grade": 6,
+      "gradeNum": 135,
+      "char": "翌",
+      "onyomi": "ヨク",
+      "kunyomi": "",
+      "meaning": "다음날 익"
+    },
+    {
+      "num": 971,
+      "grade": 6,
+      "gradeNum": 136,
+      "char": "聖",
+      "onyomi": "セイ",
+      "kunyomi": "ひじり",
+      "meaning": "성인 성"
+    },
+    {
+      "num": 972,
+      "grade": 6,
+      "gradeNum": 137,
+      "char": "肺",
+      "onyomi": "ハイ",
+      "kunyomi": "",
+      "meaning": "허파 폐"
+    },
+    {
+      "num": 973,
+      "grade": 6,
+      "gradeNum": 138,
+      "char": "胃",
+      "onyomi": "イ",
+      "kunyomi": "",
+      "meaning": "밥통 위"
+    },
+    {
+      "num": 974,
+      "grade": 6,
+      "gradeNum": 139,
+      "char": "背",
+      "onyomi": "ハイ",
+      "kunyomi": "せ,せい,そむ。く",
+      "meaning": "등 배"
+    },
+    {
+      "num": 975,
+      "grade": 6,
+      "gradeNum": 140,
+      "char": "胸",
+      "onyomi": "キョウ",
+      "kunyomi": "むね,むな",
+      "meaning": "가슴 흉"
+    },
+    {
+      "num": 976,
+      "grade": 6,
+      "gradeNum": 141,
+      "char": "脳",
+      "onyomi": "ノウ",
+      "kunyomi": "",
+      "meaning": "뇌 뇌"
+    },
+    {
+      "num": 977,
+      "grade": 6,
+      "gradeNum": 142,
+      "char": "腸",
+      "onyomi": "チョウ",
+      "kunyomi": "",
+      "meaning": "창자 장"
+    },
+    {
+      "num": 978,
+      "grade": 6,
+      "gradeNum": 143,
+      "char": "腹",
+      "onyomi": "フク",
+      "kunyomi": "はら",
+      "meaning": "배 복"
+    },
+    {
+      "num": 979,
+      "grade": 6,
+      "gradeNum": 144,
+      "char": "臓",
+      "onyomi": "ゾウ",
+      "kunyomi": "",
+      "meaning": "오장 장"
+    },
+    {
+      "num": 980,
+      "grade": 6,
+      "gradeNum": 145,
+      "char": "臨",
+      "onyomi": "リン",
+      "kunyomi": "のぞ。む",
+      "meaning": "임할 림"
+    },
+    {
+      "num": 981,
+      "grade": 6,
+      "gradeNum": 146,
+      "char": "至",
+      "onyomi": "シ",
+      "kunyomi": "いた。る",
+      "meaning": "이를 지"
+    },
+    {
+      "num": 982,
+      "grade": 6,
+      "gradeNum": 147,
+      "char": "舌",
+      "onyomi": "ゼツ",
+      "kunyomi": "した",
+      "meaning": "혀 설"
+    },
+    {
+      "num": 983,
+      "grade": 6,
+      "gradeNum": 148,
+      "char": "若",
+      "onyomi": "ジャク,ニャク",
+      "kunyomi": "わか。い,も。しくは",
+      "meaning": "젊을 약"
+    },
+    {
+      "num": 984,
+      "grade": 6,
+      "gradeNum": 149,
+      "char": "著",
+      "onyomi": "チョ,チャク",
+      "kunyomi": "あらわ。す,いちじる。しい",
+      "meaning": "나타날 저"
+    },
+    {
+      "num": 985,
+      "grade": 6,
+      "gradeNum": 150,
+      "char": "蒸",
+      "onyomi": "ジョウ",
+      "kunyomi": "む。す,む。れる,む。らす",
+      "meaning": "찔 증"
+    },
+    {
+      "num": 986,
+      "grade": 6,
+      "gradeNum": 151,
+      "char": "蔵",
+      "onyomi": "ゾウ",
+      "kunyomi": "くら",
+      "meaning": "감출 장"
+    },
+    {
+      "num": 987,
+      "grade": 6,
+      "gradeNum": 152,
+      "char": "蚕",
+      "onyomi": "サン",
+      "kunyomi": "かいこ",
+      "meaning": "누에 잠"
+    },
+    {
+      "num": 988,
+      "grade": 6,
+      "gradeNum": 153,
+      "char": "衆",
+      "onyomi": "シュウ,シュ",
+      "kunyomi": "",
+      "meaning": "무리 중"
+    },
+    {
+      "num": 989,
+      "grade": 6,
+      "gradeNum": 154,
+      "char": "裁",
+      "onyomi": "サイ",
+      "kunyomi": "さば。く,た。つ",
+      "meaning": "옷마를 재"
+    },
+    {
+      "num": 990,
+      "grade": 6,
+      "gradeNum": 155,
+      "char": "装",
+      "onyomi": "ソウ,ショウ",
+      "kunyomi": "よそお。う",
+      "meaning": "꾸밀 장"
+    },
+    {
+      "num": 991,
+      "grade": 6,
+      "gradeNum": 156,
+      "char": "裏",
+      "onyomi": "リ",
+      "kunyomi": "うら",
+      "meaning": "속 리"
+    },
+    {
+      "num": 992,
+      "grade": 6,
+      "gradeNum": 157,
+      "char": "補",
+      "onyomi": "ホ",
+      "kunyomi": "おぎな。う",
+      "meaning": "기울 보"
+    },
+    {
+      "num": 993,
+      "grade": 6,
+      "gradeNum": 158,
+      "char": "視",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "볼 시"
+    },
+    {
+      "num": 994,
+      "grade": 6,
+      "gradeNum": 159,
+      "char": "覧",
+      "onyomi": "ラン",
+      "kunyomi": "",
+      "meaning": "볼 람"
+    },
+    {
+      "num": 995,
+      "grade": 6,
+      "gradeNum": 160,
+      "char": "討",
+      "onyomi": "トウ",
+      "kunyomi": "う。つ",
+      "meaning": "칠 토"
+    },
+    {
+      "num": 996,
+      "grade": 6,
+      "gradeNum": 161,
+      "char": "訪",
+      "onyomi": "ホウ",
+      "kunyomi": "おとず。れる,たず。ねる",
+      "meaning": "찾을 방"
+    },
+    {
+      "num": 997,
+      "grade": 6,
+      "gradeNum": 162,
+      "char": "訳",
+      "onyomi": "ヤク",
+      "kunyomi": "わけ",
+      "meaning": "번역할 역"
+    },
+    {
+      "num": 998,
+      "grade": 6,
+      "gradeNum": 163,
+      "char": "詞",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "말씀 사"
+    },
+    {
+      "num": 999,
+      "grade": 6,
+      "gradeNum": 164,
+      "char": "誌",
+      "onyomi": "シ",
+      "kunyomi": "",
+      "meaning": "기록할 지"
+    },
+    {
+      "num": 1000,
+      "grade": 6,
+      "gradeNum": 165,
+      "char": "認",
+      "onyomi": "ニン",
+      "kunyomi": "みと。める",
+      "meaning": "알 인"
+    },
+    {
+      "num": 1001,
+      "grade": 6,
+      "gradeNum": 166,
+      "char": "誕",
+      "onyomi": "タン",
+      "kunyomi": "",
+      "meaning": "낳을 탄"
+    },
+    {
+      "num": 1002,
+      "grade": 6,
+      "gradeNum": 167,
+      "char": "誠",
+      "onyomi": "セイ",
+      "kunyomi": "まこと",
+      "meaning": "정성 성"
+    },
+    {
+      "num": 1003,
+      "grade": 6,
+      "gradeNum": 168,
+      "char": "誤",
+      "onyomi": "ゴ",
+      "kunyomi": "あやま。る",
+      "meaning": "그르칠 오"
+    },
+    {
+      "num": 1004,
+      "grade": 6,
+      "gradeNum": 169,
+      "char": "論",
+      "onyomi": "ロン",
+      "kunyomi": "",
+      "meaning": "논할 론"
+    },
+    {
+      "num": 1005,
+      "grade": 6,
+      "gradeNum": 170,
+      "char": "諸",
+      "onyomi": "ショ",
+      "kunyomi": "もろ",
+      "meaning": "모두 제"
+    },
+    {
+      "num": 1006,
+      "grade": 6,
+      "gradeNum": 171,
+      "char": "警",
+      "onyomi": "ケイ",
+      "kunyomi": "",
+      "meaning": "경계할 경"
+    },
+    {
+      "num": 1007,
+      "grade": 6,
+      "gradeNum": 172,
+      "char": "貴",
+      "onyomi": "キ",
+      "kunyomi": "たっと。い,とうと。い,たっと。ぶ,とうと。ぶ",
+      "meaning": "귀할 귀"
+    },
+    {
+      "num": 1008,
+      "grade": 6,
+      "gradeNum": 173,
+      "char": "賃",
+      "onyomi": "チン",
+      "kunyomi": "",
+      "meaning": "품삯 임"
+    },
+    {
+      "num": 1009,
+      "grade": 6,
+      "gradeNum": 174,
+      "char": "退",
+      "onyomi": "タイ",
+      "kunyomi": "しりぞ。く,しりぞ。ける",
+      "meaning": "물러날 퇴"
+    },
+    {
+      "num": 1010,
+      "grade": 6,
+      "gradeNum": 175,
+      "char": "遺",
+      "onyomi": "イ,ユイ",
+      "kunyomi": "",
+      "meaning": "남길 유"
+    },
+    {
+      "num": 1011,
+      "grade": 6,
+      "gradeNum": 176,
+      "char": "郵",
+      "onyomi": "ユウ",
+      "kunyomi": "",
+      "meaning": "우편 우"
+    },
+    {
+      "num": 1012,
+      "grade": 6,
+      "gradeNum": 177,
+      "char": "郷",
+      "onyomi": "キョウ,ゴウ",
+      "kunyomi": "",
+      "meaning": "시골 향"
+    },
+    {
+      "num": 1013,
+      "grade": 6,
+      "gradeNum": 178,
+      "char": "針",
+      "onyomi": "シン",
+      "kunyomi": "はり",
+      "meaning": "바늘 침"
+    },
+    {
+      "num": 1014,
+      "grade": 6,
+      "gradeNum": 179,
+      "char": "銭",
+      "onyomi": "セン",
+      "kunyomi": "ぜに",
+      "meaning": "돈 전"
+    },
+    {
+      "num": 1015,
+      "grade": 6,
+      "gradeNum": 180,
+      "char": "鋼",
+      "onyomi": "コウ",
+      "kunyomi": "はがね",
+      "meaning": "강철 강"
+    },
+    {
+      "num": 1016,
+      "grade": 6,
+      "gradeNum": 181,
+      "char": "閉",
+      "onyomi": "ヘイ",
+      "kunyomi": "と。じる,と。ざす,し。める,し。まる",
+      "meaning": "닫을 폐"
+    },
+    {
+      "num": 1017,
+      "grade": 6,
+      "gradeNum": 182,
+      "char": "閣",
+      "onyomi": "カク",
+      "kunyomi": "",
+      "meaning": "집 각"
+    },
+    {
+      "num": 1018,
+      "grade": 6,
+      "gradeNum": 183,
+      "char": "降",
+      "onyomi": "コウ",
+      "kunyomi": "お。りる,お。ろす,ふ。る",
+      "meaning": "내릴 강"
+    },
+    {
+      "num": 1019,
+      "grade": 6,
+      "gradeNum": 184,
+      "char": "陛",
+      "onyomi": "ヘイ",
+      "kunyomi": "",
+      "meaning": "대궐섬돌 폐"
+    },
+    {
+      "num": 1020,
+      "grade": 6,
+      "gradeNum": 185,
+      "char": "除",
+      "onyomi": "ジョ,ジ",
+      "kunyomi": "のぞ。く",
+      "meaning": "덜 제"
+    },
+    {
+      "num": 1021,
+      "grade": 6,
+      "gradeNum": 186,
+      "char": "障",
+      "onyomi": "ショウ",
+      "kunyomi": "さわ。る",
+      "meaning": "막을 장"
+    },
+    {
+      "num": 1022,
+      "grade": 6,
+      "gradeNum": 187,
+      "char": "難",
+      "onyomi": "ナン",
+      "kunyomi": "むずか。しい,かた。い",
+      "meaning": "어려울 난"
+    },
+    {
+      "num": 1023,
+      "grade": 6,
+      "gradeNum": 188,
+      "char": "革",
+      "onyomi": "カク",
+      "kunyomi": "かわ",
+      "meaning": "가죽 혁"
+    },
+    {
+      "num": 1024,
+      "grade": 6,
+      "gradeNum": 189,
+      "char": "頂",
+      "onyomi": "チョウ",
+      "kunyomi": "いただ。く,いただき",
+      "meaning": "정수리 정"
+    },
+    {
+      "num": 1025,
+      "grade": 6,
+      "gradeNum": 190,
+      "char": "預",
+      "onyomi": "ヨ",
+      "kunyomi": "あず。ける,あず。かる",
+      "meaning": "맡길 예"
+    },
+    {
+      "num": 1026,
+      "grade": 6,
+      "gradeNum": 191,
+      "char": "骨",
+      "onyomi": "コツ",
+      "kunyomi": "ほね",
+      "meaning": "뼈 골"
+    }
+  ]
+}

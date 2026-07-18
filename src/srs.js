@@ -1,12 +1,11 @@
 // Simplified SM-2 spaced repetition engine + localStorage persistence
-const STORAGE_KEY = 'radical-srs-v2'
 const DAY_MS = 24 * 60 * 60 * 1000
 const NEW_PER_SESSION = 15
 const MAX_INTERVAL = 365
 
-export function loadState() {
+export function loadState(storageKey) {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const raw = localStorage.getItem(storageKey)
     if (raw) {
       const s = JSON.parse(raw)
       return { cards: s.cards || {}, log: s.log || {} }
@@ -17,8 +16,8 @@ export function loadState() {
   return { cards: {}, log: {} }
 }
 
-export function saveState(state) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
+export function saveState(storageKey, state) {
+  localStorage.setItem(storageKey, JSON.stringify(state))
 }
 
 export function todayKey(d = new Date()) {
@@ -59,6 +58,20 @@ export function cardStage(card) {
 
 export function isUnknown(card) {
   return !!card && card.lapses > 0 && card.reps === 0
+}
+
+function shuffle(arr) {
+  const a = [...arr]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+// 전체 테스트: SRS 기한과 무관하게 대상 부수 전체를 무작위 순서로 훑는다
+export function buildFullTest(radicals) {
+  return shuffle(radicals)
 }
 
 // 세션 구성: 기한 지난 복습 카드(오래된 순) + 새 카드 최대 15장
