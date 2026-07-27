@@ -314,6 +314,52 @@ html, body {
   font-size: 56px;
   line-height: 1.2;
 }
+.card-glyph-word {
+  font-family: var(--serif);
+  font-size: 56px;
+  line-height: 1.3;
+  color: var(--ink);
+  text-align: center;
+  word-break: keep-all;
+}
+.card-glyph-word-long { font-size: 34px; }
+.card-glyph-word-sm {
+  font-family: var(--serif);
+  font-size: 34px;
+  line-height: 1.3;
+  text-align: center;
+  word-break: keep-all;
+}
+.vocab-examples {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--line, #e2ddd3);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.vocab-example {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: center;
+}
+.vocab-example-jp {
+  font-family: var(--serif);
+  font-size: 16px;
+  color: var(--ink);
+}
+.vocab-example-reading {
+  font-family: var(--serif);
+  font-size: 12px;
+  color: var(--primary);
+}
+.vocab-example-kr {
+  font-size: 12px;
+  color: var(--muted, #8a8272);
+}
 .card-hint { display: flex; gap: 8px; }
 .card-tap { font-size: 12px; color: #a5aab5; margin-top: 8px; }
 
@@ -354,6 +400,12 @@ html, body {
 .ex-kanji {
   font-family: var(--serif);
   font-size: 26px;
+  min-width: 36px;
+  text-align: center;
+}
+.ex-word {
+  font-family: var(--serif);
+  font-size: 20px;
   min-width: 36px;
   text-align: center;
 }
