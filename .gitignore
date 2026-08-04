@@ -6,3 +6,8 @@ dev-dist
 .env*
 
 .claude/settings.local.json
+local_claude.ps1
+local_claude.bat
+
+# N3 작업용 배치 파일 (병합본 data-src/n3_all.tsv 만 추적)
+data-src/n3_b*.tsv
