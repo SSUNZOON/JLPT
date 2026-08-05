@@ -1,0 +1,262 @@
+import { useState, useRef, useEffect, useCallback, useMemo } from 'react'
+import { useParams, useSearchParams, useNavigate, Link } from 'react-router-dom'
+import { DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems } from '../decks.js'
+import {
+  buildSession, buildFullTest, buildFiltered, startedDecks,
+  cardStage, itemState, getCard, rateCard, stateMatches, STATE_LABELS
+} from '../srs.js'
+import { useStore } from '../store.jsx'
+import { FACES, MASTERED_ROW } from '../components/CardFaces.jsx'
+import SessionComplete from '../components/SessionComplete.jsx'
+
+const THRESHOLD = 80 // px 이상 밀면 채점
+
+/** 여러 덱의 항목을 {deckId, kind, item} 목록으로 편다. */
+async function entriesOf(decks) {
+  const loaded = await Promise.all(decks.map(async d => {
+    const items = await loadDeckItems(d.id)
+    return items.map(item => ({ deckId: d.id, kind: d.kind, item }))
+  }))
+  return loaded.flat()
+}
+
+/**
+ * 주소만 보고 학습 대상을 만든다. 새로고침해도 같은 세션이 다시 만들어지도록
+ * 목록에서 넘어온 조건도 상태가 아니라 쿼리에 담는다.
+ */
+async function resolveSession(scope, deckId, params, state) {
+  if (scope === 'today') {
+    const decks = startedDecks(state, SECTIONS.flatMap(s => s.decks).filter(d => !d.disabled))
+    const entries = await entriesOf(decks)
+    return { entries: buildSession(entries, state), title: '오늘 복습' }
+  }
+
+  if (scope === 'deck') {
+    const deck = DECKS_BY_ID[deckId]
+    if (!deck || deck.disabled) return { entries: [], title: '', missing: true }
+    const entries = await entriesOf([deck])
+    const all = params.get('mode') === 'all'
+    return {
+      entries: all ? buildFullTest(entries) : buildSession(entries, state),
+      title: `${KINDS[deck.kind].sublabel} · ${deck.title}`,
+      backTo: '/'
+    }
+  }
+
+  // 목록에서 넘어온 경우: kind + (선택) 덱 + 상태 필터
+  const kind = params.get('kind')
+  const only = params.get('deck')
+  const want = params.get('state')
+  const section = SECTIONS.find(s => s.kind === kind)
+  if (!section) return { entries: [], title: '', missing: true }
+
+  const decks = only ? section.decks.filter(d => d.id === only) : section.decks.filter(d => !d.disabled)
+  const entries = await entriesOf(decks)
+  const filtered = want
+    ? buildFiltered(entries, state, card => stateMatches(want, itemState(card)))
+    : buildFullTest(entries)
+
+  const stateName = want === 'know' ? '안다' : STATE_LABELS[want]
+  return {
+    entries: filtered,
+    title: `${KINDS[kind].sublabel}${want ? ` · ${stateName}` : ''}`,
+    backTo: `/list/${kind}`
+  }
+}
+
+export default function StudyPage({ scope }) {
+  const { deckId } = useParams()
+  const [params] = useSearchParams()
+  const navigate = useNavigate()
+  const { state, rate } = useStore()
+
+  const [session, setSession] = useState(null) // { entries, title, backTo }
+  const [queue, setQueue] = useState([])
+  const [log, setLog] = useState(null)
+  const [flipped, setFlipped] = useState(false)
+  const [dx, setDx] = useState(0)
+
+  const dragging = useRef(false)
+  const startX = useRef(0)
+  const cardRef = useRef(null)
+  // 세션은 진입 시점의 상태로 한 번만 만든다. 채점할 때마다 다시 만들면 큐가 흔들린다.
+  const stateRef = useRef(state)
+
+  useEffect(() => {
+    let alive = true
+    setSession(null)
+    resolveSession(scope, deckId, params, stateRef.current).then(s => {
+      if (!alive) return
+      setSession(s)
+      setQueue(s.entries)
+      setLog({ know: 0, dontKnow: 0, seen: new Set(), mastered: [] })
+    })
+    return () => { alive = false }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scope, deckId, params.toString()])
+
+  const current = queue[0]
+
+  useEffect(() => {
+    setFlipped(false)
+    setDx(0)
+  }, [current?.deckId, current?.item?.num])
+
+  const handleRate = useCallback(grade => {
+    const entry = queue[0]
+    if (!entry) return
+    const prev = getCard(stateRef.current, entry.deckId, entry.item.num)
+    const prevStage = cardStage(prev)
+    const nextCard = rateCard(prev, grade)
+
+    rate(entry.deckId, entry.item.num, grade)
+    // 같은 세션에서 이 카드를 다시 만날 수 있으므로 로컬 사본도 함께 진행시킨다
+    stateRef.current = {
+      ...stateRef.current,
+      decks: {
+        ...stateRef.current.decks,
+        [entry.deckId]: { ...(stateRef.current.decks[entry.deckId] || {}), [entry.item.num]: nextCard }
+      }
+    }
+
+    setLog(l => {
+      const seen = new Set(l.seen).add(`${entry.deckId}:${entry.item.num}`)
+      const becameMastered =
+        grade && prevStage !== 'mastered' && cardStage(nextCard) === 'mastered'
+      return {
+        know: l.know + (grade ? 1 : 0),
+        dontKnow: l.dontKnow + (grade ? 0 : 1),
+        seen,
+        mastered: becameMastered ? [...l.mastered, entry] : l.mastered
+      }
+    })
+
+    setDx(0)
+    setQueue(q => {
+      const rest = q.slice(1)
+      // "모른다"는 세션 맨 뒤에 다시 배치
+      return grade ? rest : [...rest, entry]
+    })
+  }, [queue, rate])
+
+  useEffect(() => {
+    const onKey = e => {
+      if (e.code === 'Space') {
+        e.preventDefault()
+        setFlipped(f => !f)
+      } else if (flipped && e.code === 'ArrowRight') {
+        handleRate(true)
+      } else if (flipped && e.code === 'ArrowLeft') {
+        handleRate(false)
+      } else if (e.code === 'Escape') {
+        navigate(session?.backTo || '/')
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [flipped, handleRate, navigate, session])
+
+  const onPointerDown = e => {
+    if (!flipped) return
+    dragging.current = true
+    startX.current = e.clientX
+    cardRef.current?.setPointerCapture?.(e.pointerId)
+  }
+  const onPointerMove = e => {
+    if (!dragging.current) return
+    setDx(e.clientX - startX.current)
+  }
+  const onPointerUp = () => {
+    if (!dragging.current) return
+    dragging.current = false
+    if (dx > THRESHOLD) handleRate(true)
+    else if (dx < -THRESHOLD) handleRate(false)
+    else setDx(0)
+  }
+
+  const total = useMemo(
+    () => (log ? log.seen.size + queue.length : queue.length),
+    [log, queue.length]
+  )
+
+  if (!session) {
+    return (
+      <div className="screen center-screen">
+        <p className="muted-note">불러오는 중…</p>
+      </div>
+    )
+  }
+
+  if (session.missing) {
+    return (
+      <div className="screen center-screen">
+        <p className="muted-note">없는 학습 대상입니다.</p>
+        <Link className="btn btn-primary" to="/">메인으로</Link>
+      </div>
+    )
+  }
+
+  if (session.entries.length === 0) {
+    return (
+      <div className="screen center-screen">
+        <p className="muted-note">지금 학습할 카드가 없습니다.</p>
+        <Link className="btn btn-primary" to={session.backTo || '/'}>돌아가기</Link>
+      </div>
+    )
+  }
+
+  if (queue.length === 0 && log) {
+    return (
+      <SessionComplete
+        log={log}
+        onHome={() => navigate(session.backTo || '/')}
+        renderMastered={entry => MASTERED_ROW[entry.kind](entry.item)}
+      />
+    )
+  }
+
+  const faces = FACES[current.kind]
+  const deck = DECKS_BY_ID[current.deckId]
+  const done = total - queue.length
+  const dragClass = dx > THRESHOLD ? 'drag-know' : dx < -THRESHOLD ? 'drag-dontknow' : ''
+
+  return (
+    <div className="screen study-screen">
+      <header className="study-header">
+        <button
+          className="btn-ghost"
+          onClick={() => navigate(session.backTo || '/')}
+          aria-label="세션 종료"
+        >✕</button>
+        <div className="study-progress">
+          <div className="study-progress-bar" style={{ width: `${(done / total) * 100}%` }} />
+        </div>
+        <span className="study-count">{queue.length}장 남음</span>
+      </header>
+
+      <div
+        ref={cardRef}
+        className={`card ${flipped ? 'flipped' : ''} ${dragClass}`}
+        style={{ transform: `translateX(${dx}px) rotate(${dx / 30}deg)` }}
+        onClick={() => { if (Math.abs(dx) < 5) setFlipped(f => !f) }}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerUp}
+      >
+        {flipped ? faces.back(current.item, deck) : faces.front(current.item, deck)}
+      </div>
+
+      <div className="rate-buttons">
+        {flipped ? (
+          <>
+            <button className="btn btn-dontknow" onClick={() => handleRate(false)}>모른다</button>
+            <button className="btn btn-know" onClick={() => handleRate(true)}>안다</button>
+          </>
+        ) : (
+          <button className="btn btn-flip" onClick={() => setFlipped(true)}>뒤집기</button>
+        )}
+      </div>
+    </div>
+  )
+}

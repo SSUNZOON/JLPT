@@ -27,52 +27,26 @@ html, body {
   min-height: 100dvh;
 }
 
-.root {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  min-height: 100dvh;
-}
-
-.mode-tabs {
-  display: flex;
-  padding-top: env(safe-area-inset-top);
-  background: var(--card);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-.mode-tab {
-  flex: 1;
-  font-family: var(--serif);
-  font-size: 16px;
-  font-weight: 700;
-  padding: 12px;
-  background: none;
-  border: none;
-  border-bottom: 3px solid transparent;
-  color: #77808f;
-  cursor: pointer;
-}
-.mode-tab.active {
-  color: var(--primary);
-  border-bottom-color: var(--primary);
-}
-
 .screen {
   padding: 16px;
+  padding-top: calc(16px + env(safe-area-inset-top));
   padding-bottom: calc(24px + env(safe-area-inset-bottom));
   padding-left: calc(16px + env(safe-area-inset-left));
   padding-right: calc(16px + env(safe-area-inset-right));
   display: flex;
   flex-direction: column;
   gap: 20px;
-  /* .root(100dvh) 안에서 탭 바를 뺀 나머지를 채운다.
-     여기서 다시 100dvh를 주면 탭 바 높이만큼 페이지가 스크롤된다. */
-  flex: 1;
-  min-height: 0;
+  /* box-sizing: border-box 이므로 패딩을 포함해 딱 한 화면이 된다.
+     학습 화면이 스크롤되지 않는 이유가 여기에 있다. */
+  min-height: 100vh;
+  min-height: 100dvh;
 }
+.center-screen {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.muted-note { color: #77808f; font-size: 15px; }
 
 /* ---------- 공통 ---------- */
 .btn {
@@ -142,22 +116,139 @@ html, body {
   -webkit-overflow-scrolling: touch;
 }
 
-/* ---------- 홈 ---------- */
-.home-header {
+/* ---------- 메인 ---------- */
+.main-screen { gap: 22px; }
+
+.main-bar {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
+  gap: 12px;
 }
-.app-title {
+.main-title {
   font-family: var(--serif);
-  font-size: 28px;
+  font-size: 26px;
+  font-weight: 700;
   color: var(--primary);
 }
+.main-bar-right { display: flex; align-items: center; gap: 10px; }
 .streak {
   font-weight: 700;
   color: var(--gold);
   font-size: 15px;
 }
+.btn-icon {
+  font-size: 18px;
+  line-height: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  text-decoration: none;
+}
+
+/* 오늘 복습 띠 — 섹션이 아니라 한 줄. 매일 여는 사람은 이것만 누른다 */
+.today-band {
+  font-family: var(--sans);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  background: var(--primary);
+  color: #FDFCF9;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.today-band b { font-size: 17px; }
+.today-band-empty {
+  background: var(--card);
+  color: #77808f;
+  border: 1px solid var(--border);
+  cursor: default;
+}
+.today-go {
+  font-size: 13px;
+  border: 1px solid rgba(253, 252, 249, 0.55);
+  border-radius: 999px;
+  padding: 3px 11px;
+  white-space: nowrap;
+}
+
+.main-section { display: flex; flex-direction: column; gap: 10px; }
+.main-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+}
+.main-section-title {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+}
+.main-section-title small {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: #77808f;
+  margin-left: 4px;
+}
+.main-section-count { font-size: 13px; color: #77808f; }
+
+.deck-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(74px, 1fr));
+  gap: 8px;
+}
+.deck-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.deck-chip:active { opacity: 0.85; }
+.deck-chip-name { font-size: 14px; font-weight: 700; }
+.deck-chip-count { font-size: 11px; color: #77808f; }
+.deck-chip-due { color: var(--accent); font-weight: 700; }
+.deck-chip-bar {
+  height: 4px;
+  background: var(--bg);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.deck-chip-bar i {
+  display: block;
+  height: 100%;
+  background: var(--green);
+  border-radius: 2px;
+}
+.deck-chip-off { opacity: 0.45; }
+
+.list-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  padding: 11px 13px;
+  font-size: 14px;
+  color: var(--primary);
+  text-decoration: none;
+}
+.list-link-count { font-size: 12px; color: #77808f; }
 
 .summary-cards {
   display: grid;
@@ -179,6 +270,144 @@ html, body {
 .summary-num.know { color: var(--green); }
 .summary-label { font-size: 12px; color: #77808f; }
 
+/* ---------- 목록 · 검색 ---------- */
+.list-screen { gap: 12px; }
+
+.list-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.list-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex: 1;
+}
+.list-title h1 {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 700;
+}
+.list-title h1 small {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #77808f;
+  margin-left: 5px;
+}
+.list-count { font-size: 13px; color: #77808f; white-space: nowrap; }
+
+.list-search {
+  font-family: var(--sans);
+  font-size: 15px;
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--card);
+  color: var(--ink);
+}
+.list-search::placeholder { color: #a5aab5; }
+
+.chip-state { display: inline-flex; align-items: center; gap: 6px; }
+
+/* 상태 점 5종 — "모른다"는 진도 단계와 별개로 마지막 채점 결과다 */
+.sdot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+  display: inline-block;
+}
+.sdot-none { background: transparent; border: 1.5px solid #b6bac4; }
+.sdot-dontknow { background: var(--accent); }
+.sdot-learning { background: var(--gold); }
+.sdot-familiar { background: var(--primary); }
+.sdot-mastered { background: var(--green); }
+.sdot-know { background: var(--green); }
+.chip.active .sdot-none { border-color: #fff; }
+
+.kana-index {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+.kana-index button {
+  font-family: var(--serif);
+  font-size: 14px;
+  min-width: 30px;
+  padding: 5px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--primary);
+  cursor: pointer;
+}
+
+.item-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.item-list > li {
+  /* 4,958줄을 한 번에 그리지 않도록 화면 밖은 브라우저가 건너뛰게 한다 */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 62px;
+}
+.item-row {
+  font-family: var(--sans);
+  display: grid;
+  grid-template-columns: 9px minmax(44px, auto) 1fr;
+  grid-template-areas: 'dot glyph reading' 'dot glyph meaning';
+  align-items: center;
+  gap: 2px 10px;
+  width: 100%;
+  text-align: left;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  color: var(--ink);
+}
+.item-row .sdot { grid-area: dot; }
+.item-glyph {
+  grid-area: glyph;
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.item-reading {
+  grid-area: reading;
+  font-family: var(--serif);
+  font-size: 13px;
+  color: var(--primary);
+  align-self: end;
+}
+.item-meaning {
+  grid-area: meaning;
+  font-size: 13px;
+  color: #77808f;
+  align-self: start;
+}
+.item-row.open { border-color: var(--primary); }
+
+.item-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  margin: -4px 0 0;
+  background: var(--card);
+  border: 1px solid var(--primary);
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+.item-detail-state,
+.item-detail-note { font-size: 12px; color: #77808f; }
+
+.search-group { display: flex; flex-direction: column; gap: 8px; }
+
 .actions { display: flex; flex-direction: column; gap: 10px; }
 
 .progress-gauge {
@@ -197,29 +426,6 @@ html, body {
 }
 .progress-bar.know-bar { background: var(--green); }
 .progress-label { font-size: 13px; color: #77808f; margin-top: 6px; }
-
-.stage-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-  margin-top: 12px;
-}
-.stage {
-  border-radius: 10px;
-  padding: 10px 4px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  background: var(--card);
-  border: 1px solid var(--border);
-}
-.stage-num { font-size: 18px; font-weight: 700; }
-.stage-label { font-size: 11px; color: #77808f; }
-.stage-new .stage-num { color: #77808f; }
-.stage-learning .stage-num { color: var(--accent); }
-.stage-familiar .stage-num { color: var(--gold); }
-.stage-mastered .stage-num { color: var(--green); }
 
 /* ---------- 히트맵 ---------- */
 .heatmap {
