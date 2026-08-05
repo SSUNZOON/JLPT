@@ -21,6 +21,24 @@ export function kanaKey(reading) {
   return s || String(reading)
 }
 
+/**
+ * 품사. scripts/classify-pos.mjs 가 단어 JSON에 pos를 넣는다.
+ * 목록에서 이 순서대로 칩이 나오고, 동사·형용사는 활용 갈래까지 나눈다.
+ */
+export const POS = [
+  { id: 'godan', label: '5단동사', group: '동사' },
+  { id: 'ichidan', label: '1단동사', group: '동사' },
+  { id: 'suru', label: 'する동사', group: '동사' },
+  { id: 'irregular', label: '불규칙동사', group: '동사' },
+  { id: 'iadj', label: 'い형용사', group: '형용사' },
+  { id: 'naadj', label: 'な형용사', group: '형용사' },
+  { id: 'adverb', label: '부사', group: '기타' },
+  { id: 'noun', label: '명사', group: '기타' },
+  { id: 'other', label: '표현', group: '기타' }
+]
+
+export const POS_LABEL = Object.fromEntries(POS.map(p => [p.id, p.label]))
+
 export const KINDS = {
   vocab: {
     label: '単語',

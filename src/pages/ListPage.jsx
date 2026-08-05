@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, useRef } from 'react'
 import { useParams, useSearchParams, Link, useNavigate } from 'react-router-dom'
-import { SECTIONS, KINDS, loadKindItems, deckIdFor, kanaKey } from '../decks.js'
+import { SECTIONS, KINDS, loadKindItems, deckIdFor, kanaKey, POS, POS_LABEL } from '../decks.js'
 import { itemState, STATE_LABELS, getCard, stateMatches } from '../srs.js'
 import { useStore } from '../store.jsx'
 
@@ -44,6 +44,7 @@ export default function ListPage() {
   const section = SECTIONS.find(s => s.kind === kind)
   const wantState = params.get('state')
   const wantDeck = params.get('deck')
+  const wantPos = params.get('pos')
   const query = params.get('q') || ''
 
   const items = loaded.kind === kind ? loaded.items : null
@@ -66,6 +67,7 @@ export default function ListPage() {
         return { item, deckId, state: itemState(getCard(state, deckId, item.num)) }
       })
       .filter(r => (!wantDeck || r.deckId === wantDeck) && stateMatches(wantState, r.state))
+      .filter(r => !wantPos || r.item.pos === wantPos)
       .filter(r => {
         if (!q) return true
         const cfg = KINDS[kind]
@@ -76,10 +78,23 @@ export default function ListPage() {
         )
       })
       .sort((a, b) => kindCfg.sort(a.item, b.item))
-  }, [items, section, kind, state, wantDeck, wantState, query])
+  }, [items, section, kind, state, wantDeck, wantState, wantPos, query])
+
+  // 품사 칩에 붙일 개수. 급수·상태 필터가 걸린 상태에서 센다
+  const posCounts = useMemo(() => {
+    if (kind !== 'vocab' || !items) return null
+    const base = items.filter(item => {
+      const deckId = deckIdFor(kind, item)
+      return (!wantDeck || deckId === wantDeck) &&
+        stateMatches(wantState, itemState(getCard(state, deckId, item.num)))
+    })
+    const c = {}
+    for (const item of base) c[item.pos] = (c[item.pos] || 0) + 1
+    return c
+  }, [kind, items, state, wantDeck, wantState])
 
   // 조건이 바뀌면 다시 한 화면치부터
-  useEffect(() => { setBudget(FIRST_PAINT) }, [kind, wantDeck, wantState, query])
+  useEffect(() => { setBudget(FIRST_PAINT) }, [kind, wantDeck, wantState, wantPos, query])
 
   useEffect(() => {
     if (budget >= rows.length) return
@@ -111,6 +126,7 @@ export default function ListPage() {
     const p = new URLSearchParams({ kind })
     if (wantDeck) p.set('deck', wantDeck)
     if (wantState) p.set('state', wantState)
+    if (wantPos) p.set('pos', wantPos)
     return `/study/list?${p}`
   }
 
@@ -147,6 +163,24 @@ export default function ListPage() {
         ))}
       </div>
 
+      {kind === 'vocab' && posCounts && (
+        <div className="chip-row chip-scroll">
+          <button
+            className={`chip ${!wantPos ? 'active' : ''}`}
+            onClick={() => setParam('pos', null)}
+          >전체 품사</button>
+          {POS.filter(p => posCounts[p.id]).map(p => (
+            <button
+              key={p.id}
+              className={`chip ${wantPos === p.id ? 'active' : ''}`}
+              onClick={() => setParam('pos', wantPos === p.id ? null : p.id)}
+            >
+              {p.label} <small>{posCounts[p.id]}</small>
+            </button>
+          ))}
+        </div>
+      )}
+
       <div className="chip-row">
         {STATE_FILTERS.map(f => (
           <button
@@ -160,7 +194,7 @@ export default function ListPage() {
         ))}
       </div>
 
-      {wantState && rows.length > 0 && (
+      {(wantState || wantPos) && rows.length > 0 && (
         <button className="btn btn-primary" onClick={() => navigate(studyHref())}>
           이 목록만 학습 ({rows.length.toLocaleString('ko')}장)
         </button>
@@ -205,7 +239,10 @@ export default function ListPage() {
 
               {isOpen && (
                 <div className="item-detail">
-                  <span className="item-detail-state">{STATE_LABELS[r.state]}</span>
+                  <span className="item-detail-state">
+                    {STATE_LABELS[r.state]}
+                    {kind === 'vocab' && r.item.pos && <> · {POS_LABEL[r.item.pos]}</>}
+                  </span>
                   {kind === 'vocab' && r.item.examples?.map((ex, i) => (
                     <div key={i} className="vocab-example">
                       <span className="vocab-example-jp">{ex.jp}</span>

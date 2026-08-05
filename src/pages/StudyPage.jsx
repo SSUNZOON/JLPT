@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from 'react'
 import { useParams, useSearchParams, useNavigate, Link } from 'react-router-dom'
-import { DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems } from '../decks.js'
+import { DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems, POS_LABEL } from '../decks.js'
 import {
   buildSession, buildFullTest, buildFiltered, startedDecks,
   cardStage, itemState, getCard, rateCard, stateMatches, STATE_LABELS
@@ -50,16 +50,21 @@ async function resolveSession(scope, deckId, params, state) {
   const section = SECTIONS.find(s => s.kind === kind)
   if (!section) return { entries: [], title: '', missing: true }
 
+  const wantPos = params.get('pos')
   const decks = only ? section.decks.filter(d => d.id === only) : section.decks.filter(d => !d.disabled)
-  const entries = await entriesOf(decks)
+  let entries = await entriesOf(decks)
+  if (wantPos) entries = entries.filter(e => e.item.pos === wantPos)
+
   const filtered = want
     ? buildFiltered(entries, state, card => stateMatches(want, itemState(card)))
     : buildFullTest(entries)
 
-  const stateName = want === 'know' ? '안다' : STATE_LABELS[want]
+  const parts = [KINDS[kind].sublabel]
+  if (wantPos) parts.push(POS_LABEL[wantPos])
+  if (want) parts.push(want === 'know' ? '안다' : STATE_LABELS[want])
   return {
     entries: filtered,
-    title: `${KINDS[kind].sublabel}${want ? ` · ${stateName}` : ''}`,
+    title: parts.join(' · '),
     backTo: `/list/${kind}`
   }
 }

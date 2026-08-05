@@ -1,4 +1,5 @@
 // 카드 앞/뒷면. 학습 화면은 한 벌이고 종류별로 이 렌더러만 갈아 끼운다.
+import { POS_LABEL } from '../decks.js'
 
 function Front({ meta, glyph, glyphClass = '', hint }) {
   return (
@@ -26,6 +27,9 @@ export const FACES = {
         <div className="card-names">
           <p className="jp-name">{w.reading}</p>
           <p className="kr-name">{w.meaning}</p>
+          {w.pos && w.pos !== 'noun' && (
+            <span className="pos-tag">{POS_LABEL[w.pos]}</span>
+          )}
         </div>
         {w.examples && (
           <ul className="vocab-examples">
