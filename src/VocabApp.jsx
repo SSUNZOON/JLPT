@@ -2,13 +2,14 @@ import { useState } from 'react'
 import n5 from './data/vocab-n5.json'
 import n4 from './data/vocab-n4.json'
 import n3 from './data/vocab-n3.json'
+import n2 from './data/vocab-n2.json'
 import VocabHome from './components/VocabHome.jsx'
 import VocabStudy from './components/VocabStudy.jsx'
 import SessionComplete from './components/SessionComplete.jsx'
 import { useLearner } from './useLearner.js'
 
-// 급수 파일이 늘어나면 여기에 추가한다 (예: 2: n2, 1: n1 ...)
-const LEVEL_FILES = { 5: n5, 4: n4, 3: n3 }
+// 급수 파일이 늘어나면 여기에 추가한다 (예: 1: n1 ...)
+const LEVEL_FILES = { 5: n5, 4: n4, 3: n3, 2: n2 }
 
 // num은 급수별 파일 안에서만 유일하므로, 급수*10000 + num으로 전체 앱에서 유일한 SRS 키를 만든다
 const VOCAB = Object.values(LEVEL_FILES).flatMap(f =>

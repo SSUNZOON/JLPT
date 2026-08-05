@@ -9,5 +9,6 @@ dev-dist
 local_claude.ps1
 local_claude.bat
 
-# N3 작업용 배치 파일 (병합본 data-src/n3_all.tsv 만 추적)
+# 작업용 배치 파일 (병합본 data-src/n{n}_all.tsv 만 추적)
 data-src/n3_b*.tsv
+data-src/n2_b*.tsv
