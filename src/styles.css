@@ -153,9 +153,10 @@ html, body {
 .icon-line { display: block; }
 .btn-icon-star { color: var(--gold); }
 .btn-icon-count {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--gold);
+  font-variant-numeric: tabular-nums;
 }
 
 /* 별표 토글 */
@@ -188,7 +189,7 @@ html, body {
   font-size: 15px;
   cursor: pointer;
 }
-.today-band b { font-size: 17px; }
+.today-band b { font-size: 20px; font-variant-numeric: tabular-nums; }
 .today-band-empty {
   background: var(--card);
   color: #77808f;
@@ -224,7 +225,11 @@ html, body {
   color: #77808f;
   margin-left: 4px;
 }
-.main-section-count { font-size: 13px; color: #77808f; }
+.main-section-count {
+  font-size: 14px;
+  color: #77808f;
+  font-variant-numeric: tabular-nums;
+}
 
 .deck-chips {
   display: grid;
@@ -243,8 +248,12 @@ html, body {
   color: var(--ink);
 }
 .deck-chip:active { opacity: 0.85; }
-.deck-chip-name { font-size: 14px; font-weight: 700; }
-.deck-chip-count { font-size: 11px; color: #77808f; }
+.deck-chip-name { font-size: 15px; font-weight: 700; }
+.deck-chip-count {
+  font-size: 13px;
+  color: #77808f;
+  font-variant-numeric: tabular-nums;
+}
 .deck-chip-due { color: var(--accent); font-weight: 700; }
 .deck-chip-bar {
   height: 4px;
@@ -289,10 +298,15 @@ html, body {
   align-items: center;
   gap: 4px;
 }
-.summary-num { font-size: 26px; font-weight: 700; color: var(--primary); }
+.summary-num {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
 .summary-num.accent { color: var(--accent); }
 .summary-num.know { color: var(--green); }
-.summary-label { font-size: 12px; color: #77808f; }
+.summary-label { font-size: 13px; color: #77808f; }
 
 /* ---------- 목록 · 검색 ---------- */
 .list-screen { gap: 12px; }
@@ -321,7 +335,12 @@ html, body {
   color: #77808f;
   margin-left: 5px;
 }
-.list-count { font-size: 13px; color: #77808f; white-space: nowrap; }
+.list-count {
+  font-size: 15px;
+  color: #77808f;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 
 .list-search {
   font-family: var(--sans);
@@ -336,7 +355,12 @@ html, body {
 .list-search::placeholder { color: #a5aab5; }
 
 .chip-state { display: inline-flex; align-items: center; gap: 6px; }
-.chip small { opacity: 0.65; font-size: 11px; margin-left: 3px; }
+.chip small {
+  opacity: 0.7;
+  font-size: 12.5px;
+  margin-left: 3px;
+  font-variant-numeric: tabular-nums;
+}
 
 /* 품사 꼬리표 — 카드 뒷면에서 활용 갈래를 알려준다 */
 .pos-tag {
@@ -481,7 +505,8 @@ html, body {
 
 .chunk-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  /* "1761–1792"가 한 줄에 들어가야 한다 */
+  grid-template-columns: repeat(auto-fill, minmax(106px, 1fr));
   gap: 8px;
 }
 .chunk {
@@ -499,9 +524,10 @@ html, body {
 .chunk.done { border-color: var(--green); }
 .chunk-range {
   font-family: var(--mono, ui-monospace), monospace;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 /* 진행(연한 초록) 위에 마스터(진한 초록)를 겹쳐 둘을 한 막대에 담는다 */
 .chunk-bar {
@@ -520,7 +546,7 @@ html, body {
 .chunk-bar-done { background: #BFD0C6; }
 .chunk-bar-mastered { background: var(--green); }
 .chunk-meta {
-  font-size: 11px;
+  font-size: 13px;
   color: #77808f;
   font-variant-numeric: tabular-nums;
 }
@@ -649,7 +675,12 @@ html, body {
   transition: width 0.3s;
 }
 .progress-bar.know-bar { background: var(--green); }
-.progress-label { font-size: 13px; color: #77808f; margin-top: 6px; }
+.progress-label {
+  font-size: 15px;
+  color: #77808f;
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
 
 /* ---------- 히트맵 ---------- */
 .heatmap {
@@ -701,7 +732,12 @@ html, body {
   background: var(--primary);
   transition: width 0.2s;
 }
-.study-count { font-size: 13px; color: #77808f; white-space: nowrap; }
+.study-count {
+  font-size: 15px;
+  color: #77808f;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 
 .card {
   flex: 1;
