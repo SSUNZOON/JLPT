@@ -1,8 +1,10 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { SECTIONS, KINDS, activeDecks } from '../decks.js'
-import { deckStats, totalStats, streakDays } from '../srs.js'
+import { deckStats, totalStats, streakDays, starredCount } from '../srs.js'
+import { VERB_TYPES } from '../grammar.js'
 import { useStore } from '../store.jsx'
 import Heatmap from '../components/Heatmap.jsx'
+import { SearchIcon, StarIcon } from '../components/Icons.jsx'
 
 function DeckChip({ deck, stats }) {
   if (deck.disabled) {
@@ -33,6 +35,7 @@ export default function Main() {
   const navigate = useNavigate()
   const streak = streakDays(state.log)
   const totals = totalStats(state, activeDecks)
+  const stars = starredCount(state)
 
   return (
     <div className="screen main-screen">
@@ -40,7 +43,15 @@ export default function Main() {
         <h1 className="main-title">日本語</h1>
         <div className="main-bar-right">
           {streak > 0 && <span className="streak">🔥 {streak}일</span>}
-          <Link className="btn-icon" to="/search" aria-label="검색">🔍</Link>
+          {stars > 0 && (
+            <Link className="btn-icon btn-icon-star" to="/list/vocab?star=1" aria-label={`별표 ${stars}개`}>
+              <StarIcon size={21} filled />
+              <span className="btn-icon-count">{stars}</span>
+            </Link>
+          )}
+          <Link className="btn-icon" to="/search" aria-label="검색">
+            <SearchIcon size={22} />
+          </Link>
         </div>
       </header>
 
@@ -88,6 +99,26 @@ export default function Main() {
           </section>
         )
       })}
+
+      {/* 문법은 단어·한자·부수와 성격이 달라 따로 둔다 */}
+      <section className="main-section">
+        <div className="main-section-head">
+          <h2 className="main-section-title">文法 <small>문법</small></h2>
+          <span className="main-section-count">동사 활용</span>
+        </div>
+        <div className="deck-chips">
+          {VERB_TYPES.map(t => (
+            <Link className="deck-chip" key={t.id} to={`/grammar/verb/${t.id}`}>
+              <span className="deck-chip-name">{t.label}</span>
+              <span className="deck-chip-count">{t.aka}</span>
+            </Link>
+          ))}
+        </div>
+        <Link className="list-link" to="/grammar/verb">
+          <span>동사 활용 · 보통체 · 정중체</span>
+          <span className="list-link-count">전체 →</span>
+        </Link>
+      </section>
 
       <section className="main-section">
         <div className="main-section-head">

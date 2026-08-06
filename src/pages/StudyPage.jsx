@@ -3,10 +3,11 @@ import { useParams, useSearchParams, useNavigate, Link } from 'react-router-dom'
 import { DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems, POS_LABEL } from '../decks.js'
 import {
   buildSession, buildFullTest, buildFiltered, startedDecks,
-  cardStage, itemState, getCard, rateCard, stateMatches, STATE_LABELS
+  cardStage, itemState, getCard, rateCard, stateMatches, STATE_LABELS, isStarred
 } from '../srs.js'
 import { useStore } from '../store.jsx'
 import { FACES, MASTERED_ROW } from '../components/CardFaces.jsx'
+import { StarIcon } from '../components/Icons.jsx'
 import SessionComplete from '../components/SessionComplete.jsx'
 
 const THRESHOLD = 80 // px 이상 밀면 채점
@@ -51,15 +52,18 @@ async function resolveSession(scope, deckId, params, state) {
   if (!section) return { entries: [], title: '', missing: true }
 
   const wantPos = params.get('pos')
+  const onlyStar = params.get('star') === '1'
   const decks = only ? section.decks.filter(d => d.id === only) : section.decks.filter(d => !d.disabled)
   let entries = await entriesOf(decks)
   if (wantPos) entries = entries.filter(e => e.item.pos === wantPos)
+  if (onlyStar) entries = entries.filter(e => isStarred(state, e.deckId, e.item.num))
 
   const filtered = want
     ? buildFiltered(entries, state, card => stateMatches(want, itemState(card)))
     : buildFullTest(entries)
 
   const parts = [KINDS[kind].sublabel]
+  if (onlyStar) parts.push('별표')
   if (wantPos) parts.push(POS_LABEL[wantPos])
   if (want) parts.push(want === 'know' ? '안다' : STATE_LABELS[want])
   return {
@@ -73,7 +77,7 @@ export default function StudyPage({ scope }) {
   const { deckId } = useParams()
   const [params] = useSearchParams()
   const navigate = useNavigate()
-  const { state, rate } = useStore()
+  const { state, rate, toggleStar } = useStore()
 
   const [session, setSession] = useState(null) // { entries, title, backTo }
   const [queue, setQueue] = useState([])
@@ -223,6 +227,7 @@ export default function StudyPage({ scope }) {
   const faces = FACES[current.kind]
   const deck = DECKS_BY_ID[current.deckId]
   const done = total - queue.length
+  const starred = isStarred(state, current.deckId, current.item.num)
   const dragClass = dx > THRESHOLD ? 'drag-know' : dx < -THRESHOLD ? 'drag-dontknow' : ''
 
   return (
@@ -237,6 +242,14 @@ export default function StudyPage({ scope }) {
           <div className="study-progress-bar" style={{ width: `${(done / total) * 100}%` }} />
         </div>
         <span className="study-count">{queue.length}장 남음</span>
+        <button
+          className={`btn-star ${starred ? 'on' : ''}`}
+          onClick={() => toggleStar(current.deckId, current.item.num)}
+          aria-pressed={starred}
+          aria-label={starred ? '별표 해제' : '별표'}
+        >
+          <StarIcon size={20} filled={starred} />
+        </button>
       </header>
 
       <div

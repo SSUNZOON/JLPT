@@ -1,8 +1,9 @@
 import { useState, useEffect, useMemo, useRef } from 'react'
 import { useParams, useSearchParams, Link, useNavigate } from 'react-router-dom'
 import { SECTIONS, KINDS, loadKindItems, deckIdFor, kanaKey, POS, POS_LABEL } from '../decks.js'
-import { itemState, STATE_LABELS, getCard, stateMatches } from '../srs.js'
+import { itemState, STATE_LABELS, getCard, stateMatches, isStarred } from '../srs.js'
 import { useStore } from '../store.jsx'
+import { StarIcon } from '../components/Icons.jsx'
 
 const FIRST_PAINT = 60
 
@@ -31,7 +32,7 @@ export default function ListPage() {
   const { kind } = useParams()
   const [params, setParams] = useSearchParams()
   const navigate = useNavigate()
-  const { state } = useStore()
+  const { state, correct, toggleStar } = useStore()
 
   // 어느 종류의 항목인지 함께 들고 있어야 한다. 종류를 바꾼 직후 한 번은
   // 새 kind + 이전 items 조합으로 렌더되어 엉뚱한 덱 id가 만들어진다.
@@ -45,6 +46,7 @@ export default function ListPage() {
   const wantState = params.get('state')
   const wantDeck = params.get('deck')
   const wantPos = params.get('pos')
+  const onlyStar = params.get('star') === '1'
   const query = params.get('q') || ''
 
   const items = loaded.kind === kind ? loaded.items : null
@@ -64,10 +66,16 @@ export default function ListPage() {
     return items
       .map(item => {
         const deckId = deckIdFor(kind, item)
-        return { item, deckId, state: itemState(getCard(state, deckId, item.num)) }
+        return {
+          item,
+          deckId,
+          state: itemState(getCard(state, deckId, item.num)),
+          star: isStarred(state, deckId, item.num)
+        }
       })
       .filter(r => (!wantDeck || r.deckId === wantDeck) && stateMatches(wantState, r.state))
       .filter(r => !wantPos || r.item.pos === wantPos)
+      .filter(r => !onlyStar || r.star)
       .filter(r => {
         if (!q) return true
         const cfg = KINDS[kind]
@@ -78,7 +86,7 @@ export default function ListPage() {
         )
       })
       .sort((a, b) => kindCfg.sort(a.item, b.item))
-  }, [items, section, kind, state, wantDeck, wantState, wantPos, query])
+  }, [items, section, kind, state, wantDeck, wantState, wantPos, onlyStar, query])
 
   // 품사 칩에 붙일 개수. 급수·상태 필터가 걸린 상태에서 센다
   const posCounts = useMemo(() => {
@@ -94,7 +102,7 @@ export default function ListPage() {
   }, [kind, items, state, wantDeck, wantState])
 
   // 조건이 바뀌면 다시 한 화면치부터
-  useEffect(() => { setBudget(FIRST_PAINT) }, [kind, wantDeck, wantState, wantPos, query])
+  useEffect(() => { setBudget(FIRST_PAINT) }, [kind, wantDeck, wantState, wantPos, onlyStar, query])
 
   useEffect(() => {
     if (budget >= rows.length) return
@@ -127,6 +135,7 @@ export default function ListPage() {
     if (wantDeck) p.set('deck', wantDeck)
     if (wantState) p.set('state', wantState)
     if (wantPos) p.set('pos', wantPos)
+    if (onlyStar) p.set('star', '1')
     return `/study/list?${p}`
   }
 
@@ -192,9 +201,17 @@ export default function ListPage() {
             {f.label}
           </button>
         ))}
+        <button
+          className={`chip chip-state ${onlyStar ? 'active' : ''}`}
+          onClick={() => setParam('star', onlyStar ? null : '1')}
+          aria-pressed={onlyStar}
+        >
+          <StarIcon size={13} filled={onlyStar} />
+          별표
+        </button>
       </div>
 
-      {(wantState || wantPos) && rows.length > 0 && (
+      {(wantState || wantPos || onlyStar) && rows.length > 0 && (
         <button className="btn btn-primary" onClick={() => navigate(studyHref())}>
           이 목록만 학습 ({rows.length.toLocaleString('ko')}장)
         </button>
@@ -239,10 +256,36 @@ export default function ListPage() {
 
               {isOpen && (
                 <div className="item-detail">
-                  <span className="item-detail-state">
-                    {STATE_LABELS[r.state]}
-                    {kind === 'vocab' && r.item.pos && <> · {POS_LABEL[r.item.pos]}</>}
-                  </span>
+                  <div className="item-detail-head">
+                    <span className="item-detail-state">
+                      {STATE_LABELS[r.state]}
+                      {kind === 'vocab' && r.item.pos && <> · {POS_LABEL[r.item.pos]}</>}
+                    </span>
+                    <button
+                      className={`btn-star ${r.star ? 'on' : ''}`}
+                      onClick={() => toggleStar(r.deckId, r.item.num)}
+                      aria-pressed={r.star}
+                      aria-label={r.star ? '별표 해제' : '별표'}
+                    >
+                      <StarIcon size={18} filled={r.star} />
+                    </button>
+                  </div>
+
+                  {/* 학습 중에 잘못 누른 것을 여기서 바로 고친다 */}
+                  <div className="state-switch" role="group" aria-label="안다 · 모른다 바꾸기">
+                    <button
+                      className={r.state === 'dontknow' ? 'on dontknow' : ''}
+                      onClick={() => correct(r.deckId, r.item.num, false)}
+                    >모른다</button>
+                    <button
+                      className={['learning', 'familiar', 'mastered'].includes(r.state) ? 'on know' : ''}
+                      onClick={() => correct(r.deckId, r.item.num, true)}
+                    >안다</button>
+                    <button
+                      className={r.state === 'none' ? 'on' : ''}
+                      onClick={() => correct(r.deckId, r.item.num, null)}
+                    >미학습</button>
+                  </div>
                   {kind === 'vocab' && r.item.examples?.map((ex, i) => (
                     <div key={i} className="vocab-example">
                       <span className="vocab-example-jp">{ex.jp}</span>

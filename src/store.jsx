@@ -1,5 +1,8 @@
 import { createContext, useContext, useState, useCallback } from 'react'
-import { loadState, saveState, applyRating } from './srs.js'
+import {
+  loadState, saveState, applyRating, applyCorrection, clearCard,
+  toggleStar as toggleStarIn
+} from './srs.js'
 
 const StoreCtx = createContext(null)
 
@@ -23,8 +26,17 @@ export function StoreProvider({ children }) {
     })
   }, [])
 
+  /** 목록에서 안다/모른다를 고쳐 잡는다. null이면 미학습으로 되돌린다 */
+  const correct = useCallback((deckId, num, grade) => {
+    update(s => grade === null ? clearCard(s, deckId, num) : applyCorrection(s, deckId, num, grade))
+  }, [update])
+
+  const toggleStar = useCallback((deckId, num) => {
+    update(s => toggleStarIn(s, deckId, num))
+  }, [update])
+
   return (
-    <StoreCtx.Provider value={{ state, rate, update }}>
+    <StoreCtx.Provider value={{ state, rate, update, correct, toggleStar }}>
       {children}
     </StoreCtx.Provider>
   )

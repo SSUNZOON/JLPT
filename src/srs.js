@@ -163,13 +163,14 @@ export function migrateFromV2() {
 /* ---------------- 상태 ---------------- */
 
 function emptyState() {
-  return { decks: {}, log: {}, settings: { newPerDay: DEFAULT_NEW_PER_DAY } }
+  return { decks: {}, log: {}, starred: {}, settings: { newPerDay: DEFAULT_NEW_PER_DAY } }
 }
 
 function normalize(s) {
   return {
     decks: s.decks || {},
     log: s.log || {},
+    starred: s.starred || {},
     settings: { newPerDay: DEFAULT_NEW_PER_DAY, ...(s.settings || {}) }
   }
 }
@@ -202,6 +203,49 @@ export function cardsOf(state, deckId) {
 
 export function getCard(state, deckId, num) {
   return cardsOf(state, deckId)[num]
+}
+
+/* ---------------- 별표 ---------------- */
+
+export const starKey = (deckId, num) => `${deckId}:${num}`
+
+export function isStarred(state, deckId, num) {
+  return !!state.starred[starKey(deckId, num)]
+}
+
+export function toggleStar(state, deckId, num) {
+  const key = starKey(deckId, num)
+  const starred = { ...state.starred }
+  if (starred[key]) delete starred[key]
+  else starred[key] = true
+  return { ...state, starred }
+}
+
+export function starredCount(state) {
+  return Object.keys(state.starred).length
+}
+
+/**
+ * 목록에서 안다/모른다를 고쳐 잡는다.
+ * 학습 세션이 아니므로 그날의 학습량(log)에는 넣지 않는다 — 히트맵과 연속일이
+ * 실제로 카드를 넘긴 양을 뜻하도록 두기 위해서다.
+ */
+export function applyCorrection(state, deckId, num, grade, now = Date.now()) {
+  const next = rateCard(getCard(state, deckId, num), grade, now)
+  return {
+    ...state,
+    decks: {
+      ...state.decks,
+      [deckId]: { ...cardsOf(state, deckId), [num]: next }
+    }
+  }
+}
+
+/** 미학습으로 되돌린다 */
+export function clearCard(state, deckId, num) {
+  const deck = { ...cardsOf(state, deckId) }
+  delete deck[num]
+  return { ...state, decks: { ...state.decks, [deckId]: deck } }
 }
 
 /** 채점 결과를 반영한 새 상태를 만든다. */

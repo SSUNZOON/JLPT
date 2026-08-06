@@ -137,15 +137,39 @@ html, body {
   color: var(--gold);
   font-size: 15px;
 }
+/* 배경·테두리 없이 획 색만으로 존재를 드러낸다 */
 .btn-icon {
-  font-size: 18px;
-  line-height: 1;
-  padding: 8px 10px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: var(--card);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: none;
+  background: none;
+  color: var(--primary);
   text-decoration: none;
+  cursor: pointer;
 }
+.btn-icon:active { opacity: 0.6; }
+.icon-line { display: block; }
+.btn-icon-star { color: var(--gold); }
+.btn-icon-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+/* 별표 토글 */
+.btn-star {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px;
+  border: none;
+  background: none;
+  color: #b6bac4;
+  cursor: pointer;
+}
+.btn-star.on { color: var(--gold); }
+.btn-star:active { opacity: 0.6; }
 
 /* 오늘 복습 띠 — 섹션이 아니라 한 줄. 매일 여는 사람은 이것만 누른다 */
 .today-band {
@@ -418,6 +442,139 @@ html, body {
 }
 .item-detail-state,
 .item-detail-note { font-size: 12px; color: #77808f; }
+.item-detail-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* 안다 / 모른다를 목록에서 바로 고친다 */
+.state-switch {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.state-switch button {
+  font-family: var(--sans);
+  flex: 1;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 9px 4px;
+  border: none;
+  border-right: 1px solid var(--border);
+  background: var(--bg);
+  color: #77808f;
+  cursor: pointer;
+}
+.state-switch button:last-child { border-right: none; }
+.state-switch button.on { background: var(--card); color: var(--ink); }
+.state-switch button.on.dontknow { background: var(--accent); color: #fff; }
+.state-switch button.on.know { background: var(--green); color: #fff; }
+
+/* ---------- 문법 ---------- */
+.grammar-section { display: flex; flex-direction: column; gap: 12px; }
+.grammar-rule { font-size: 14.5px; color: var(--ink); }
+.grammar-note { font-size: 13px; color: #77808f; }
+.grammar-note b { font-family: var(--serif); color: var(--accent); }
+
+.onbin {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.onbin h3 { font-size: 14px; font-weight: 700; color: var(--primary); }
+.onbin ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.onbin li {
+  display: grid;
+  grid-template-columns: auto 14px auto 1fr;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 14px;
+}
+.onbin-ends { font-family: var(--serif); font-weight: 700; }
+.onbin-arrow { color: #a5aab5; }
+.onbin-suffix {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--accent);
+}
+.onbin-sample {
+  font-family: var(--serif);
+  font-size: 12.5px;
+  color: #77808f;
+  text-align: right;
+}
+
+.conj-list { display: flex; flex-direction: column; gap: 6px; }
+.conj {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.conj.open { border-color: var(--primary); }
+.conj-head {
+  font-family: var(--sans);
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 11px 14px;
+  background: none;
+  border: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.conj-word { font-family: var(--serif); font-size: 19px; font-weight: 700; }
+.conj-reading { font-family: var(--serif); font-size: 13px; color: var(--primary); }
+.conj-meaning { font-size: 13px; color: #77808f; }
+.conj-toggle { font-size: 17px; color: #a5aab5; }
+
+.conj-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 4px 14px 16px;
+}
+.conj-block h4 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 8px;
+}
+.conj-block dl { display: flex; flex-direction: column; gap: 9px; }
+.conj-row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 10px;
+  align-items: baseline;
+}
+.conj-row dt {
+  font-size: 12px;
+  color: #77808f;
+  display: flex;
+  flex-direction: column;
+}
+.conj-row dt small {
+  font-family: var(--serif);
+  font-size: 11px;
+  color: #a5aab5;
+}
+.conj-row dd { display: flex; flex-direction: column; gap: 1px; }
+.conj-form { font-family: var(--serif); font-size: 17px; font-weight: 700; }
+.conj-kana { font-family: var(--serif); font-size: 12.5px; color: var(--primary); }
 
 .search-group { display: flex; flex-direction: column; gap: 8px; }
 
