@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from 'react'
 import { useParams, useSearchParams, useNavigate, Link } from 'react-router-dom'
-import { DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems, POS_LABEL } from '../decks.js'
+import {
+  DECKS_BY_ID, KINDS, SECTIONS, loadDeckItems, loadChunkItems, chunkAt, POS_LABEL
+} from '../decks.js'
 import {
   buildSession, buildFullTest, buildFiltered, startedDecks,
   cardStage, itemState, getCard, rateCard, stateMatches, STATE_LABELS, isStarred
@@ -25,7 +27,21 @@ async function entriesOf(decks) {
  * 주소만 보고 학습 대상을 만든다. 새로고침해도 같은 세션이 다시 만들어지도록
  * 목록에서 넘어온 조건도 상태가 아니라 쿼리에 담는다.
  */
-async function resolveSession(scope, deckId, params, state) {
+async function resolveSession(scope, deckId, chunk, params, state) {
+  if (scope === 'chunk') {
+    const deck = DECKS_BY_ID[deckId]
+    const c = deck && chunkAt(deck, chunk)
+    if (!c) return { entries: [], title: '', missing: true }
+    const items = await loadChunkItems(deckId, c.from, c.to)
+    // 묶음은 진도를 나가는 단위라 기한과 상관없이 40장을 순서대로 훑는다.
+    // 간격 반복 복습은 메인 위의 "오늘 복습" 띠가 맡는다.
+    return {
+      entries: items.map(item => ({ deckId, kind: deck.kind, item })),
+      title: `${deck.title} · ${c.from}–${c.to}`,
+      backTo: `/deck/${deckId}`
+    }
+  }
+
   if (scope === 'today') {
     const decks = startedDecks(state, SECTIONS.flatMap(s => s.decks).filter(d => !d.disabled))
     const entries = await entriesOf(decks)
@@ -40,7 +56,7 @@ async function resolveSession(scope, deckId, params, state) {
     return {
       entries: all ? buildFullTest(entries) : buildSession(entries, state),
       title: `${KINDS[deck.kind].sublabel} · ${deck.title}`,
-      backTo: '/'
+      backTo: `/deck/${deckId}`
     }
   }
 
@@ -74,7 +90,7 @@ async function resolveSession(scope, deckId, params, state) {
 }
 
 export default function StudyPage({ scope }) {
-  const { deckId } = useParams()
+  const { deckId, chunk } = useParams()
   const [params] = useSearchParams()
   const navigate = useNavigate()
   const { state, rate, toggleStar } = useStore()
@@ -94,7 +110,7 @@ export default function StudyPage({ scope }) {
   useEffect(() => {
     let alive = true
     setSession(null)
-    resolveSession(scope, deckId, params, stateRef.current).then(s => {
+    resolveSession(scope, deckId, chunk, params, stateRef.current).then(s => {
       if (!alive) return
       setSession(s)
       setQueue(s.entries)
@@ -102,7 +118,7 @@ export default function StudyPage({ scope }) {
     })
     return () => { alive = false }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [scope, deckId, params.toString()])
+  }, [scope, deckId, chunk, params.toString()])
 
   const current = queue[0]
 

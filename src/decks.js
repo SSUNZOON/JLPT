@@ -140,6 +140,34 @@ export const SECTIONS = [
 
 export const activeDecks = DECKS.filter(d => !d.disabled)
 
+/**
+ * 묶음. 한 덱이 크면 40개씩 끊어 진도 단위로 쓴다.
+ * 덱(=SRS 저장 단위)은 그대로 두고 번호 범위로만 나눠서, 저장 구조를 건드리지 않는다.
+ */
+export const CHUNK_SIZE = 40
+
+export function chunksOf(deck) {
+  if (!deck || deck.disabled || deck.size <= CHUNK_SIZE) return []
+  const out = []
+  for (let from = 1; from <= deck.size; from += CHUNK_SIZE) {
+    const to = Math.min(from + CHUNK_SIZE - 1, deck.size)
+    out.push({ index: out.length + 1, from, to, size: to - from + 1 })
+  }
+  return out
+}
+
+export function chunkAt(deck, index) {
+  return chunksOf(deck).find(c => c.index === Number(index)) || null
+}
+
+/** 덱 안에서 번호가 이 범위인 항목만 */
+export async function loadChunkItems(deckId, from, to) {
+  const items = await loadDeckItems(deckId)
+  // 부수·한자는 덱 안에서도 num이 전역 번호라 순서 기준으로 자른다
+  const sorted = [...items].sort((a, b) => a.num - b.num)
+  return sorted.slice(from - 1, to)
+}
+
 /** 한 덱의 항목 배열. 같은 kind의 다른 덱과 데이터 파일을 공유한다. */
 export async function loadDeckItems(deckId) {
   const d = DECKS_BY_ID[deckId]

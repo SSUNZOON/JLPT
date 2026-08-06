@@ -295,6 +295,26 @@ export function deckStats(state, deck, now = Date.now()) {
   }
 }
 
+/** 번호 묶음 하나의 진도. 40개 묶음 표시에 쓴다. */
+export function statsForNums(state, deckId, nums, now = Date.now()) {
+  const cards = cardsOf(state, deckId)
+  const by = { ...ZERO }
+  let due = 0
+  for (const num of nums) {
+    const c = cards[num]
+    by[itemState(c)] += 1
+    if (c && c.due <= now) due += 1
+  }
+  const total = nums.length
+  return {
+    total,
+    due,
+    by,
+    donePct: total ? Math.round(((total - by.none) / total) * 100) : 0,
+    masteredPct: total ? Math.round((by.mastered / total) * 100) : 0
+  }
+}
+
 /**
  * 메인 상단 띠에 쓰는 전체 합계.
  * 새 카드는 덱마다 세지 않고 앱 전체에서 하루치(newPerDay)만 잡는다. 그리고

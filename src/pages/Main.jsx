@@ -17,7 +17,7 @@ function DeckChip({ deck, stats }) {
     )
   }
   return (
-    <Link className="deck-chip" to={`/study/deck/${deck.id}`}>
+    <Link className="deck-chip" to={`/deck/${deck.id}`}>
       <span className="deck-chip-name">{deck.title}</span>
       <span className="deck-chip-count">
         {deck.size.toLocaleString('ko')}

@@ -474,6 +474,60 @@ html, body {
 .state-switch button.on.dontknow { background: var(--accent); color: #fff; }
 .state-switch button.on.know { background: var(--green); color: #fff; }
 
+/* ---------- 덱 · 40개 묶음 ---------- */
+.deck-summary { display: flex; flex-direction: column; }
+.due-em { color: var(--accent); }
+.chunk-section { display: flex; flex-direction: column; gap: 10px; }
+
+.chunk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 8px;
+}
+.chunk {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.chunk:active { opacity: 0.85; }
+.chunk.done { border-color: var(--green); }
+.chunk-range {
+  font-family: var(--mono, ui-monospace), monospace;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+/* 진행(연한 초록) 위에 마스터(진한 초록)를 겹쳐 둘을 한 막대에 담는다 */
+.chunk-bar {
+  position: relative;
+  display: block;
+  height: 5px;
+  background: var(--bg);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.chunk-bar i {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  border-radius: 3px;
+}
+.chunk-bar-done { background: #BFD0C6; }
+.chunk-bar-mastered { background: var(--green); }
+.chunk-meta {
+  font-size: 11px;
+  color: #77808f;
+  font-variant-numeric: tabular-nums;
+}
+.chunk-clear { color: var(--green); font-weight: 700; }
+.chunk-bad { color: var(--accent); font-style: normal; font-weight: 700; }
+.chunk-due { color: var(--gold); font-style: normal; font-weight: 700; }
+
 /* ---------- 문법 ---------- */
 .grammar-section { display: flex; flex-direction: column; gap: 12px; }
 .grammar-rule { font-size: 14.5px; color: var(--ink); }
