@@ -781,9 +781,12 @@ html, body {
   100% { transform: scaleX(1); opacity: 1; }
 }
 .card-face-anim {
-  display: flex; /* 자식 .card-face가 원래처럼 꽉 차게 늘어나도록(align-items 기본값 stretch) */
+  /* .card(flex row, align-items:stretch)의 카드 전체 높이를 채워야 하는데,
+     height:100%를 직접 주면 오히려 stretch가 안 먹고 퍼센트 계산이 콘텐츠
+     크기로 무너지는 경우가 있었다(카드 659px인데 370px로 쪼그라들어 밑에
+     빈 여백이 크게 남음). height는 명시하지 않고 stretch(기본값)에 맡긴다. */
+  display: flex;
   width: 100%;
-  height: 100%;
   min-height: 0;
   animation: card-face-in 0.32s cubic-bezier(0.22, 0.7, 0.3, 1);
 }
