@@ -1,16 +1,18 @@
 import { useState, useEffect, useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { SECTIONS, KINDS, loadKindItems, deckIdFor } from '../decks.js'
-import { itemState, STATE_LABELS, getCard } from '../srs.js'
+import { SECTIONS, KINDS, loadKindItems, deckIdFor, POS_LABEL } from '../decks.js'
+import { itemState, STATE_LABELS, getCard, isStarred } from '../srs.js'
 import { useStore } from '../store.jsx'
+import { StarIcon } from '../components/Icons.jsx'
 
 const PER_KIND = 30
 
 export default function SearchPage() {
   const [params, setParams] = useSearchParams()
-  const { state } = useStore()
+  const { state, correct, toggleStar } = useStore()
   const query = params.get('q') || ''
   const [data, setData] = useState(null)
+  const [open, setOpen] = useState(null) // 펼친 항목 key
 
   // 6,198개 전체를 훑어야 하므로 실제로 검색할 때만 데이터를 받는다
   useEffect(() => {
@@ -80,15 +82,79 @@ export default function SearchPage() {
           <ul className="item-list">
             {hits.slice(0, PER_KIND).map(item => {
               const deckId = deckIdFor(section.kind, item)
+              const key = `${deckId}:${item.num}`
               const st = itemState(getCard(state, deckId, item.num))
+              const star = isStarred(state, deckId, item.num)
+              const isOpen = open === key
+
               return (
-                <li key={`${deckId}:${item.num}`}>
-                  <div className="item-row">
+                <li key={key}>
+                  <button
+                    className={`item-row ${isOpen ? 'open' : ''}`}
+                    onClick={() => setOpen(isOpen ? null : key)}
+                    aria-expanded={isOpen}
+                  >
                     <i className={`sdot sdot-${st}`} title={STATE_LABELS[st]} />
                     <span className="item-glyph">{cfg.glyph(item)}</span>
                     <span className="item-reading">{cfg.reading(item)}</span>
                     <span className="item-meaning">{cfg.meaning(item)}</span>
-                  </div>
+                  </button>
+
+                  {isOpen && (
+                    <div className="item-detail">
+                      <div className="item-detail-head">
+                        <span className="item-detail-state">
+                          {STATE_LABELS[st]}
+                          {section.kind === 'vocab' && item.pos && <> · {POS_LABEL[item.pos]}</>}
+                        </span>
+                        <button
+                          className={`btn-star ${star ? 'on' : ''}`}
+                          onClick={() => toggleStar(deckId, item.num)}
+                          aria-pressed={star}
+                          aria-label={star ? '별표 해제' : '별표'}
+                        >
+                          <StarIcon size={18} filled={star} />
+                        </button>
+                      </div>
+
+                      <div className="state-switch" role="group" aria-label="안다 · 모른다 바꾸기">
+                        <button
+                          className={st === 'dontknow' ? 'on dontknow' : ''}
+                          onClick={() => correct(deckId, item.num, false)}
+                        >모른다</button>
+                        <button
+                          className={['learning', 'familiar', 'mastered'].includes(st) ? 'on know' : ''}
+                          onClick={() => correct(deckId, item.num, true)}
+                        >안다</button>
+                        <button
+                          className={st === 'none' ? 'on' : ''}
+                          onClick={() => correct(deckId, item.num, null)}
+                        >미학습</button>
+                      </div>
+
+                      {section.kind === 'vocab' && item.examples?.map((ex, i) => (
+                        <div key={i} className="vocab-example">
+                          <span className="vocab-example-jp">{ex.jp}</span>
+                          <span className="vocab-example-reading">{ex.reading}</span>
+                          <span className="vocab-example-kr">{ex.kr}</span>
+                        </div>
+                      ))}
+                      {section.kind === 'radical' && item.examples?.length > 0 && (
+                        <ul className="card-examples">
+                          {item.examples.map(ex => (
+                            <li key={ex.kanji}>
+                              <span className="ex-kanji">{ex.kanji}</span>
+                              <span className="ex-reading">{ex.reading}</span>
+                              <span className="ex-meaning">{ex.meaning}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      {section.kind === 'kanji' && (
+                        <span className="item-detail-note">{item.grade}학년 · No.{item.num}</span>
+                      )}
+                    </div>
+                  )}
                 </li>
               )
             })}

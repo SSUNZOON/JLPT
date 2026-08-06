@@ -116,6 +116,24 @@ export default function ListPage() {
     if (value == null) next.delete(key)
     else next.set(key, value)
     setParams(next, { replace: true })
+    scrollToTop()
+  }
+
+  /**
+   * 필터를 바꾸면 화면 아래쪽에 있던 채로 결과가 확 줄어, 브라우저가 그 자리에
+   * 맞춰 스크롤을 clamp해버려 새 결과의 중간·끝에 떨어진다. 명시적으로 맨 위로 올린다.
+   * (뒤로가기는 이 함수를 거치지 않으므로 브라우저 자체 스크롤 복원이 그대로 살아 있다)
+   *
+   * smooth 스크롤은 목록이 다시 그려지며 레이아웃이 흔들리는 도중이라 애니메이션이
+   * 중간에 끊기고 엉뚱한 위치에 멈춘다. 즉시 이동시키고, 다음 두 프레임에도 한 번씩
+   * 더 눌러 리스트가 완전히 다시 그려진 뒤의 clamp까지 확실히 덮는다.
+   */
+  const scrollToTop = () => {
+    window.scrollTo(0, 0)
+    requestAnimationFrame(() => {
+      window.scrollTo(0, 0)
+      requestAnimationFrame(() => window.scrollTo(0, 0))
+    })
   }
 
   if (!section) {

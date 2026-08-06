@@ -13,6 +13,7 @@ import { StarIcon } from '../components/Icons.jsx'
 import SessionComplete from '../components/SessionComplete.jsx'
 
 const THRESHOLD = 80 // px 이상 밀면 채점
+const FLY_MS = 240 // 채점 확정 후 카드가 날아가는 시간. rate-buttons 전환과도 맞춰 둔다
 
 /** 여러 덱의 항목을 {deckId, kind, item} 목록으로 편다. */
 async function entriesOf(decks) {
@@ -100,10 +101,13 @@ export default function StudyPage({ scope }) {
   const [log, setLog] = useState(null)
   const [flipped, setFlipped] = useState(false)
   const [dx, setDx] = useState(0)
+  const [snap, setSnap] = useState(false) // 문턱 못 넘고 놓았을 때 제자리로 되돌리는 중
+  const [flying, setFlying] = useState(null) // 'know' | 'dontknow' | null — 채점 확정 후 날아가는 중
 
   const dragging = useRef(false)
   const startX = useRef(0)
   const cardRef = useRef(null)
+  const flyTimer = useRef(null)
   // 세션은 진입 시점의 상태로 한 번만 만든다. 채점할 때마다 다시 만들면 큐가 흔들린다.
   const stateRef = useRef(state)
 
@@ -125,9 +129,14 @@ export default function StudyPage({ scope }) {
   useEffect(() => {
     setFlipped(false)
     setDx(0)
+    setSnap(false)
+    setFlying(null)
   }, [current?.deckId, current?.item?.num])
 
-  const handleRate = useCallback(grade => {
+  useEffect(() => () => clearTimeout(flyTimer.current), [])
+
+  // 채점을 실제로 저장·집계하고 큐를 넘긴다. 화면 전환은 commitRate가 이 앞에 붙인다.
+  const applyRate = useCallback(grade => {
     const entry = queue[0]
     if (!entry) return
     const prev = getCard(stateRef.current, entry.deckId, entry.item.num)
@@ -156,7 +165,6 @@ export default function StudyPage({ scope }) {
       }
     })
 
-    setDx(0)
     setQueue(q => {
       const rest = q.slice(1)
       // "모른다"는 세션 맨 뒤에 다시 배치
@@ -164,25 +172,42 @@ export default function StudyPage({ scope }) {
     })
   }, [queue, rate])
 
+  /**
+   * 채점을 화면에 확정한다. 카드가 날아가는 동안(FLY_MS) 실제 집계는 미루고,
+   * 그 사이 중복 입력은 막는다. 스와이프로 문턱을 넘겼을 때도, 버튼을 눌렀을 때도
+   * 여기를 거쳐야 날아가는 모습이 같아진다.
+   */
+  const commitRate = useCallback(grade => {
+    if (flying) return
+    setSnap(false)
+    setFlying(grade ? 'know' : 'dontknow')
+    clearTimeout(flyTimer.current)
+    flyTimer.current = setTimeout(() => {
+      applyRate(grade)
+    }, FLY_MS)
+  }, [flying, applyRate])
+
   useEffect(() => {
     const onKey = e => {
+      if (flying) return
       if (e.code === 'Space') {
         e.preventDefault()
         setFlipped(f => !f)
       } else if (flipped && e.code === 'ArrowRight') {
-        handleRate(true)
+        commitRate(true)
       } else if (flipped && e.code === 'ArrowLeft') {
-        handleRate(false)
+        commitRate(false)
       } else if (e.code === 'Escape') {
         navigate(session?.backTo || '/')
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [flipped, handleRate, navigate, session])
+  }, [flipped, flying, commitRate, navigate, session])
 
   const onPointerDown = e => {
-    if (!flipped) return
+    if (!flipped || flying) return
+    setSnap(false)
     dragging.current = true
     startX.current = e.clientX
     cardRef.current?.setPointerCapture?.(e.pointerId)
@@ -194,9 +219,13 @@ export default function StudyPage({ scope }) {
   const onPointerUp = () => {
     if (!dragging.current) return
     dragging.current = false
-    if (dx > THRESHOLD) handleRate(true)
-    else if (dx < -THRESHOLD) handleRate(false)
-    else setDx(0)
+    if (dx > THRESHOLD) commitRate(true)
+    else if (dx < -THRESHOLD) commitRate(false)
+    else {
+      // 문턱을 못 넘고 놓았다 — 제자리로 튕겨 돌아간다
+      setSnap(true)
+      setDx(0)
+    }
   }
 
   const total = useMemo(
@@ -270,22 +299,32 @@ export default function StudyPage({ scope }) {
 
       <div
         ref={cardRef}
-        className={`card ${flipped ? 'flipped' : ''} ${dragClass}`}
-        style={{ transform: `translateX(${dx}px) rotate(${dx / 30}deg)` }}
-        onClick={() => { if (Math.abs(dx) < 5) setFlipped(f => !f) }}
+        className={[
+          'card', dragClass,
+          snap && 'snap-back',
+          flying && `fly-${flying}`
+        ].filter(Boolean).join(' ')}
+        // 날아가는 중에는 클래스가 정하는 목표 위치로 트랜지션시켜야 하므로
+        // 인라인 transform(드래그용)을 비운다 — 인라인 스타일이 있으면 항상 클래스보다 우선한다
+        style={flying ? undefined : { transform: `translateX(${dx}px) rotate(${dx / 30}deg)` }}
+        onClick={() => { if (!flying && Math.abs(dx) < 5) setFlipped(f => !f) }}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
       >
-        {flipped ? faces.back(current.item, deck) : faces.front(current.item, deck)}
+        {/* key가 바뀌면 새 DOM이 마운트되며 애니메이션이 자동으로 처음부터 재생된다 —
+            타이머 없이 "뒤집히는" 순간마다 매번 다시 트리거된다 */}
+        <div className="card-face-anim" key={flipped ? 'back' : 'front'}>
+          {flipped ? faces.back(current.item, deck) : faces.front(current.item, deck)}
+        </div>
       </div>
 
       <div className="rate-buttons">
         {flipped ? (
           <>
-            <button className="btn btn-dontknow" onClick={() => handleRate(false)}>모른다</button>
-            <button className="btn btn-know" onClick={() => handleRate(true)}>안다</button>
+            <button className="btn btn-dontknow" disabled={!!flying} onClick={() => commitRate(false)}>모른다</button>
+            <button className="btn btn-know" disabled={!!flying} onClick={() => commitRate(true)}>안다</button>
           </>
         ) : (
           <button className="btn btn-flip" onClick={() => setFlipped(true)}>뒤집기</button>

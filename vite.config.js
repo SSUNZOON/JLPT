@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/apple-touch-icon.png', 'icons/favicon-32.png'],
       manifest: {
-        name: '部首 214',
-        short_name: '部首 214',
+        name: '日本語',
+        short_name: '日本語',
         description: '일본어 한자 부수 214개 암기 앱 (망각곡선 SRS)',
         lang: 'ko',
         display: 'standalone',
