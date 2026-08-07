@@ -4,7 +4,7 @@ import { deckStats, totalStats, streakDays, starredCount } from '../srs.js'
 import { VERB_TYPES } from '../grammar.js'
 import { useStore } from '../store.jsx'
 import Heatmap from '../components/Heatmap.jsx'
-import { SearchIcon, StarIcon } from '../components/Icons.jsx'
+import { SearchIcon, StarIcon, SettingsIcon } from '../components/Icons.jsx'
 
 function DeckChip({ deck, stats }) {
   if (deck.disabled) {
@@ -51,6 +51,9 @@ export default function Main() {
           )}
           <Link className="btn-icon" to="/search" aria-label="검색">
             <SearchIcon size={22} />
+          </Link>
+          <Link className="btn-icon" to="/settings" aria-label="설정">
+            <SettingsIcon size={21} />
           </Link>
         </div>
       </header>

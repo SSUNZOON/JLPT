@@ -248,6 +248,27 @@ export function clearCard(state, deckId, num) {
   return { ...state, decks: { ...state.decks, [deckId]: deck } }
 }
 
+/* ---------------- 초기화 ---------------- */
+
+/**
+ * 덱 하나의 안다/모른다·진도를 지운다.
+ * log(그날 학습량)는 덱 단위가 아니라 앱 전체 집계라 건드리지 않는다 —
+ * 목록에서 낱개로 고칠 때(applyCorrection)와 같은 원칙이다.
+ */
+export function resetDeck(state, deckId) {
+  const decks = { ...state.decks }
+  delete decks[deckId]
+  return { ...state, decks }
+}
+
+/**
+ * 모든 덱의 안다/모른다·진도와 학습 기록(연속일·히트맵)을 지운다.
+ * 별표는 학습량이 아니라 사용자가 따로 골라 둔 목록이라 남겨 둔다.
+ */
+export function resetAll(state) {
+  return { ...state, decks: {}, log: {} }
+}
+
 /** 채점 결과를 반영한 새 상태를 만든다. */
 export function applyRating(state, deckId, num, grade, now = Date.now()) {
   const next = rateCard(getCard(state, deckId, num), grade, now)

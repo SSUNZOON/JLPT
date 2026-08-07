@@ -954,6 +954,70 @@ html, body {
   text-align: left;
 }
 
+/* ---------- 설정 · 초기화 ---------- */
+.reset-list { display: flex; flex-direction: column; gap: 18px; }
+.reset-group { display: flex; flex-direction: column; gap: 6px; }
+.reset-group-title {
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+.reset-group-title small {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 400;
+  color: #77808f;
+  margin-left: 4px;
+}
+.reset-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.reset-row-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.reset-row-name { font-size: 14px; font-weight: 700; }
+.reset-row-meta {
+  font-size: 12px;
+  color: #77808f;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-sm {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-sm:disabled { opacity: 0.35; cursor: default; }
+.btn-sm-outline {
+  background: none;
+  border: 1.5px solid var(--border);
+  color: #77808f;
+}
+.btn-sm-ghost { background: none; border: none; color: #77808f; }
+.btn-sm-danger { background: var(--accent); border: none; color: #fff; }
+
+.reset-confirm { display: flex; gap: 8px; }
+.reset-confirm-wide { margin-top: 4px; }
+.reset-confirm-wide .btn { flex: 1; }
+
+.btn-danger { background: var(--accent); color: #fff; }
+.btn-danger-outline {
+  background: none;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+.btn-danger-outline:disabled { opacity: 0.35; cursor: default; }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
